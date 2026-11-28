@@ -4481,6 +4481,66 @@
       "examples": [
         "furryキャラクターのジェンダー表現の説明箇所"
       ]
+    },
+    {
+      "term": "Muse Spark 1.3",
+      "rule": "原文ままで保持・要注意フラグ",
+      "firstSeenDate": "2026-11-28",
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 1,
+      "examples": [
+        "フルソナ調査記事に登場した新AIモデル名として初出。既知の「Muse Code」とは別"
+      ]
+    },
+    {
+      "term": "Gemini Nano Banana 2.1",
+      "rule": "原文ままで保持・要注意フラグ",
+      "firstSeenDate": "2026-11-28",
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 1,
+      "examples": [
+        "フルソナ調査で使用された画像生成モデル名として初出。公式未確認"
+      ]
+    },
+    {
+      "term": "GPT-5.4 Image 2",
+      "rule": "原文ままで保持・要注意フラグ",
+      "firstSeenDate": "2026-11-28",
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 1,
+      "examples": [
+        "既知「GPT-5.4」の新画像生成バリアント名として初出"
+      ]
+    },
+    {
+      "term": "「ITS VERY VERY REAL WTF」→「本当に本当に本物だ、まじか！」",
+      "rule": "引用内英文未訳ルール適用",
+      "firstSeenDate": "2026-11-28",
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 1,
+      "examples": [
+        "Astropulseのツイート引用。全大文字の英語感嘆句を日本語訳に変換"
+      ]
+    },
+    {
+      "term": "2.2M ビュー→220 万ビュー",
+      "rule": "M=million は日本語の万/億単位に換算",
+      "firstSeenDate": "2026-11-28",
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 1,
+      "examples": [
+        "研究発表記事本文中の数値略語を日本語表記に変換"
+      ]
+    },
+    {
+      "term": "クロード系→Claude 系",
+      "rule": "固有名詞カタカナ表記禁止ルール適用",
+      "firstSeenDate": "2026-11-28",
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 1,
+      "examples": [
+        "フルソナ記事で「クロード」が3か所使われていたため修正"
+      ]
     }
   ]
 }

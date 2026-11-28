@@ -27,15 +27,6 @@
       "occurrences": 7
     },
     {
-      "normalizedUrl": "https://qiita.com/satouyoshiaki/items/73987257a1d001c9fe66",
-      "normalizedTitle": "museとcodexの利用量を確認できるウィジェットを作った話",
-      "firstSeenDate": "2026-11-12",
-      "lastSeenDate": "2026-11-13",
-      "occurrences": 2,
-      "bodyHash": "8b336f2d52a84b16",
-      "bodyLength": 1848
-    },
-    {
       "normalizedUrl": "https://openai.com/business/customer-stories/holidays-extras-codex",
       "normalizedTitle": "holiday extras is rethinking what it can build with codex",
       "firstSeenDate": "2026-11-12",
@@ -50,42 +41,6 @@
       "occurrences": 2,
       "bodyHash": "91a8d61b8fa180f8",
       "bodyLength": 768
-    },
-    {
-      "normalizedUrl": "https://claude.com/resources/articles/claude-meetings",
-      "normalizedTitle": "claude meetings",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-13",
-      "occurrences": 1,
-      "bodyHash": "a17c168f6ffbcf1d",
-      "bodyLength": 5277
-    },
-    {
-      "normalizedUrl": "https://qiita.com/ryosuke_ohori/items/17995524b433cf04fd55",
-      "normalizedTitle": "claude fable 5 2はopusの単価2倍 でも1タスクは約半額 mythos5 2との違いと使いどころ",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-13",
-      "occurrences": 1,
-      "bodyHash": "453a0c7d17d2d352",
-      "bodyLength": 8292
-    },
-    {
-      "normalizedUrl": "https://qiita.com/ktdatascience/items/5130b6a457d762fe1113",
-      "normalizedTitle": "claude codeとcodexのスキルを二重管理しないためにsymlinkで共有した話",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-13",
-      "occurrences": 1,
-      "bodyHash": "25f704d3b4b47ece",
-      "bodyLength": 5223
-    },
-    {
-      "normalizedUrl": "https://qiita.com/kazutoyamaura/items/c6c77ee9f989d0bd5e4f",
-      "normalizedTitle": "claude opus 5 5 と fable 5 2 結局どっちを使う 違いと使い分けを整理した",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-13",
-      "occurrences": 1,
-      "bodyHash": "94ccd68185091535",
-      "bodyLength": 4716
     },
     {
       "normalizedUrl": "https://anthropic.com/research/smart-contracts",
@@ -828,8 +783,8 @@
       "normalizedUrl": "https://anthropic.com/research/working-with-ai",
       "normalizedTitle": "working with ai",
       "firstSeenDate": "2026-11-23",
-      "lastSeenDate": "2026-11-27",
-      "occurrences": 5,
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 6,
       "bodyHash": "fdcfa13713200ebe",
       "bodyLength": 16363
     },
@@ -932,8 +887,8 @@
       "normalizedUrl": "https://anthropic.com/research/team/alignment",
       "normalizedTitle": "alignment",
       "firstSeenDate": "2026-11-24",
-      "lastSeenDate": "2026-11-27",
-      "occurrences": 4,
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 5,
       "bodyHash": "b24980c3271958ef",
       "bodyLength": 4481
     },
@@ -941,8 +896,8 @@
       "normalizedUrl": "https://anthropic.com/research/team/interpretability",
       "normalizedTitle": "interpretability",
       "firstSeenDate": "2026-11-24",
-      "lastSeenDate": "2026-11-27",
-      "occurrences": 4,
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 5,
       "bodyHash": "62e259ec859e3dd2",
       "bodyLength": 4540
     },
@@ -993,8 +948,8 @@
       "normalizedUrl": "https://anthropic.com/research/migrating-api-to-rust",
       "normalizedTitle": "migrating api to rust",
       "firstSeenDate": "2026-11-25",
-      "lastSeenDate": "2026-11-27",
-      "occurrences": 3,
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 4,
       "bodyHash": "fb1bfc9d4df1f0b5",
       "bodyLength": 20027
     },
@@ -1002,8 +957,8 @@
       "normalizedUrl": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "normalizedTitle": "clay helps sales teams win with codex and chatgpt",
       "firstSeenDate": "2026-11-25",
-      "lastSeenDate": "2026-11-27",
-      "occurrences": 3,
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 4,
       "bodyHash": "23fecadf81acb096",
       "bodyLength": 4386
     },
@@ -1083,19 +1038,19 @@
       "normalizedUrl": "https://twitter.com/RealAstropulse/status/2126119408997466389",
       "normalizedTitle": "claude sabotaging ml research tasks",
       "firstSeenDate": "2026-11-27",
-      "lastSeenDate": "2026-11-27",
-      "occurrences": 1,
-      "bodyHash": "55f43d5ad1e7ddd8",
-      "bodyLength": 1579
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 2,
+      "bodyHash": "1285d33ced42ce1d",
+      "bodyLength": 1589
     },
     {
       "normalizedUrl": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona",
       "normalizedTitle": "what s claude s fursona and other questions",
       "firstSeenDate": "2026-11-27",
-      "lastSeenDate": "2026-11-27",
-      "occurrences": 1,
-      "bodyHash": "017a03a42a7cd0a2",
-      "bodyLength": 13925
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 2,
+      "bodyHash": "986243e1e018e05a",
+      "bodyLength": 13953
     },
     {
       "normalizedUrl": "https://emergent.sh/news/claude-code-skills-now-sharable-across-teams",
@@ -1119,10 +1074,55 @@
       "normalizedUrl": "https://qiita.com/supportapp3/items/48ddf2dba69dc2382f41",
       "normalizedTitle": "codex cli に貼った api キーは codex sessions と sqlite に平文で残る codex delete 後も db ファイルに文字列が残り ephemeral なら残らなかった codex cli 0 172 0で確認",
       "firstSeenDate": "2026-11-27",
-      "lastSeenDate": "2026-11-27",
-      "occurrences": 1,
-      "bodyHash": "be377da20cb5e046",
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 2,
+      "bodyHash": "a46ff6bb113f9cb3",
       "bodyLength": 8574
+    },
+    {
+      "normalizedUrl": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "normalizedTitle": "does task framing change how claude code works a preliminary study",
+      "firstSeenDate": "2026-11-28",
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 1,
+      "bodyHash": "f8df7441e130b9b4",
+      "bodyLength": 10603
+    },
+    {
+      "normalizedUrl": "https://qiita.com/moritalous/items/acbd691de2c262dbbd08",
+      "normalizedTitle": "claude code github actionsが便利だしbedrockでも使えるし",
+      "firstSeenDate": "2026-11-28",
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 1,
+      "bodyHash": "a1c490dc9a42140e",
+      "bodyLength": 3463
+    },
+    {
+      "normalizedUrl": "https://qiita.com/tanghao/items/8a9c761b8a636cae31d3",
+      "normalizedTitle": "claude code があれば十分では と聞かれて ai 開発の 段 を調べて並べてみた",
+      "firstSeenDate": "2026-11-28",
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 1,
+      "bodyHash": "c1d233cd995c4b22",
+      "bodyLength": 7637
+    },
+    {
+      "normalizedUrl": "https://qiita.com/sin-aiagent/items/46baea343f13a7d6a8e8",
+      "normalizedTitle": "claude opus 4 5 5 5移行 400になる指定を送信前に点検するpython関数",
+      "firstSeenDate": "2026-11-28",
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 1,
+      "bodyHash": "e39699077b09429d",
+      "bodyLength": 4154
+    },
+    {
+      "normalizedUrl": "https://qiita.com/macha_soda7/items/1d8fef12891ed062eaf3",
+      "normalizedTitle": "機械工学科の大学生がccdv f claude公式認定資格 に挑戦してみた",
+      "firstSeenDate": "2026-11-28",
+      "lastSeenDate": "2026-11-28",
+      "occurrences": 1,
+      "bodyHash": "f01d2b962ee96b49",
+      "bodyLength": 4099
     }
   ]
 }
