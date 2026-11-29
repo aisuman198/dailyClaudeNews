@@ -34,15 +34,6 @@
       "occurrences": 6
     },
     {
-      "normalizedUrl": "https://status.claude.com/incidents/nn11wk485zfn",
-      "normalizedTitle": "elevated errors on claude ai claude code and platform claude com",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-14",
-      "occurrences": 2,
-      "bodyHash": "91a8d61b8fa180f8",
-      "bodyLength": 768
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/smart-contracts",
       "normalizedTitle": "smart contracts",
       "firstSeenDate": "2026-11-13",
@@ -167,24 +158,6 @@
       "occurrences": 5
     },
     {
-      "normalizedUrl": "https://qiita.com/moritalous/items/9e7c02b749037238b2bc",
-      "normalizedTitle": "ちょっと見ない間にclaude apiが進化してた",
-      "firstSeenDate": "2026-11-14",
-      "lastSeenDate": "2026-11-14",
-      "occurrences": 1,
-      "bodyHash": "980bd09987f0e67c",
-      "bodyLength": 9369
-    },
-    {
-      "normalizedUrl": "https://qiita.com/kai_kou/items/fa321358a7809b561c00",
-      "normalizedTitle": "claude code 2 1 323のcode mode入門 有効化と使えない条件",
-      "firstSeenDate": "2026-11-14",
-      "lastSeenDate": "2026-11-14",
-      "occurrences": 1,
-      "bodyHash": "d15dd2162d64e598",
-      "bodyLength": 10655
-    },
-    {
       "normalizedUrl": "https://qiita.com/homhom44/items/d1987dc6a459b10701ae",
       "normalizedTitle": "claude code で pretooluse bash hook error stop hook error が出たときの見分け方 終了コードの意味と 成功しても error と表示される件",
       "firstSeenDate": "2026-11-14",
@@ -192,15 +165,6 @@
       "occurrences": 2,
       "bodyHash": "77ddf7ed87d9041b",
       "bodyLength": 5927
-    },
-    {
-      "normalizedUrl": "https://qiita.com/takamins/items/d643ddd20da86ca9c0b9",
-      "normalizedTitle": "cowork と claude code の memory の食い違いを防ぐ",
-      "firstSeenDate": "2026-11-14",
-      "lastSeenDate": "2026-11-14",
-      "occurrences": 1,
-      "bodyHash": "f3698191367028eb",
-      "bodyLength": 7335
     },
     {
       "normalizedUrl": "https://youtube.com/watch?v=WPj3aQ-xxpI",
@@ -783,8 +747,8 @@
       "normalizedUrl": "https://anthropic.com/research/working-with-ai",
       "normalizedTitle": "working with ai",
       "firstSeenDate": "2026-11-23",
-      "lastSeenDate": "2026-11-28",
-      "occurrences": 6,
+      "lastSeenDate": "2026-11-29",
+      "occurrences": 7,
       "bodyHash": "fdcfa13713200ebe",
       "bodyLength": 16363
     },
@@ -887,8 +851,8 @@
       "normalizedUrl": "https://anthropic.com/research/team/alignment",
       "normalizedTitle": "alignment",
       "firstSeenDate": "2026-11-24",
-      "lastSeenDate": "2026-11-28",
-      "occurrences": 5,
+      "lastSeenDate": "2026-11-29",
+      "occurrences": 6,
       "bodyHash": "b24980c3271958ef",
       "bodyLength": 4481
     },
@@ -896,8 +860,8 @@
       "normalizedUrl": "https://anthropic.com/research/team/interpretability",
       "normalizedTitle": "interpretability",
       "firstSeenDate": "2026-11-24",
-      "lastSeenDate": "2026-11-28",
-      "occurrences": 5,
+      "lastSeenDate": "2026-11-29",
+      "occurrences": 6,
       "bodyHash": "62e259ec859e3dd2",
       "bodyLength": 4540
     },
@@ -948,8 +912,8 @@
       "normalizedUrl": "https://anthropic.com/research/migrating-api-to-rust",
       "normalizedTitle": "migrating api to rust",
       "firstSeenDate": "2026-11-25",
-      "lastSeenDate": "2026-11-28",
-      "occurrences": 4,
+      "lastSeenDate": "2026-11-29",
+      "occurrences": 5,
       "bodyHash": "fb1bfc9d4df1f0b5",
       "bodyLength": 20027
     },
@@ -957,8 +921,8 @@
       "normalizedUrl": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "normalizedTitle": "clay helps sales teams win with codex and chatgpt",
       "firstSeenDate": "2026-11-25",
-      "lastSeenDate": "2026-11-28",
-      "occurrences": 4,
+      "lastSeenDate": "2026-11-29",
+      "occurrences": 5,
       "bodyHash": "23fecadf81acb096",
       "bodyLength": 4386
     },
@@ -1083,10 +1047,10 @@
       "normalizedUrl": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "normalizedTitle": "does task framing change how claude code works a preliminary study",
       "firstSeenDate": "2026-11-28",
-      "lastSeenDate": "2026-11-28",
-      "occurrences": 1,
-      "bodyHash": "f8df7441e130b9b4",
-      "bodyLength": 10603
+      "lastSeenDate": "2026-11-29",
+      "occurrences": 2,
+      "bodyHash": "272714af393fd51b",
+      "bodyLength": 10643
     },
     {
       "normalizedUrl": "https://qiita.com/moritalous/items/acbd691de2c262dbbd08",
@@ -1119,10 +1083,73 @@
       "normalizedUrl": "https://qiita.com/macha_soda7/items/1d8fef12891ed062eaf3",
       "normalizedTitle": "機械工学科の大学生がccdv f claude公式認定資格 に挑戦してみた",
       "firstSeenDate": "2026-11-28",
-      "lastSeenDate": "2026-11-28",
-      "occurrences": 1,
-      "bodyHash": "f01d2b962ee96b49",
+      "lastSeenDate": "2026-11-29",
+      "occurrences": 2,
+      "bodyHash": "35fef2f7e0036562",
       "bodyLength": 4099
+    },
+    {
+      "normalizedUrl": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "normalizedTitle": "mit cryptography workshop had a panel on understanding the anthropic results",
+      "firstSeenDate": "2026-11-29",
+      "lastSeenDate": "2026-11-29",
+      "occurrences": 1,
+      "bodyHash": "12d6fa184f79ebc5",
+      "bodyLength": 2069
+    },
+    {
+      "normalizedUrl": "https://twitter.com/PatrickToulme/status/2126897383137071544",
+      "normalizedTitle": "claude may be putting a negative weight on solutions that are too correct",
+      "firstSeenDate": "2026-11-29",
+      "lastSeenDate": "2026-11-29",
+      "occurrences": 1,
+      "bodyHash": "2732d553845974d0",
+      "bodyLength": 4258
+    },
+    {
+      "normalizedUrl": "https://qiita.com/chooser/items/74db2a4fcd03abe7008a",
+      "normalizedTitle": "claude で作ったツールを mac や windows のアプリとして入れる install as app の入れ方と消し方",
+      "firstSeenDate": "2026-11-29",
+      "lastSeenDate": "2026-11-29",
+      "occurrences": 1,
+      "bodyHash": "f6c4ca48e8c0f59e",
+      "bodyLength": 8804
+    },
+    {
+      "normalizedUrl": "https://qiita.com/yun0917/items/dccd170d915142fd52de",
+      "normalizedTitle": "claudeのteamプランで出来るガバナンス",
+      "firstSeenDate": "2026-11-29",
+      "lastSeenDate": "2026-11-29",
+      "occurrences": 1,
+      "bodyHash": "05dcc155da099670",
+      "bodyLength": 5325
+    },
+    {
+      "normalizedUrl": "https://qiita.com/sandscale/items/6037edba9d71e1e8fd89",
+      "normalizedTitle": "codex cli をクラウドの microvm で動かす sandscale ワークスペースで codex exec する手順",
+      "firstSeenDate": "2026-11-29",
+      "lastSeenDate": "2026-11-29",
+      "occurrences": 1,
+      "bodyHash": "79bde04472442fd3",
+      "bodyLength": 3722
+    },
+    {
+      "normalizedUrl": "https://qiita.com/supportapp3/items/97964f009cc5ecdf9245",
+      "normalizedTitle": "codex cli はシェルの環境変数を codex shell snapshots に平文で書き出す bashrc の api キーも入り 強制終了すると残った codex cli 0 172 0で確認",
+      "firstSeenDate": "2026-11-29",
+      "lastSeenDate": "2026-11-29",
+      "occurrences": 1,
+      "bodyHash": "e82b719a4bb08a26",
+      "bodyLength": 8240
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/research/writing-tools-for-agents",
+      "normalizedTitle": "writing tools for agents",
+      "firstSeenDate": "2026-11-29",
+      "lastSeenDate": "2026-11-29",
+      "occurrences": 1,
+      "bodyHash": "752374a0632de5aa",
+      "bodyLength": 20028
     }
   ]
 }
