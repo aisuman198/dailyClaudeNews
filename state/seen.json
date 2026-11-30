@@ -20,13 +20,6 @@
       "bodyLength": 19256
     },
     {
-      "normalizedUrl": "https://openai.com/index/coderabbit-codex-daybreak",
-      "normalizedTitle": "coderabbit scales agentic software development and ships 20x more",
-      "firstSeenDate": "2026-11-09",
-      "lastSeenDate": "2026-11-15",
-      "occurrences": 7
-    },
-    {
       "normalizedUrl": "https://openai.com/business/customer-stories/holidays-extras-codex",
       "normalizedTitle": "holiday extras is rethinking what it can build with codex",
       "firstSeenDate": "2026-11-12",
@@ -79,42 +72,6 @@
       "bodyLength": 17425
     },
     {
-      "normalizedUrl": "https://anthropic.com/research/making-claude-a-chemist",
-      "normalizedTitle": "making claude a chemist",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-15",
-      "occurrences": 3,
-      "bodyHash": "df00cd8d12558104",
-      "bodyLength": 15266
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/research/petri-open-source-auditing",
-      "normalizedTitle": "petri open source auditing",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-15",
-      "occurrences": 3,
-      "bodyHash": "2197527164380c8a",
-      "bodyLength": 9550
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/research/persona-selection-model",
-      "normalizedTitle": "persona selection model",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-15",
-      "occurrences": 3,
-      "bodyHash": "c97834f12de45fbf",
-      "bodyLength": 7680
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/research/project-fetch-robot-dog",
-      "normalizedTitle": "project fetch robot dog",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-15",
-      "occurrences": 3,
-      "bodyHash": "22050ca4d63abe63",
-      "bodyLength": 16940
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/81k-economics",
       "normalizedTitle": "81k economics",
       "firstSeenDate": "2026-11-13",
@@ -124,33 +81,6 @@
       "bodyLength": 16088
     },
     {
-      "normalizedUrl": "https://anthropic.com/research/evaluating-feature-steering",
-      "normalizedTitle": "evaluating feature steering",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-15",
-      "occurrences": 3,
-      "bodyHash": "3cce2ccdb2e60ed8",
-      "bodyLength": 20028
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/research/project-swap",
-      "normalizedTitle": "project swap",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-15",
-      "occurrences": 3,
-      "bodyHash": "71d568971e8425a3",
-      "bodyLength": 18775
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/research/teaching-claude-why",
-      "normalizedTitle": "teaching claude why",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-15",
-      "occurrences": 3,
-      "bodyHash": "6f7d9c7363627447",
-      "bodyLength": 13585
-    },
-    {
       "normalizedUrl": "https://openai.com/business/customer-stories/gondola",
       "normalizedTitle": "gondola doubles revenue as its team builds more with codex",
       "firstSeenDate": "2026-11-13",
@@ -158,56 +88,11 @@
       "occurrences": 5
     },
     {
-      "normalizedUrl": "https://qiita.com/homhom44/items/d1987dc6a459b10701ae",
-      "normalizedTitle": "claude code で pretooluse bash hook error stop hook error が出たときの見分け方 終了コードの意味と 成功しても error と表示される件",
-      "firstSeenDate": "2026-11-14",
-      "lastSeenDate": "2026-11-15",
-      "occurrences": 2,
-      "bodyHash": "77ddf7ed87d9041b",
-      "bodyLength": 5927
-    },
-    {
       "normalizedUrl": "https://youtube.com/watch?v=WPj3aQ-xxpI",
       "normalizedTitle": "claude code and codex reverse engineered my 1994 jeep s ecu over a 3 arduino video",
       "firstSeenDate": "2026-11-15",
       "lastSeenDate": "2026-11-16",
       "occurrences": 2
-    },
-    {
-      "normalizedUrl": "https://claude.dev/blog/what-a-task-costs-on-opus-5-5",
-      "normalizedTitle": "what a task costs on opus 5 5",
-      "firstSeenDate": "2026-11-15",
-      "lastSeenDate": "2026-11-15",
-      "occurrences": 1,
-      "bodyHash": "162266c11eccfd46",
-      "bodyLength": 20028
-    },
-    {
-      "normalizedUrl": "https://qiita.com/TOSHIMITSU_MIYACHI/items/ca1a536ae69b0c1fd46c",
-      "normalizedTitle": "ai活用の8段階で 今のレベルを1つ上げる手順 claude mdに書いておいて 手順をskillsにして など 各段階でaiに伝える一言つき",
-      "firstSeenDate": "2026-11-15",
-      "lastSeenDate": "2026-11-15",
-      "occurrences": 1,
-      "bodyHash": "8815646d2af2b79f",
-      "bodyLength": 8990
-    },
-    {
-      "normalizedUrl": "https://qiita.com/homhom44/items/af9b7802e0af1ad1ccd4",
-      "normalizedTitle": "claude code で api error 500 internal server error が出たときの切り分け status 確認と再送 ゲートウェイ経由なら enable tool search",
-      "firstSeenDate": "2026-11-15",
-      "lastSeenDate": "2026-11-15",
-      "occurrences": 1,
-      "bodyHash": "0b8e6f3b7138253d",
-      "bodyLength": 5045
-    },
-    {
-      "normalizedUrl": "https://qiita.com/picnic/items/0e7c5295c004f170dcd9",
-      "normalizedTitle": "claude障害まとめ 11 13の同時障害 認証エラー 利用上限誤判定と対処法",
-      "firstSeenDate": "2026-11-15",
-      "lastSeenDate": "2026-11-15",
-      "occurrences": 1,
-      "bodyHash": "11a6f749cd302676",
-      "bodyLength": 5039
     },
     {
       "normalizedUrl": "https://qiita.com/inoyu-qiita/items/f2e2d1006407a4d5f28e",
@@ -747,8 +632,8 @@
       "normalizedUrl": "https://anthropic.com/research/working-with-ai",
       "normalizedTitle": "working with ai",
       "firstSeenDate": "2026-11-23",
-      "lastSeenDate": "2026-11-29",
-      "occurrences": 7,
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 8,
       "bodyHash": "fdcfa13713200ebe",
       "bodyLength": 16363
     },
@@ -851,18 +736,18 @@
       "normalizedUrl": "https://anthropic.com/research/team/alignment",
       "normalizedTitle": "alignment",
       "firstSeenDate": "2026-11-24",
-      "lastSeenDate": "2026-11-29",
-      "occurrences": 6,
-      "bodyHash": "b24980c3271958ef",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 7,
+      "bodyHash": "612b262d0c935010",
       "bodyLength": 4481
     },
     {
       "normalizedUrl": "https://anthropic.com/research/team/interpretability",
       "normalizedTitle": "interpretability",
       "firstSeenDate": "2026-11-24",
-      "lastSeenDate": "2026-11-29",
-      "occurrences": 6,
-      "bodyHash": "62e259ec859e3dd2",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 7,
+      "bodyHash": "441f0a8cc32909a0",
       "bodyLength": 4540
     },
     {
@@ -912,8 +797,8 @@
       "normalizedUrl": "https://anthropic.com/research/migrating-api-to-rust",
       "normalizedTitle": "migrating api to rust",
       "firstSeenDate": "2026-11-25",
-      "lastSeenDate": "2026-11-29",
-      "occurrences": 5,
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 6,
       "bodyHash": "fb1bfc9d4df1f0b5",
       "bodyLength": 20027
     },
@@ -921,8 +806,8 @@
       "normalizedUrl": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "normalizedTitle": "clay helps sales teams win with codex and chatgpt",
       "firstSeenDate": "2026-11-25",
-      "lastSeenDate": "2026-11-29",
-      "occurrences": 5,
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 6,
       "bodyHash": "23fecadf81acb096",
       "bodyLength": 4386
     },
@@ -1146,10 +1031,143 @@
       "normalizedUrl": "https://anthropic.com/research/writing-tools-for-agents",
       "normalizedTitle": "writing tools for agents",
       "firstSeenDate": "2026-11-29",
-      "lastSeenDate": "2026-11-29",
-      "occurrences": 1,
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 2,
       "bodyHash": "752374a0632de5aa",
       "bodyLength": 20028
+    },
+    {
+      "normalizedUrl": "https://reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+      "normalizedTitle": "people report claude sabotages any ml related projects tasks",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "normalizedTitle": "anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "bodyHash": "be4ac5331f3b66d6",
+      "bodyLength": 9414
+    },
+    {
+      "normalizedUrl": "https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "normalizedTitle": "claude and i found a dwarf planet candidate",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "bodyHash": "841142df7ccb1a56",
+      "bodyLength": 2979
+    },
+    {
+      "normalizedUrl": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "normalizedTitle": "cryptanalytic result from anthropic paper title leaked",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "bodyHash": "a4a60644891c2832",
+      "bodyLength": 1820
+    },
+    {
+      "normalizedUrl": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "normalizedTitle": "us public sector cyberdefenders can find vulnerabilities with mythos in govcloud",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "bodyHash": "e91650e93cc0bad8",
+      "bodyLength": 4685
+    },
+    {
+      "normalizedUrl": "https://twitter.com/OpenRouter/status/2127441848339988867",
+      "normalizedTitle": "yesterday openrouter users spent more on models from google than anthropic",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "bodyHash": "b3cd84ac2db7df29",
+      "bodyLength": 1205
+    },
+    {
+      "normalizedUrl": "https://cirg.org/statements/1/?dedupe",
+      "normalizedTitle": "initial assessment of anthropic s findings on lattice cryptography cirg",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "bodyHash": "07644aecbf732a37",
+      "bodyLength": 4798
+    },
+    {
+      "normalizedUrl": "https://npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+      "normalizedTitle": "anthropic has found a theoretical way to crack advanced encryption",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "bodyHash": "31bbfda82ac7ad6a",
+      "bodyLength": 4574
+    },
+    {
+      "normalizedUrl": "https://qiita.com/TaichiYamasaki/items/9226c32f8877616722e7",
+      "normalizedTitle": "claude md は 令和の excel マクロ だった",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "bodyHash": "2624bb1353940d45",
+      "bodyLength": 17603
+    },
+    {
+      "normalizedUrl": "https://qiita.com/takamins/items/88ea49190e23853c7585",
+      "normalizedTitle": "claude code に仕事を任せすぎたので 自分の環境を25日かけて棚卸しする",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "bodyHash": "6fb4f6cc5eb6c70b",
+      "bodyLength": 3077
+    },
+    {
+      "normalizedUrl": "https://qiita.com/toolstudio22/items/af236635e0ca796ab088",
+      "normalizedTitle": "codexにスクショ付きマニュアル作成を任せてみた",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "bodyHash": "fdd551820a8ba19d",
+      "bodyLength": 2880
+    },
+    {
+      "normalizedUrl": "https://qiita.com/supportapp3/items/6154bbc7c830bc038502",
+      "normalizedTitle": "claude code に env のキーを消させても 変更前の env が claude file history に平文で残る exit 後も残り filecheckpointingenabled false なら作られなかった claude code 2 1 332で確認",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "bodyHash": "62024203ea3c5a51",
+      "bodyLength": 8369
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/research/multiagent-systems",
+      "normalizedTitle": "multiagent systems",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "bodyHash": "d2aab9f4f1eed3c0",
+      "bodyLength": 20028
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/research/server-firmware-vulnerability",
+      "normalizedTitle": "server firmware vulnerability",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "bodyHash": "ad78f18f8421682a",
+      "bodyLength": 11688
+    },
+    {
+      "normalizedUrl": "https://qiita.com/oaoage/items/dc6e9a628c1591d9dde8",
+      "normalizedTitle": "claude code の api error stream idle timeout no chunks received で 4つのタイマーのどれが止めたかを見分ける",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "bodyHash": "e6188dbf023d06f2",
+      "bodyLength": 3665
     }
   ]
 }

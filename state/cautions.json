@@ -4541,6 +4541,76 @@
       "examples": [
         "フルソナ記事で「クロード」が3か所使われていたため修正"
       ]
+    },
+    {
+      "term": "Akrites",
+      "rule": "原文ままで保持・要確認フラグ",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "examples": [
+        "Linux Foundation・OpenSSF・Anthropic・Google が設立したAIセキュリティ開示支援イニシアティブ名として今号初出。既知リスト未掲載"
+      ]
+    },
+    {
+      "term": "「Understanding the Anthropic results」→「Anthropic の結果の解説」",
+      "rule": "引用内英文未訳ルール適用",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "examples": [
+        "格子暗号記事内のワークショップパネルタイトルが英語のまま記載されていたため翻訳"
+      ]
+    },
+    {
+      "term": "「Discussion」→「討議」",
+      "rule": "引用内英文未訳ルール適用",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "examples": [
+        "同ワークショップで書き換えられたパネルタイトルが英語のまま記載されていたため翻訳"
+      ]
+    },
+    {
+      "term": "「Instructions and rules」→「指示とルール（Instructions and rules）」",
+      "rule": "引用内英文未訳ルール適用（日本語訳を先出し・英語を括弧内に後置）",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "examples": [
+        "CLAUDE.md記事内の公式ドキュメントUIラベルが英語のままだったため翻訳"
+      ]
+    },
+    {
+      "term": "「Learnings and patterns」→「学びとパターン（Learnings and patterns）」",
+      "rule": "引用内英文未訳ルール適用（日本語訳を先出し・英語を括弧内に後置）",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "examples": [
+        "同記事内の自動メモリカテゴリラベルが英語のままだったため翻訳"
+      ]
+    },
+    {
+      "term": "「サイバーテスト インシデント」→「サイバーテストインシデント」",
+      "rule": "余分スペース除去",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "examples": [
+        "Alignmentチームページ記事タイトル内に不要な半角スペースが混入"
+      ]
+    },
+    {
+      "term": "「独立 BIOS ベンダー」→「独立系 BIOS ベンダー」",
+      "rule": "自然な日本語表現への修正",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenDate": "2026-11-30",
+      "occurrences": 1,
+      "examples": [
+        "サーバーファームウェア記事内。IBV（Independent BIOS Vendors）の標準日本語表記は「独立系」"
+      ]
     }
   ]
 }
