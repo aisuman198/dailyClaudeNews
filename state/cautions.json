@@ -4611,6 +4611,66 @@
       "examples": [
         "サーバーファームウェア記事内。IBV（Independent BIOS Vendors）の標準日本語表記は「独立系」"
       ]
+    },
+    {
+      "term": "GPT-6.1 Sol",
+      "rule": "原文ままで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "examples": [
+        "TTL比較記事に登場。GPT-6 Sol（既知）の新マイナーバージョン表記として今号初出"
+      ]
+    },
+    {
+      "term": "Kilo",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "examples": [
+        "コーディングエージェントツール名として今号初出（Claude Code・OpenCode・Pi・Codexと並記）"
+      ]
+    },
+    {
+      "term": "Claude Opus 5.5 / claude-opus-5-5",
+      "rule": "原文ままで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "examples": [
+        "TTL記事とアカウント停止記事に登場。Sonnet 5.5は既知だがOpus 5.5は今号初出"
+      ]
+    },
+    {
+      "term": "Meta Muse",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "examples": [
+        "MetaのプロアクティブAIアシスタント名として今号初出。既知の「Muse Code」とは別製品"
+      ]
+    },
+    {
+      "term": "KonvoAI",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "examples": [
+        "アカウント停止事例記事の投稿企業名として今号初出"
+      ]
+    },
+    {
+      "term": "Requesty",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "examples": [
+        "TTLコスト比較分析記事の著者企業名として今号初出"
+      ]
     }
   ]
 }
