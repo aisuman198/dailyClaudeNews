@@ -45,33 +45,6 @@
       "bodyLength": 17074
     },
     {
-      "normalizedUrl": "https://anthropic.com/research/biorisk",
-      "normalizedTitle": "biorisk",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-16",
-      "occurrences": 4,
-      "bodyHash": "f2ce01a641aeada6",
-      "bodyLength": 15389
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/research/economic-index-june-2026-report",
-      "normalizedTitle": "economic index june 2026 report",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-16",
-      "occurrences": 4,
-      "bodyHash": "469268efdf01cd78",
-      "bodyLength": 20028
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/research/project-vend-1",
-      "normalizedTitle": "project vend 1",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-16",
-      "occurrences": 4,
-      "bodyHash": "a18fb292251b0d37",
-      "bodyLength": 17425
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/81k-economics",
       "normalizedTitle": "81k economics",
       "firstSeenDate": "2026-11-13",
@@ -88,45 +61,11 @@
       "occurrences": 5
     },
     {
-      "normalizedUrl": "https://youtube.com/watch?v=WPj3aQ-xxpI",
-      "normalizedTitle": "claude code and codex reverse engineered my 1994 jeep s ecu over a 3 arduino video",
-      "firstSeenDate": "2026-11-15",
-      "lastSeenDate": "2026-11-16",
-      "occurrences": 2
-    },
-    {
-      "normalizedUrl": "https://qiita.com/inoyu-qiita/items/f2e2d1006407a4d5f28e",
-      "normalizedTitle": "kanaryの relay でclaude codex cursorを行き来するのが便利だったので コードレビューを往復させてみた",
-      "firstSeenDate": "2026-11-16",
-      "lastSeenDate": "2026-11-16",
-      "occurrences": 1,
-      "bodyHash": "166671dfddfe49af",
-      "bodyLength": 7676
-    },
-    {
-      "normalizedUrl": "https://qiita.com/homhom44/items/8f7e6e4b04257ea048cc",
-      "normalizedTitle": "claude code で string to replace not found in file error editing file が繰り返し出るとき タブインデントのファイルで起きる既知の不具合と回避策",
-      "firstSeenDate": "2026-11-16",
-      "lastSeenDate": "2026-11-16",
-      "occurrences": 1,
-      "bodyHash": "0b1dca85a9f07747",
-      "bodyLength": 5039
-    },
-    {
-      "normalizedUrl": "https://qiita.com/tyamada22/items/6eaadfeec88035b91ad8",
-      "normalizedTitle": "第1回 windows用pdfユーティリティをcodexで開発し始めた 最初の仕様 apiエラー exe化",
-      "firstSeenDate": "2026-11-16",
-      "lastSeenDate": "2026-11-16",
-      "occurrences": 1,
-      "bodyHash": "6da45e4911ad8b9d",
-      "bodyLength": 11167
-    },
-    {
       "normalizedUrl": "https://anthropic.com/news/canadian-ai-research",
       "normalizedTitle": "canadian ai research",
       "firstSeenDate": "2026-11-16",
-      "lastSeenDate": "2026-11-19",
-      "occurrences": 3,
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 4,
       "bodyHash": "e6b73e0417d89284",
       "bodyLength": 18097
     },
@@ -143,8 +82,8 @@
       "normalizedUrl": "https://anthropic.com/news/wellbeing-research-grants",
       "normalizedTitle": "wellbeing research grants",
       "firstSeenDate": "2026-11-16",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 2,
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 3,
       "bodyHash": "3a9c4b6be27fc317",
       "bodyLength": 3564
     },
@@ -192,24 +131,6 @@
       "occurrences": 2,
       "bodyHash": "b6297c0175435211",
       "bodyLength": 3985
-    },
-    {
-      "normalizedUrl": "https://qiita.com/kenji_harada/items/40bb5b705ef00f8253b2",
-      "normalizedTitle": "claude code と claude api の高速モード比較 料金 速度 フォールバックの違い",
-      "firstSeenDate": "2026-11-16",
-      "lastSeenDate": "2026-11-16",
-      "occurrences": 1,
-      "bodyHash": "d0dc40f57b352726",
-      "bodyLength": 6387
-    },
-    {
-      "normalizedUrl": "https://qiita.com/localai_lab/items/031a5824b0b06b08835d",
-      "normalizedTitle": "claude code のステータスライン 標準の statusline と 使用量の残りバーを出す自作スクリプト",
-      "firstSeenDate": "2026-11-16",
-      "lastSeenDate": "2026-11-16",
-      "occurrences": 1,
-      "bodyHash": "c8e0b7eae7b01c62",
-      "bodyLength": 16340
     },
     {
       "normalizedUrl": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
@@ -339,8 +260,8 @@
       "normalizedUrl": "https://anthropic.com/news/cyber-verification-program",
       "normalizedTitle": "cyber verification program",
       "firstSeenDate": "2026-11-19",
-      "lastSeenDate": "2026-11-24",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 7,
       "bodyHash": "86f6cb4c730f115c",
       "bodyLength": 10462
     },
@@ -384,8 +305,8 @@
       "normalizedUrl": "https://anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7",
       "normalizedTitle": "anthropic economic index insights from claude sonnet 3 7",
       "firstSeenDate": "2026-11-19",
-      "lastSeenDate": "2026-11-24",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 7,
       "bodyHash": "c96b5d6de308776f",
       "bodyLength": 14235
     },
@@ -393,10 +314,10 @@
       "normalizedUrl": "https://anthropic.com/research/the-anthropic-economic-index",
       "normalizedTitle": "the anthropic economic index",
       "firstSeenDate": "2026-11-19",
-      "lastSeenDate": "2026-11-24",
-      "occurrences": 6,
-      "bodyHash": "6c0c4ffbadd9c667",
-      "bodyLength": 13109
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 7,
+      "bodyHash": "e7c22aeabdd858a7",
+      "bodyLength": 13097
     },
     {
       "normalizedUrl": "https://anthropic.com/research/coding-agents-social-sciences",
@@ -736,18 +657,18 @@
       "normalizedUrl": "https://anthropic.com/research/team/alignment",
       "normalizedTitle": "alignment",
       "firstSeenDate": "2026-11-24",
-      "lastSeenDate": "2026-11-30",
-      "occurrences": 7,
-      "bodyHash": "612b262d0c935010",
-      "bodyLength": 4481
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 8,
+      "bodyHash": "32e1433eaa6b6a4d",
+      "bodyLength": 4962
     },
     {
       "normalizedUrl": "https://anthropic.com/research/team/interpretability",
       "normalizedTitle": "interpretability",
       "firstSeenDate": "2026-11-24",
-      "lastSeenDate": "2026-11-30",
-      "occurrences": 7,
-      "bodyHash": "441f0a8cc32909a0",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 8,
+      "bodyHash": "463a0dc45fa183a2",
       "bodyLength": 4540
     },
     {
@@ -1065,17 +986,17 @@
       "normalizedUrl": "https://twitter.com/justalexoki/status/2127397764250456277",
       "normalizedTitle": "cryptanalytic result from anthropic paper title leaked",
       "firstSeenDate": "2026-11-30",
-      "lastSeenDate": "2026-11-30",
-      "occurrences": 1,
-      "bodyHash": "a4a60644891c2832",
-      "bodyLength": 1820
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 2,
+      "bodyHash": "393128a29bef172a",
+      "bodyLength": 1902
     },
     {
       "normalizedUrl": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
       "normalizedTitle": "us public sector cyberdefenders can find vulnerabilities with mythos in govcloud",
       "firstSeenDate": "2026-11-30",
-      "lastSeenDate": "2026-11-30",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 2,
       "bodyHash": "e91650e93cc0bad8",
       "bodyLength": 4685
     },
@@ -1164,10 +1085,145 @@
       "normalizedUrl": "https://qiita.com/oaoage/items/dc6e9a628c1591d9dde8",
       "normalizedTitle": "claude code の api error stream idle timeout no chunks received で 4つのタイマーのどれが止めたかを見分ける",
       "firstSeenDate": "2026-11-30",
-      "lastSeenDate": "2026-11-30",
-      "occurrences": 1,
-      "bodyHash": "e6188dbf023d06f2",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 2,
+      "bodyHash": "2e8c10fd7b161516",
       "bodyLength": 3665
+    },
+    {
+      "normalizedUrl": "https://cirg.org/statements/1",
+      "normalizedTitle": "initial assessment of anthropic s findings on lattice cryptography",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "bodyHash": "e0fc7464e58f1d9a",
+      "bodyLength": 4799
+    },
+    {
+      "normalizedUrl": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
+      "normalizedTitle": "anthropic suspended us in the busiest week of the year",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "bodyHash": "7b5f17e14ece4fa2",
+      "bodyLength": 6366
+    },
+    {
+      "normalizedUrl": "https://requesty.ai/blog/claude-5-minute-prompt-cache",
+      "normalizedTitle": "claude 5 minute prompt cache vs gpt 30 minute cache the cost of pauses",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "bodyHash": "1859fbd78b629f9b",
+      "bodyLength": 17920
+    },
+    {
+      "normalizedUrl": "https://businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+      "normalizedTitle": "msft ai ceo anthropic s efforts to protect claude s feelings dangerous",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "bodyHash": "139a81dea111210e",
+      "bodyLength": 4454
+    },
+    {
+      "normalizedUrl": "https://qiita.com/hisashi-ito/items/15eeea8b2c94e05ac6e7",
+      "normalizedTitle": "claude duet が使えるようになったので meta の muse と比べてみた",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "bodyHash": "a79d7a27ba1f725f",
+      "bodyLength": 5839
+    },
+    {
+      "normalizedUrl": "https://qiita.com/01rabbit/items/7f4f6e41d6f72eb910c8",
+      "normalizedTitle": "軍事科学のハンドブック全50章をclaudeに読ませて セキュリティ運用のスキル9本にしてみた",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "bodyHash": "91e949b4fe40a4e8",
+      "bodyLength": 10463
+    },
+    {
+      "normalizedUrl": "https://qiita.com/hirokn/items/2b5c0f4b484b93d9c9ca",
+      "normalizedTitle": "claude duetとmeta museに同じお願いをしてみた",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "bodyHash": "37d57ba5857e7de0",
+      "bodyLength": 5727
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/research/team/economics",
+      "normalizedTitle": "economics",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "bodyHash": "eac046c8ce336c6c",
+      "bodyLength": 4978
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/research/team/frontier-red-team",
+      "normalizedTitle": "frontier red team",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "bodyHash": "3262bf7c21175884",
+      "bodyLength": 4672
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/research/team/societal-impacts",
+      "normalizedTitle": "societal impacts",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "bodyHash": "98546ff6383bfb14",
+      "bodyLength": 4907
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/news/roadshow-launch",
+      "normalizedTitle": "roadshow launch",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "bodyHash": "3b98277f961549c9",
+      "bodyLength": 1913
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+      "normalizedTitle": "ai for science expands foundations research institutions",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "bodyHash": "dfe35c029a9c02fd",
+      "bodyLength": 8264
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/news/open-call-guest-investigators-life-sciences",
+      "normalizedTitle": "open call guest investigators life sciences",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "bodyHash": "48c2168d5ad4870a",
+      "bodyLength": 2838
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/research/anthropic-education-report-how-educators-use-claude",
+      "normalizedTitle": "anthropic education report how educators use claude",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "bodyHash": "523ed7bcb72e3f90",
+      "bodyLength": 19416
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/research/impact-software-development",
+      "normalizedTitle": "impact software development",
+      "firstSeenDate": "2026-12-01",
+      "lastSeenDate": "2026-12-01",
+      "occurrences": 1,
+      "bodyHash": "c99901636a9e7edc",
+      "bodyLength": 15672
     }
   ]
 }
