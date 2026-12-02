@@ -4671,6 +4671,186 @@
       "examples": [
         "TTLコスト比較分析記事の著者企業名として今号初出"
       ]
+    },
+    {
+      "term": "Kimi K2.7",
+      "rule": "原文ままで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "Moonshot モデルの新バリアント（K3 は既知、K2.7 は今号初出）"
+      ]
+    },
+    {
+      "term": "BigLaw Bench",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "Harvey の法律 AI 評価ベンチマーク、今号初出"
+      ]
+    },
+    {
+      "term": "BixBench",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "バイオインフォマティクス評価ベンチマーク（ライフサイエンス記事）、今号初出"
+      ]
+    },
+    {
+      "term": "Protocol QA",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "実験室プロトコル理解ベンチマーク（ライフサイエンス記事）、今号初出"
+      ]
+    },
+    {
+      "term": "CCAR-F（Claude Certified Architect – Foundations）",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "Anthropic 認定資格の正式名称、今号初出"
+      ]
+    },
+    {
+      "term": "CPN",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "Anthropic パートナープログラムの略称（CCAR-F 受験資格条件として登場）、今号初出"
+      ]
+    },
+    {
+      "term": "Claude Agent SDK",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "外部開発者向け Claude インフラ SDK、今号初出（Sonnet 4.5 記事）"
+      ]
+    },
+    {
+      "term": "BrowseComp",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "ウェブ調査能力評価ベンチマーク（Opus 4.6 記事）、今号初出"
+      ]
+    },
+    {
+      "term": "Augment",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "AI コーディングツール企業（Haiku 4.5 評価提供者として登場）、今号初出"
+      ]
+    },
+    {
+      "term": "Gamma",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "AI プレゼンテーションツール（Haiku 4.5 評価提供者として登場）、今号初出"
+      ]
+    },
+    {
+      "term": "Caliptra",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "シリコンルートオブトラスト IP（ロジックバグ研究のゼロデイ発見対象）、今号初出"
+      ]
+    },
+    {
+      "term": "scverse",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "単一細胞解析 Python エコシステム（ライフサイエンス Agent Skill の基準）、今号初出"
+      ]
+    },
+    {
+      "term": "Devin",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "Cognition 社の AI コーディングエージェント（Opus 5 早期アクセス報告として登場）、今号初出"
+      ]
+    },
+    {
+      "term": "Harvey",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "法律向け AI 企業（Opus 5 早期アクセス報告・BigLaw Bench 出典として登場）、今号初出"
+      ]
+    },
+    {
+      "term": "GPT-5.2",
+      "rule": "原文ままで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "OpenAI モデル名として今号初出（既知ルールに 5.4/5.5/5.6 はあるが 5.2 は新規）"
+      ]
+    },
+    {
+      "term": "Vals AI",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "Finance Agent ベンチマーク提供企業（金融テンプレート記事）、今号初出"
+      ]
+    },
+    {
+      "term": "Social Finance",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "Claude Corps の評価・測定担当組織、今号初出"
+      ]
+    },
+    {
+      "term": "ai-secret-check",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "examples": [
+        "Qiita 記事著者製作の API キー検査 CLI ツール名、今号初出"
+      ]
     }
   ]
 }
