@@ -2,49 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "normalizedUrl": "https://anthropic.com/research/alignment-assessment-ukaisi",
-      "normalizedTitle": "an alignment assessment of the uk aisi cybertesting incident",
-      "firstSeenDate": "2026-10-23",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 13,
-      "bodyHash": "2ec80ea16fe369af",
-      "bodyLength": 20028
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/research/vibe-physics",
-      "normalizedTitle": "vibe physics",
-      "firstSeenDate": "2026-11-02",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 11,
-      "bodyHash": "dc93e41072c97f04",
-      "bodyLength": 19256
-    },
-    {
-      "normalizedUrl": "https://openai.com/business/customer-stories/holidays-extras-codex",
-      "normalizedTitle": "holiday extras is rethinking what it can build with codex",
-      "firstSeenDate": "2026-11-12",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 6
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/research/smart-contracts",
-      "normalizedTitle": "smart contracts",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 5,
-      "bodyHash": "110d3901cccf52eb",
-      "bodyLength": 16785
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/research/cyber-competitions",
-      "normalizedTitle": "cyber competitions",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 5,
-      "bodyHash": "67c4c570f82e9ee1",
-      "bodyLength": 17074
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/81k-economics",
       "normalizedTitle": "81k economics",
       "firstSeenDate": "2026-11-13",
@@ -52,13 +9,6 @@
       "occurrences": 9,
       "bodyHash": "23fd5c7e884de564",
       "bodyLength": 16088
-    },
-    {
-      "normalizedUrl": "https://openai.com/business/customer-stories/gondola",
-      "normalizedTitle": "gondola doubles revenue as its team builds more with codex",
-      "firstSeenDate": "2026-11-13",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 5
     },
     {
       "normalizedUrl": "https://anthropic.com/news/canadian-ai-research",
@@ -70,15 +20,6 @@
       "bodyLength": 18097
     },
     {
-      "normalizedUrl": "https://anthropic.com/news/singapore-office-opening",
-      "normalizedTitle": "singapore office opening",
-      "firstSeenDate": "2026-11-16",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 2,
-      "bodyHash": "3cae449d00b2f821",
-      "bodyLength": 5779
-    },
-    {
       "normalizedUrl": "https://anthropic.com/news/wellbeing-research-grants",
       "normalizedTitle": "wellbeing research grants",
       "firstSeenDate": "2026-11-16",
@@ -86,78 +27,6 @@
       "occurrences": 3,
       "bodyHash": "3a9c4b6be27fc317",
       "bodyLength": 3564
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/news/barclays-scales-claude",
-      "normalizedTitle": "barclays scales claude",
-      "firstSeenDate": "2026-11-16",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 2,
-      "bodyHash": "7b996809a58bc87d",
-      "bodyLength": 4875
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/news/claude-frontier-academy",
-      "normalizedTitle": "claude frontier academy",
-      "firstSeenDate": "2026-11-16",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 2,
-      "bodyHash": "6f5717d8600089f3",
-      "bodyLength": 8179
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/news/public-benefit-fund",
-      "normalizedTitle": "public benefit fund",
-      "firstSeenDate": "2026-11-16",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 2,
-      "bodyHash": "3f28c0ebfa2ee55a",
-      "bodyLength": 2857
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-      "normalizedTitle": "christopher stubbs joins long term benefit trust",
-      "firstSeenDate": "2026-11-16",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 2,
-      "bodyHash": "b1bf3d55f07c37c6",
-      "bodyLength": 3880
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
-      "normalizedTitle": "coordinated vulnerability disclosure timelines",
-      "firstSeenDate": "2026-11-16",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 2,
-      "bodyHash": "b6297c0175435211",
-      "bodyLength": 3985
-    },
-    {
-      "normalizedUrl": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
-      "normalizedTitle": "how the claude code team thinks about verification",
-      "firstSeenDate": "2026-11-17",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 1,
-      "bodyHash": "0703f3de53cc8d2a",
-      "bodyLength": 13781
-    },
-    {
-      "normalizedUrl": "https://zerohedge.com/political/anthropic-paid-rubios-ex-chief-staffs-firm-740000-after-jensen-memo-it-lobbied-his-nsc",
-      "normalizedTitle": "anthropic paid rubio s ex chief of staff s firm 740k it lobbied his nsc",
-      "firstSeenDate": "2026-11-17",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 1,
-      "bodyHash": "c0bc881cf4362fe2",
-      "bodyLength": 11877
-    },
-    {
-      "normalizedUrl": "https://qiita.com/homhom44/items/f4780d9853b16d4650ff",
-      "normalizedTitle": "claude code の file has not been read yet file has been modified since read file unchanged since last read は放っておいてよい 気にしなくていい場合と 止まったときの直し方",
-      "firstSeenDate": "2026-11-17",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 1,
-      "bodyHash": "c7a6f3ce569b81cd",
-      "bodyLength": 5511
     },
     {
       "normalizedUrl": "https://anthropic.com/news/advancing-claude-for-financial-services",
@@ -176,15 +45,6 @@
       "occurrences": 9,
       "bodyHash": "cd061aa6804bade0",
       "bodyLength": 20027
-    },
-    {
-      "normalizedUrl": "https://qiita.com/guuguo/items/a1b0a6b3e41219379b16",
-      "normalizedTitle": "スマホから codex claude code antigravity を遠隔操作 承認できる oss コンソール agent control を作った 日本語ui対応",
-      "firstSeenDate": "2026-11-17",
-      "lastSeenDate": "2026-11-17",
-      "occurrences": 1,
-      "bodyHash": "110e49bd2ab13c91",
-      "bodyLength": 2744
     },
     {
       "normalizedUrl": "https://anthropic.com/research/building-strong-safety-evaluations",
@@ -1224,6 +1084,168 @@
       "occurrences": 1,
       "bodyHash": "c99901636a9e7edc",
       "bodyLength": 15672
+    },
+    {
+      "normalizedUrl": "https://dwarkesh.com/p/no-internal-external-gap",
+      "normalizedTitle": "anthropic and openai should release their secret internal models",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "cec425a6f43d7113",
+      "bodyLength": 20028
+    },
+    {
+      "normalizedUrl": "https://qiita.com/supportapp3/items/f0c4d59a1a43d08e9a9e",
+      "normalizedTitle": "claude code の対話画面に貼った api キーは claude history jsonl に平文で残る clear 後も キーで出てきて claude purge で消えた claude code 2 1 333で確認",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "2391a99d7400a55a",
+      "bodyLength": 8029
+    },
+    {
+      "normalizedUrl": "https://qiita.com/goyle/items/da52973940f65f698a7b",
+      "normalizedTitle": "claude desktop github mcp zenn連携で技術記事の投稿を自動化する方法",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "71988adf283f384a",
+      "bodyLength": 4207
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/research/wellbeing-ai-use",
+      "normalizedTitle": "wellbeing ai use",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "c2db0134736667a2",
+      "bodyLength": 17742
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/research/finding-logic-bugs",
+      "normalizedTitle": "finding logic bugs",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "e51f0f3ee04cb4da",
+      "bodyLength": 19852
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/news/redeploying-fable-5",
+      "normalizedTitle": "redeploying fable 5",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "81e459d49fcaa29b",
+      "bodyLength": 19245
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/news/fable-safeguards-jailbreak-framework",
+      "normalizedTitle": "fable safeguards jailbreak framework",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "e145d73f77ab2eec",
+      "bodyLength": 19900
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/research/accelerating-scientific-research",
+      "normalizedTitle": "accelerating scientific research",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "237a97e85c9901f3",
+      "bodyLength": 13833
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/news/claude-haiku-4-5",
+      "normalizedTitle": "claude haiku 4 5",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "5a90eb27a91c9a22",
+      "bodyLength": 7529
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/news/claude-opus-4-6",
+      "normalizedTitle": "claude opus 4 6",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "0a91eef532427382",
+      "bodyLength": 19912
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/news/claude-opus-5",
+      "normalizedTitle": "claude opus 5",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "a5a271270d909464",
+      "bodyLength": 17391
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/news/claude-corps",
+      "normalizedTitle": "claude corps",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "fb2609cd6092d7aa",
+      "bodyLength": 12434
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/news/claude-for-life-sciences",
+      "normalizedTitle": "claude for life sciences",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "4c78ba12922000f9",
+      "bodyLength": 12565
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/news/anthropic-cyber-mission",
+      "normalizedTitle": "anthropic cyber mission",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "1cf9c5989d0344fe",
+      "bodyLength": 15457
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/news/claude-sonnet-4-5",
+      "normalizedTitle": "claude sonnet 4 5",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "00f45cd647872a3b",
+      "bodyLength": 13807
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/news/healthcare-life-sciences",
+      "normalizedTitle": "healthcare life sciences",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "3630401ba5da3df5",
+      "bodyLength": 16894
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/news/finance-agents",
+      "normalizedTitle": "finance agents",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "48e3e53f77e8880b",
+      "bodyLength": 12590
+    },
+    {
+      "normalizedUrl": "https://qiita.com/y-furusawa-hajimari/items/7db071b42e02ff5b59f8",
+      "normalizedTitle": "ccar fを受験してきました anthropic資格",
+      "firstSeenDate": "2026-12-02",
+      "lastSeenDate": "2026-12-02",
+      "occurrences": 1,
+      "bodyHash": "429878aba8315869",
+      "bodyLength": 5880
     }
   ]
 }
