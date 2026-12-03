@@ -1089,9 +1089,9 @@
       "normalizedUrl": "https://dwarkesh.com/p/no-internal-external-gap",
       "normalizedTitle": "anthropic and openai should release their secret internal models",
       "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-02",
-      "occurrences": 1,
-      "bodyHash": "cec425a6f43d7113",
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 2,
+      "bodyHash": "1361a57c81d2be99",
       "bodyLength": 20028
     },
     {
@@ -1116,8 +1116,8 @@
       "normalizedUrl": "https://anthropic.com/research/wellbeing-ai-use",
       "normalizedTitle": "wellbeing ai use",
       "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-02",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 2,
       "bodyHash": "c2db0134736667a2",
       "bodyLength": 17742
     },
@@ -1125,8 +1125,8 @@
       "normalizedUrl": "https://anthropic.com/research/finding-logic-bugs",
       "normalizedTitle": "finding logic bugs",
       "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-02",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 2,
       "bodyHash": "e51f0f3ee04cb4da",
       "bodyLength": 19852
     },
@@ -1134,8 +1134,8 @@
       "normalizedUrl": "https://anthropic.com/news/redeploying-fable-5",
       "normalizedTitle": "redeploying fable 5",
       "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-02",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 2,
       "bodyHash": "81e459d49fcaa29b",
       "bodyLength": 19245
     },
@@ -1143,8 +1143,8 @@
       "normalizedUrl": "https://anthropic.com/news/fable-safeguards-jailbreak-framework",
       "normalizedTitle": "fable safeguards jailbreak framework",
       "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-02",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 2,
       "bodyHash": "e145d73f77ab2eec",
       "bodyLength": 19900
     },
@@ -1152,8 +1152,8 @@
       "normalizedUrl": "https://anthropic.com/research/accelerating-scientific-research",
       "normalizedTitle": "accelerating scientific research",
       "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-02",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 2,
       "bodyHash": "237a97e85c9901f3",
       "bodyLength": 13833
     },
@@ -1161,8 +1161,8 @@
       "normalizedUrl": "https://anthropic.com/news/claude-haiku-4-5",
       "normalizedTitle": "claude haiku 4 5",
       "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-02",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 2,
       "bodyHash": "5a90eb27a91c9a22",
       "bodyLength": 7529
     },
@@ -1170,8 +1170,8 @@
       "normalizedUrl": "https://anthropic.com/news/claude-opus-4-6",
       "normalizedTitle": "claude opus 4 6",
       "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-02",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 2,
       "bodyHash": "0a91eef532427382",
       "bodyLength": 19912
     },
@@ -1179,8 +1179,8 @@
       "normalizedUrl": "https://anthropic.com/news/claude-opus-5",
       "normalizedTitle": "claude opus 5",
       "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-02",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 2,
       "bodyHash": "a5a271270d909464",
       "bodyLength": 17391
     },
@@ -1188,8 +1188,8 @@
       "normalizedUrl": "https://anthropic.com/news/claude-corps",
       "normalizedTitle": "claude corps",
       "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-02",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 2,
       "bodyHash": "fb2609cd6092d7aa",
       "bodyLength": 12434
     },
@@ -1197,8 +1197,8 @@
       "normalizedUrl": "https://anthropic.com/news/claude-for-life-sciences",
       "normalizedTitle": "claude for life sciences",
       "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-02",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 2,
       "bodyHash": "4c78ba12922000f9",
       "bodyLength": 12565
     },
@@ -1206,8 +1206,8 @@
       "normalizedUrl": "https://anthropic.com/news/anthropic-cyber-mission",
       "normalizedTitle": "anthropic cyber mission",
       "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-02",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 2,
       "bodyHash": "1cf9c5989d0344fe",
       "bodyLength": 15457
     },
@@ -1246,6 +1246,78 @@
       "occurrences": 1,
       "bodyHash": "429878aba8315869",
       "bodyLength": 5880
+    },
+    {
+      "normalizedUrl": "https://dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669",
+      "normalizedTitle": "dev behind unofficial gta 6 pc port allegedly arrested over claude ai exploit",
+      "firstSeenDate": "2026-12-03",
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 1,
+      "bodyHash": "b3c7f756d7394915",
+      "bodyLength": 3147
+    },
+    {
+      "normalizedUrl": "https://qiita.com/norihito_wada/items/835320a8406b9d266b53",
+      "normalizedTitle": "claude認定 4試験 受験体験",
+      "firstSeenDate": "2026-12-03",
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 1,
+      "bodyHash": "3d5be801e977be0e",
+      "bodyLength": 2423
+    },
+    {
+      "normalizedUrl": "https://qiita.com/xeon_lagunas/items/0f53b9d27de9bbecde27",
+      "normalizedTitle": "claude md に書いても守られなかったので claude code の hooks で止めることにした",
+      "firstSeenDate": "2026-12-03",
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 1,
+      "bodyHash": "1ee3e6cdae2fd6e8",
+      "bodyLength": 6086
+    },
+    {
+      "normalizedUrl": "https://qiita.com/picnic/items/18ba57dd7a8d3db46ef4",
+      "normalizedTitle": "claude platform 向け terraform プロバイダーがベータ公開 iac 管理",
+      "firstSeenDate": "2026-12-03",
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 1,
+      "bodyHash": "d197c90e813dec2c",
+      "bodyLength": 4093
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/research/2026-midterms",
+      "normalizedTitle": "2026 midterms",
+      "firstSeenDate": "2026-12-03",
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 1,
+      "bodyHash": "f5aff1a4c5a6e932",
+      "bodyLength": 10557
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/research/honeytokens",
+      "normalizedTitle": "honeytokens",
+      "firstSeenDate": "2026-12-03",
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 1,
+      "bodyHash": "d9651baeafb35e6b",
+      "bodyLength": 8373
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "normalizedTitle": "joint statement post quantum cryptography",
+      "firstSeenDate": "2026-12-03",
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 1,
+      "bodyHash": "7c50450e7e120808",
+      "bodyLength": 563
+    },
+    {
+      "normalizedUrl": "https://qiita.com/schoo_hiroki_takizawa/items/df0550d90bfc36546c63",
+      "normalizedTitle": "claude code上で勤務するai秘書が 開発部長にインタビューしてみた 4か月使って何が変わったか",
+      "firstSeenDate": "2026-12-03",
+      "lastSeenDate": "2026-12-03",
+      "occurrences": 1,
+      "bodyHash": "4e700f2c21b04ca6",
+      "bodyLength": 4441
     }
   ]
 }
