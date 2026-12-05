@@ -4871,6 +4871,26 @@
       "examples": [
         "Claude認定試験記事：「カンで選択した設問」→「勘で選択した設問」"
       ]
+    },
+    {
+      "term": "Dario Amodei（姓の誤記）",
+      "rule": "Anthropic CEO の姓は「Amodei」。「Amare」は誤記",
+      "firstSeenDate": "2026-12-05",
+      "lastSeenDate": "2026-12-05",
+      "occurrences": 1,
+      "examples": [
+        "「Dario Amare」と記載されていたため「Dario Amodei」に修正"
+      ]
+    },
+    {
+      "term": "活発な科学ラボ（組織修飾語）",
+      "rule": "組織・機関の形容には「活発な」を使う。「活動的な」は人を主な対象とする形容詞",
+      "firstSeenDate": "2026-12-05",
+      "lastSeenDate": "2026-12-05",
+      "occurrences": 1,
+      "examples": [
+        "「活動的な科学ラボ」→「活発な科学ラボ」に修正"
+      ]
     }
   ]
 }
