@@ -4891,6 +4891,36 @@
       "examples": [
         "「活動的な科学ラボ」→「活発な科学ラボ」に修正"
       ]
+    },
+    {
+      "term": "暗いウェブ",
+      "rule": "「ダークウェブ」と表記する",
+      "firstSeenDate": "2026-12-06",
+      "lastSeenDate": "2026-12-06",
+      "occurrences": 1,
+      "examples": [
+        "dark web の標準日本語はカタカナ「ダークウェブ」。逐語訳「暗いウェブ」はカードタイトルおよび原題行に使用されていた"
+      ]
+    },
+    {
+      "term": "Ipo Close（原題）",
+      "rule": "IPO は略称につき全大文字「IPO Close」と表記",
+      "firstSeenDate": "2026-12-06",
+      "lastSeenDate": "2026-12-06",
+      "occurrences": 1,
+      "examples": [
+        "TCS/DXC/MOU/GLM/GSA と同パターンの略称大文字表記漏れ"
+      ]
+    },
+    {
+      "term": "Would Al agents（原題）",
+      "rule": "Al → AI と修正",
+      "firstSeenDate": "2026-12-06",
+      "lastSeenDate": "2026-12-06",
+      "occurrences": 1,
+      "examples": [
+        "原題メタ行内で AI が「Al」（L の字）に誤記されていた"
+      ]
     }
   ]
 }
