@@ -4981,6 +4981,66 @@
       "examples": [
         "Knuth記事内の箇条書きで「受付はバッチ制」→「受付をバッチ制」に修正"
       ]
+    },
+    {
+      "term": "代替適用した",
+      "rule": "「代替として適用した」と分けて表記するか「独自判断で変更を加えた」等に言い換える",
+      "firstSeenDate": "2026-12-10",
+      "lastSeenDate": "2026-12-10",
+      "occurrences": 1,
+      "examples": [
+        "「自らの判断を代替適用したことを」の複合動詞が不自然"
+      ]
+    },
+    {
+      "term": "決して〜かもしれない",
+      "rule": "「決して」（絶対否定）と「かもしれない」（蓋然性）は同一節内で共起しない",
+      "firstSeenDate": "2026-12-10",
+      "lastSeenDate": "2026-12-10",
+      "occurrences": 1,
+      "examples": [
+        "「決して気づかないかもしれない」が矛盾構造"
+      ]
+    },
+    {
+      "term": "Google Cloud's Agent Platform",
+      "rule": "英語所有格 's を除き「Google Cloud Agent Platform」と表記する（既知「Google's」ルールの派生形）",
+      "firstSeenDate": "2026-12-10",
+      "lastSeenDate": "2026-12-10",
+      "occurrences": 1,
+      "examples": [
+        "「Google Cloud's Agent Platform」に所有格が残っていた"
+      ]
+    },
+    {
+      "term": "Economics チーム（本文内）",
+      "rule": "カード見出しで「経済研究チーム」を使う場合、本文も「経済研究チーム」に統一する（既知ルールの適用漏れ）",
+      "firstSeenDate": "2026-12-10",
+      "lastSeenDate": "2026-12-10",
+      "occurrences": 1,
+      "examples": [
+        "本文に「Economics チームの公開論文数」と英語表記が残っていた"
+      ]
+    },
+    {
+      "term": "Agentツール",
+      "rule": "英字と日本語（カタカナ含む）の間には半角スペースを入れる",
+      "firstSeenDate": "2026-12-10",
+      "lastSeenDate": "2026-12-10",
+      "occurrences": 1,
+      "examples": [
+        "「Agentツール起動サブエージェント」でスペース欠落"
+      ]
+    },
+    {
+      "term": "およびオープンウェイト",
+      "rule": "接続詞「および」の直後に余分なスペースを入れない（既知の「や」「と」ルールを「および」にも適用）",
+      "firstSeenDate": "2026-12-10",
+      "lastSeenDate": "2026-12-10",
+      "occurrences": 1,
+      "examples": [
+        "「および オープンウェイト 6 モデル」に余分スペースが混入"
+      ]
     }
   ]
 }
