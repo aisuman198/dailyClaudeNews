@@ -5041,6 +5041,56 @@
       "examples": [
         "「および オープンウェイト 6 モデル」に余分スペースが混入"
       ]
+    },
+    {
+      "term": "Genenchtech",
+      "rule": "正しい表記は「Genentech」（Roche傘下バイオテク企業名）",
+      "firstSeenDate": "2026-12-11",
+      "lastSeenDate": "2026-12-11",
+      "occurrences": 1,
+      "examples": [
+        "MHS記事内で「Genenchtech」と余分な文字が混入していた"
+      ]
+    },
+    {
+      "term": "ミシガンREP",
+      "rule": "「ミシガン州共和党議員」と日本語で表記する",
+      "firstSeenDate": "2026-12-11",
+      "lastSeenDate": "2026-12-11",
+      "occurrences": 1,
+      "examples": [
+        "TRACE Act記事でREP（Republican略称）が英語のまま使用されていた"
+      ]
+    },
+    {
+      "term": "Chinese models",
+      "rule": "日本語本文内の英語表現は日本語に統一。「中国製モデル」と表記する",
+      "firstSeenDate": "2026-12-11",
+      "lastSeenDate": "2026-12-11",
+      "occurrences": 1,
+      "examples": [
+        "TRACE Act記事本文内に英語句が混入していた"
+      ]
+    },
+    {
+      "term": "高度制限コンピューティングクラスター",
+      "rule": "「高度に制限されたコンピューティングクラスター」と形容詞節を補う",
+      "firstSeenDate": "2026-12-11",
+      "lastSeenDate": "2026-12-11",
+      "occurrences": 1,
+      "examples": [
+        "リスクレポート記事で「高度制限」という不自然な複合語が使われていた"
+      ]
+    },
+    {
+      "term": "TIMEは称賛や賞ではないと説明している",
+      "rule": "主語の対象を明示し「TIMEはこの企画が称賛や賞ではないと説明している」と表記する",
+      "firstSeenDate": "2026-12-11",
+      "lastSeenDate": "2026-12-11",
+      "occurrences": 1,
+      "examples": [
+        "TIME記事末尾で何が称賛でないかが不明瞭だった"
+      ]
     }
   ]
 }
