@@ -5091,6 +5091,16 @@
       "examples": [
         "TIME記事末尾で何が称賛でないかが不明瞭だった"
       ]
+    },
+    {
+      "term": "entirely inadequate / deeply disturbing",
+      "rule": "引用内英文の日本語訳を先出しし英語を括弧内に後置する",
+      "firstSeenDate": "2026-12-12",
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 1,
+      "examples": [
+        "「entirely inadequate（まったく不十分）」「deeply disturbing（きわめて憂慮すべき）」が英語先出しになっていたため修正"
+      ]
     }
   ]
 }

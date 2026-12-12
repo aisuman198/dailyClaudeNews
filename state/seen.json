@@ -50,8 +50,8 @@
       "normalizedUrl": "https://anthropic.com/news/ipo-close",
       "normalizedTitle": "ipo close",
       "firstSeenDate": "2026-11-20",
-      "lastSeenDate": "2026-12-11",
-      "occurrences": 13,
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 14,
       "bodyHash": "45506cf7d63bc3ba",
       "bodyLength": 3563
     },
@@ -83,24 +83,6 @@
       "bodyLength": 4540
     },
     {
-      "normalizedUrl": "https://github.com/lsernau/grh-lean",
-      "normalizedTitle": "much shorter version of grh lean verification from anthropic",
-      "firstSeenDate": "2026-11-25",
-      "lastSeenDate": "2026-11-27",
-      "occurrences": 3,
-      "bodyHash": "f13f948eff01072b",
-      "bodyLength": 2125
-    },
-    {
-      "normalizedUrl": "https://qiita.com/homhom44/items/3685f059d5cc95451691",
-      "normalizedTitle": "anthropic sdk で streaming is strongly recommended for operations that may take longer than 10 minutes が出たときの直し方 hi だけでも出る理由と messages stream",
-      "firstSeenDate": "2026-11-25",
-      "lastSeenDate": "2026-11-27",
-      "occurrences": 3,
-      "bodyHash": "d41197b3e0cacb1b",
-      "bodyLength": 6181
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/migrating-api-to-rust",
       "normalizedTitle": "migrating api to rust",
       "firstSeenDate": "2026-11-25",
@@ -119,15 +101,6 @@
       "bodyLength": 4386
     },
     {
-      "normalizedUrl": "https://qiita.com/homhom44/items/f61e4877d7400be7f4c8",
-      "normalizedTitle": "claude code action で sdk execution error と claude code native binary not found at home runner local bin claude が出たときの直し方 sha 固定と本当の原因の見つけ方",
-      "firstSeenDate": "2026-11-26",
-      "lastSeenDate": "2026-11-27",
-      "occurrences": 2,
-      "bodyHash": "6b9db6491aa3f84f",
-      "bodyLength": 5958
-    },
-    {
       "normalizedUrl": "https://twitter.com/RealAstropulse/status/2126119408997466389",
       "normalizedTitle": "claude sabotaging ml research tasks",
       "firstSeenDate": "2026-11-27",
@@ -144,24 +117,6 @@
       "occurrences": 2,
       "bodyHash": "986243e1e018e05a",
       "bodyLength": 13953
-    },
-    {
-      "normalizedUrl": "https://emergent.sh/news/claude-code-skills-now-sharable-across-teams",
-      "normalizedTitle": "claude code skills now sharable across teams",
-      "firstSeenDate": "2026-11-27",
-      "lastSeenDate": "2026-11-27",
-      "occurrences": 1,
-      "bodyHash": "f1c561969c4091fc",
-      "bodyLength": 6335
-    },
-    {
-      "normalizedUrl": "https://qiita.com/tadanok/items/77fa2c7a9d0acd0e3cde",
-      "normalizedTitle": "特別編 ai と長編小説を 1 本書き上げるまで claude code codex claude ai とスキルで品質を支えた話",
-      "firstSeenDate": "2026-11-27",
-      "lastSeenDate": "2026-11-27",
-      "occurrences": 1,
-      "bodyHash": "722656bf150e3ce4",
-      "bodyLength": 8210
     },
     {
       "normalizedUrl": "https://qiita.com/supportapp3/items/48ddf2dba69dc2382f41",
@@ -964,8 +919,8 @@
       "normalizedUrl": "https://anthropic.com/research/social-science-rct",
       "normalizedTitle": "social science rct",
       "firstSeenDate": "2026-12-07",
-      "lastSeenDate": "2026-12-11",
-      "occurrences": 5,
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 6,
       "bodyHash": "cb9429263f26bafc",
       "bodyLength": 19646
     },
@@ -973,8 +928,8 @@
       "normalizedUrl": "https://anthropic.com/research/working-papers/2026-03",
       "normalizedTitle": "2026 03",
       "firstSeenDate": "2026-12-07",
-      "lastSeenDate": "2026-12-11",
-      "occurrences": 5,
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 6,
       "bodyHash": "6462cea1e2a131d1",
       "bodyLength": 2418
     },
@@ -1061,8 +1016,8 @@
       "normalizedUrl": "https://anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
       "normalizedTitle": "new dwarf planet hidden in public data",
       "firstSeenDate": "2026-12-08",
-      "lastSeenDate": "2026-12-11",
-      "occurrences": 4,
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 5,
       "bodyHash": "8c78d5b62b68da0d",
       "bodyLength": 13100
     },
@@ -1070,8 +1025,8 @@
       "normalizedUrl": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
       "normalizedTitle": "perplexity builds and secures ai search with codex and daybreak",
       "firstSeenDate": "2026-12-08",
-      "lastSeenDate": "2026-12-11",
-      "occurrences": 4,
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 5,
       "bodyHash": "84f3d309b0cd1c94",
       "bodyLength": 3814
     },
@@ -1158,8 +1113,8 @@
       "normalizedUrl": "https://anthropic.com/research/working-papers/2026-02",
       "normalizedTitle": "2026 02",
       "firstSeenDate": "2026-12-09",
-      "lastSeenDate": "2026-12-11",
-      "occurrences": 3,
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 4,
       "bodyHash": "fcd059142004efad",
       "bodyLength": 2537
     },
@@ -1167,8 +1122,8 @@
       "normalizedUrl": "https://anthropic.com/research/working-papers/2026-01",
       "normalizedTitle": "2026 01",
       "firstSeenDate": "2026-12-09",
-      "lastSeenDate": "2026-12-11",
-      "occurrences": 3,
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 4,
       "bodyHash": "b436b1434fbd64ee",
       "bodyLength": 1957
     },
@@ -1176,8 +1131,8 @@
       "normalizedUrl": "https://anthropic.com/research/multi-agent-governance",
       "normalizedTitle": "multi agent governance",
       "firstSeenDate": "2026-12-09",
-      "lastSeenDate": "2026-12-11",
-      "occurrences": 3,
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 4,
       "bodyHash": "c0e5b6ac8c234334",
       "bodyLength": 20027
     },
@@ -1239,8 +1194,8 @@
       "normalizedUrl": "https://anthropic.com/research/acceleration-in-ai-capabilities",
       "normalizedTitle": "acceleration in ai capabilities",
       "firstSeenDate": "2026-12-10",
-      "lastSeenDate": "2026-12-11",
-      "occurrences": 2,
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 3,
       "bodyHash": "3b2945bca1380bfb",
       "bodyLength": 8683
     },
@@ -1248,8 +1203,8 @@
       "normalizedUrl": "https://anthropic.com/research/working-papers/2026-04",
       "normalizedTitle": "2026 04",
       "firstSeenDate": "2026-12-10",
-      "lastSeenDate": "2026-12-11",
-      "occurrences": 2,
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 3,
       "bodyHash": "e77a14fefa0fed29",
       "bodyLength": 1951
     },
@@ -1284,10 +1239,10 @@
       "normalizedUrl": "https://twitter.com/jcenters/status/2131159012800626885",
       "normalizedTitle": "claude suspected i was removing drm from kindle books i own shut itself down",
       "firstSeenDate": "2026-12-11",
-      "lastSeenDate": "2026-12-11",
-      "occurrences": 1,
-      "bodyHash": "4d0e2e55a6f92b7d",
-      "bodyLength": 1455
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 2,
+      "bodyHash": "e84b0f5d08be52a5",
+      "bodyLength": 1677
     },
     {
       "normalizedUrl": "https://alignment.anthropic.com/2026/pretraining-misalignment",
@@ -1302,8 +1257,8 @@
       "normalizedUrl": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
       "normalizedTitle": "openai s gpt 6 3 astra is 1 point behind claude fable 5 2 at 4x lower cost task",
       "firstSeenDate": "2026-12-11",
-      "lastSeenDate": "2026-12-11",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 2,
       "bodyHash": "1a92a8fdcd0f9248",
       "bodyLength": 5432
     },
@@ -1320,8 +1275,8 @@
       "normalizedUrl": "https://anthropic.com/news/model-hardware-standard-research-preview",
       "normalizedTitle": "model hardware standard research preview",
       "firstSeenDate": "2026-12-11",
-      "lastSeenDate": "2026-12-11",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 2,
       "bodyHash": "206c6a5bad1a7e92",
       "bodyLength": 13365
     },
@@ -1329,8 +1284,8 @@
       "normalizedUrl": "https://anthropic.com/news/risk-report-updates",
       "normalizedTitle": "risk report updates",
       "firstSeenDate": "2026-12-11",
-      "lastSeenDate": "2026-12-11",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 2,
       "bodyHash": "090fc272f6bc2786",
       "bodyLength": 5604
     },
@@ -1342,6 +1297,51 @@
       "occurrences": 1,
       "bodyHash": "4a4cf30ef4f099b7",
       "bodyLength": 6719
+    },
+    {
+      "normalizedUrl": "https://claude.com/pricing",
+      "normalizedTitle": "claude ultra plan now only 10x pro",
+      "firstSeenDate": "2026-12-12",
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 1,
+      "bodyHash": "2c86e98f7776377d",
+      "bodyLength": 19278
+    },
+    {
+      "normalizedUrl": "https://qiita.com/ruih8gta/items/0f5f807710e26e24f611",
+      "normalizedTitle": "codex と claude code の 2026 年の追加機能まとめ",
+      "firstSeenDate": "2026-12-12",
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 1,
+      "bodyHash": "4c7f4ea67a21a0d8",
+      "bodyLength": 6647
+    },
+    {
+      "normalizedUrl": "https://qiita.com/kamijo-aoto/items/567df908b074c2b2cd4f",
+      "normalizedTitle": "codex cli を windows の powershell 5 1 で動かすと 日本語が黙って化ける 終了コード 0",
+      "firstSeenDate": "2026-12-12",
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 1,
+      "bodyHash": "1bdca4bc993ab302",
+      "bodyLength": 6009
+    },
+    {
+      "normalizedUrl": "https://qiita.com/kinamocchi_tech/items/f57ddd421aa788b97a2c",
+      "normalizedTitle": "ai安全性の通知表 トップのanthropicも実はc 止まり",
+      "firstSeenDate": "2026-12-12",
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 1,
+      "bodyHash": "7f682ffe6a1ea9c4",
+      "bodyLength": 8114
+    },
+    {
+      "normalizedUrl": "https://qiita.com/chyk/items/e2233e59a718b7159bde",
+      "normalizedTitle": "claude code に材料をそろえさせて 人は判断に集中する",
+      "firstSeenDate": "2026-12-12",
+      "lastSeenDate": "2026-12-12",
+      "occurrences": 1,
+      "bodyHash": "5d4ebe6cf64eab89",
+      "bodyLength": 3820
     }
   ]
 }
