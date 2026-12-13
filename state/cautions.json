@@ -5101,6 +5101,26 @@
       "examples": [
         "「entirely inadequate（まったく不十分）」「deeply disturbing（きわめて憂慮すべき）」が英語先出しになっていたため修正"
       ]
+    },
+    {
+      "term": "CCDV-F",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-13",
+      "lastSeenDate": "2026-12-13",
+      "occurrences": 1,
+      "examples": [
+        "Claude Certified Developer – Foundations の略称として今号初出。CCAR-F と同系列の新認定資格略称"
+      ]
+    },
+    {
+      "term": "Caprock",
+      "rule": "原文ままで保持",
+      "firstSeenDate": "2026-12-13",
+      "lastSeenDate": "2026-12-13",
+      "occurrences": 1,
+      "examples": [
+        "Claude Code/Codex セッション可視化デスクトップアプリ名として今号初出"
+      ]
     }
   ]
 }
