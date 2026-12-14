@@ -138,7 +138,6 @@ async function main(): Promise<void> {
 
     phase.current = 'write'
     const filePath = await write(correctedMarkdown, today, {
-      model: modelUsed,
       // 実際に表示される件数 (本文取得失敗で除外したものは含まない)
       freshCount: freshEnriched.length,
       recurringCount: recurringEnriched.length,
@@ -200,7 +199,6 @@ async function main(): Promise<void> {
         articleUrl,
         freshCount: freshEnriched.length,
         recurringCount: recurringEnriched.length,
-        model: modelUsed,
       })
       // 通知の失敗で実行全体を失敗扱いにはしない（記事の公開自体は成功しているため）。
       log(

@@ -160,7 +160,6 @@ export type SuccessContext = {
   articleUrl: string
   freshCount: number
   recurringCount: number
-  model: string
 }
 
 export function buildSuccessPayload(ctx: SuccessContext): DiscordPayload {
@@ -169,7 +168,7 @@ export function buildSuccessPayload(ctx: SuccessContext): DiscordPayload {
   return {
     content: [
       `📰 **${ctx.date} の AI ニュースまとめ**を公開しました`,
-      `新規 ${ctx.freshCount} 件 / 継続 ${ctx.recurringCount} 件 (model: ${ctx.model})`,
+      `新規 ${ctx.freshCount} 件 / 継続 ${ctx.recurringCount} 件`,
       ctx.articleUrl,
     ].join('\n'),
   }

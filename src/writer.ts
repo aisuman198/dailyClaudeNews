@@ -11,7 +11,6 @@ export function formatDate(d: Date): string {
 
 type FrontmatterInput = {
   date: string
-  model: string
   freshCount: number
   recurringCount: number
   heroImages?: (string | null)[]
@@ -30,7 +29,6 @@ function frontmatter(fm: FrontmatterInput): string {
     `layout: daily`,
     `date: ${fm.date}`,
     'generated_by: dailyClaudeNews v0.1',
-    `model: ${fm.model}`,
     `fresh_count: ${fm.freshCount}`,
     `recurring_count: ${fm.recurringCount}`,
   ]
@@ -58,7 +56,6 @@ export async function write(
   markdown: string,
   date: Date,
   meta: {
-    model: string
     freshCount: number
     recurringCount: number
     heroImages?: (string | null)[]
