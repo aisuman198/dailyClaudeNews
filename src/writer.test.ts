@@ -29,7 +29,6 @@ describe('writer', () => {
   it('write creates file with frontmatter and trailing newline', async () => {
     const { write } = await importFresh()
     const file = await write('## hello\n\nworld', new Date(2026, 5, 1), {
-      model: 'claude-sonnet-4-6',
       freshCount: 3,
       recurringCount: 2,
     })
@@ -37,7 +36,7 @@ describe('writer', () => {
     const content = await fs.readFile(file, 'utf8')
     expect(content).toMatch(/^---\n/)
     expect(content).toContain('date: 2026-06-01')
-    expect(content).toContain('model: claude-sonnet-4-6')
+    expect(content).not.toContain('model:')
     expect(content).toContain('fresh_count: 3')
     expect(content).toContain('recurring_count: 2')
     expect(content).toContain('layout: daily')
@@ -49,7 +48,7 @@ describe('writer', () => {
   it('write overwrites existing file (idempotent)', async () => {
     const { write } = await importFresh()
     const d = new Date(2026, 5, 1)
-    const meta = { model: 'm', freshCount: 0, recurringCount: 0 }
+    const meta = { freshCount: 0, recurringCount: 0 }
     const first = await write('first', d, meta)
     const second = await write('second', d, meta)
     expect(first).toBe(second)
@@ -61,7 +60,6 @@ describe('writer', () => {
   it('writes hero_images array when provided', async () => {
     const { write } = await importFresh()
     const file = await write('## hello', new Date(2026, 5, 1), {
-      model: 'm',
       freshCount: 0,
       recurringCount: 0,
       heroImages: [
@@ -80,7 +78,6 @@ describe('writer', () => {
   it('omits hero_images when not provided', async () => {
     const { write } = await importFresh()
     const file = await write('## hello', new Date(2026, 5, 1), {
-      model: 'm',
       freshCount: 0,
       recurringCount: 0,
     })
@@ -91,7 +88,6 @@ describe('writer', () => {
   it('writes hero_matches block when provided', async () => {
     const { write } = await importFresh()
     const file = await write('## hello', new Date(2026, 5, 1), {
-      model: 'm',
       freshCount: 0,
       recurringCount: 0,
       heroMatches: [
@@ -115,7 +111,6 @@ describe('writer', () => {
   it('omits hero_matches when not provided', async () => {
     const { write } = await importFresh()
     const file = await write('## hello', new Date(2026, 5, 1), {
-      model: 'm',
       freshCount: 0,
       recurringCount: 0,
     })
@@ -126,7 +121,6 @@ describe('writer', () => {
   it('escapes double quotes and backslashes in image URLs', async () => {
     const { write } = await importFresh()
     const file = await write('x', new Date(2026, 5, 1), {
-      model: 'm',
       freshCount: 0,
       recurringCount: 0,
       heroImages: ['https://x/a"b\\c.png', null, null],

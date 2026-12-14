@@ -178,12 +178,12 @@ describe('buildSuccessPayload', () => {
       articleUrl: 'https://aisuman198.github.io/dailyClaudeNews/daily/2026-07-29.html',
       freshCount: 7,
       recurringCount: 3,
-      model: 'claude-sonnet-4-6',
     })
 
     expect(payload.content).toContain('https://aisuman198.github.io/dailyClaudeNews/daily/2026-07-29.html')
     expect(payload.content).toContain('2026-07-29')
     expect(payload.content).toContain('新規 7 件 / 継続 3 件')
+    expect(payload.content).not.toContain('model')
     // 記事ページを Discord にカード展開させたいので埋め込みは付けない
     expect(payload.embeds).toBeUndefined()
   })
@@ -208,7 +208,6 @@ describe('通知先チャンネルの振り分け', () => {
         articleUrl: 'https://example.com/daily/2026-07-29.html',
         freshCount: 1,
         recurringCount: 0,
-        model: 'claude-sonnet-4-6',
       },
       deps,
     )
@@ -226,7 +225,7 @@ describe('通知先チャンネルの振り分け', () => {
 
     const a = await notifyDiscordFailure(sampleFailure(null), deps)
     const b = await notifyDiscordSuccess(
-      { date: '2026-07-29', articleUrl: 'https://example.com/x.html', freshCount: 0, recurringCount: 0, model: 'm' },
+      { date: '2026-07-29', articleUrl: 'https://example.com/x.html', freshCount: 0, recurringCount: 0 },
       deps,
     )
 
@@ -241,7 +240,7 @@ describe('通知先チャンネルの振り分け', () => {
     const { notifyDiscordSuccess } = await loadDiscord()
     const deps = stubFetch()
     const result = await notifyDiscordSuccess(
-      { date: '2026-07-29', articleUrl: 'https://example.com/x.html', freshCount: 0, recurringCount: 0, model: 'm' },
+      { date: '2026-07-29', articleUrl: 'https://example.com/x.html', freshCount: 0, recurringCount: 0 },
       deps,
     )
     expect(result).toEqual({ ok: false, reason: 'Webhook URL が未設定' })
