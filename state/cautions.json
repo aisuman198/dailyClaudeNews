@@ -5121,6 +5121,36 @@
       "examples": [
         "Claude Code/Codex セッション可視化デスクトップアプリ名として今号初出"
       ]
+    },
+    {
+      "term": "Claude Academy",
+      "rule": "原文ママで保持・要確認フラグ",
+      "firstSeenDate": "2026-12-14",
+      "lastSeenDate": "2026-12-14",
+      "occurrences": 1,
+      "examples": [
+        "認定試験記事のコース修了バッジ提供元として初出"
+      ]
+    },
+    {
+      "term": "The Anthropic Institute",
+      "rule": "原文ママで保持・要確認フラグ",
+      "firstSeenDate": "2026-12-14",
+      "lastSeenDate": "2026-12-14",
+      "occurrences": 1,
+      "examples": [
+        "Working Paper 2026-04 の発行機関名として初出"
+      ]
+    },
+    {
+      "term": "AECI（Anthropic 版 Epoch Capabilities Index）",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-14",
+      "lastSeenDate": "2026-12-14",
+      "occurrences": 1,
+      "examples": [
+        "再帰的自己改善論文の能力指標名として初出"
+      ]
     }
   ]
 }
