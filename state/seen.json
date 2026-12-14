@@ -101,78 +101,6 @@
       "bodyLength": 4386
     },
     {
-      "normalizedUrl": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "normalizedTitle": "does task framing change how claude code works a preliminary study",
-      "firstSeenDate": "2026-11-28",
-      "lastSeenDate": "2026-11-29",
-      "occurrences": 2,
-      "bodyHash": "272714af393fd51b",
-      "bodyLength": 10643
-    },
-    {
-      "normalizedUrl": "https://qiita.com/macha_soda7/items/1d8fef12891ed062eaf3",
-      "normalizedTitle": "機械工学科の大学生がccdv f claude公式認定資格 に挑戦してみた",
-      "firstSeenDate": "2026-11-28",
-      "lastSeenDate": "2026-11-29",
-      "occurrences": 2,
-      "bodyHash": "35fef2f7e0036562",
-      "bodyLength": 4099
-    },
-    {
-      "normalizedUrl": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "normalizedTitle": "mit cryptography workshop had a panel on understanding the anthropic results",
-      "firstSeenDate": "2026-11-29",
-      "lastSeenDate": "2026-11-29",
-      "occurrences": 1,
-      "bodyHash": "12d6fa184f79ebc5",
-      "bodyLength": 2069
-    },
-    {
-      "normalizedUrl": "https://twitter.com/PatrickToulme/status/2126897383137071544",
-      "normalizedTitle": "claude may be putting a negative weight on solutions that are too correct",
-      "firstSeenDate": "2026-11-29",
-      "lastSeenDate": "2026-11-29",
-      "occurrences": 1,
-      "bodyHash": "2732d553845974d0",
-      "bodyLength": 4258
-    },
-    {
-      "normalizedUrl": "https://qiita.com/chooser/items/74db2a4fcd03abe7008a",
-      "normalizedTitle": "claude で作ったツールを mac や windows のアプリとして入れる install as app の入れ方と消し方",
-      "firstSeenDate": "2026-11-29",
-      "lastSeenDate": "2026-11-29",
-      "occurrences": 1,
-      "bodyHash": "f6c4ca48e8c0f59e",
-      "bodyLength": 8804
-    },
-    {
-      "normalizedUrl": "https://qiita.com/yun0917/items/dccd170d915142fd52de",
-      "normalizedTitle": "claudeのteamプランで出来るガバナンス",
-      "firstSeenDate": "2026-11-29",
-      "lastSeenDate": "2026-11-29",
-      "occurrences": 1,
-      "bodyHash": "05dcc155da099670",
-      "bodyLength": 5325
-    },
-    {
-      "normalizedUrl": "https://qiita.com/sandscale/items/6037edba9d71e1e8fd89",
-      "normalizedTitle": "codex cli をクラウドの microvm で動かす sandscale ワークスペースで codex exec する手順",
-      "firstSeenDate": "2026-11-29",
-      "lastSeenDate": "2026-11-29",
-      "occurrences": 1,
-      "bodyHash": "79bde04472442fd3",
-      "bodyLength": 3722
-    },
-    {
-      "normalizedUrl": "https://qiita.com/supportapp3/items/97964f009cc5ecdf9245",
-      "normalizedTitle": "codex cli はシェルの環境変数を codex shell snapshots に平文で書き出す bashrc の api キーも入り 強制終了すると残った codex cli 0 172 0で確認",
-      "firstSeenDate": "2026-11-29",
-      "lastSeenDate": "2026-11-29",
-      "occurrences": 1,
-      "bodyHash": "e82b719a4bb08a26",
-      "bodyLength": 8240
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/writing-tools-for-agents",
       "normalizedTitle": "writing tools for agents",
       "firstSeenDate": "2026-11-29",
@@ -874,8 +802,8 @@
       "normalizedUrl": "https://anthropic.com/research/working-papers/2026-03",
       "normalizedTitle": "2026 03",
       "firstSeenDate": "2026-12-07",
-      "lastSeenDate": "2026-12-13",
-      "occurrences": 7,
+      "lastSeenDate": "2026-12-14",
+      "occurrences": 8,
       "bodyHash": "6462cea1e2a131d1",
       "bodyLength": 2418
     },
@@ -962,8 +890,8 @@
       "normalizedUrl": "https://anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
       "normalizedTitle": "new dwarf planet hidden in public data",
       "firstSeenDate": "2026-12-08",
-      "lastSeenDate": "2026-12-13",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-14",
+      "occurrences": 7,
       "bodyHash": "8c78d5b62b68da0d",
       "bodyLength": 13100
     },
@@ -971,8 +899,8 @@
       "normalizedUrl": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
       "normalizedTitle": "perplexity builds and secures ai search with codex and daybreak",
       "firstSeenDate": "2026-12-08",
-      "lastSeenDate": "2026-12-13",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-14",
+      "occurrences": 7,
       "bodyHash": "84f3d309b0cd1c94",
       "bodyLength": 3814
     },
@@ -1059,8 +987,8 @@
       "normalizedUrl": "https://anthropic.com/research/working-papers/2026-02",
       "normalizedTitle": "2026 02",
       "firstSeenDate": "2026-12-09",
-      "lastSeenDate": "2026-12-13",
-      "occurrences": 5,
+      "lastSeenDate": "2026-12-14",
+      "occurrences": 6,
       "bodyHash": "fcd059142004efad",
       "bodyLength": 2537
     },
@@ -1068,8 +996,8 @@
       "normalizedUrl": "https://anthropic.com/research/working-papers/2026-01",
       "normalizedTitle": "2026 01",
       "firstSeenDate": "2026-12-09",
-      "lastSeenDate": "2026-12-13",
-      "occurrences": 5,
+      "lastSeenDate": "2026-12-14",
+      "occurrences": 6,
       "bodyHash": "b436b1434fbd64ee",
       "bodyLength": 1957
     },
@@ -1077,8 +1005,8 @@
       "normalizedUrl": "https://anthropic.com/research/multi-agent-governance",
       "normalizedTitle": "multi agent governance",
       "firstSeenDate": "2026-12-09",
-      "lastSeenDate": "2026-12-13",
-      "occurrences": 5,
+      "lastSeenDate": "2026-12-14",
+      "occurrences": 6,
       "bodyHash": "c0e5b6ac8c234334",
       "bodyLength": 20027
     },
@@ -1140,8 +1068,8 @@
       "normalizedUrl": "https://anthropic.com/research/acceleration-in-ai-capabilities",
       "normalizedTitle": "acceleration in ai capabilities",
       "firstSeenDate": "2026-12-10",
-      "lastSeenDate": "2026-12-13",
-      "occurrences": 4,
+      "lastSeenDate": "2026-12-14",
+      "occurrences": 5,
       "bodyHash": "3b2945bca1380bfb",
       "bodyLength": 8683
     },
@@ -1149,10 +1077,10 @@
       "normalizedUrl": "https://anthropic.com/research/working-papers/2026-04",
       "normalizedTitle": "2026 04",
       "firstSeenDate": "2026-12-10",
-      "lastSeenDate": "2026-12-13",
-      "occurrences": 4,
-      "bodyHash": "e77a14fefa0fed29",
-      "bodyLength": 1951
+      "lastSeenDate": "2026-12-14",
+      "occurrences": 5,
+      "bodyHash": "dcd7413454f0e734",
+      "bodyLength": 1808
     },
     {
       "normalizedUrl": "https://qiita.com/shohei_yamamoto/items/66d1dd561a7eaf854381",
@@ -1221,8 +1149,8 @@
       "normalizedUrl": "https://anthropic.com/news/model-hardware-standard-research-preview",
       "normalizedTitle": "model hardware standard research preview",
       "firstSeenDate": "2026-12-11",
-      "lastSeenDate": "2026-12-13",
-      "occurrences": 3,
+      "lastSeenDate": "2026-12-14",
+      "occurrences": 4,
       "bodyHash": "206c6a5bad1a7e92",
       "bodyLength": 13365
     },
@@ -1230,8 +1158,8 @@
       "normalizedUrl": "https://anthropic.com/news/risk-report-updates",
       "normalizedTitle": "risk report updates",
       "firstSeenDate": "2026-12-11",
-      "lastSeenDate": "2026-12-13",
-      "occurrences": 3,
+      "lastSeenDate": "2026-12-14",
+      "occurrences": 4,
       "bodyHash": "090fc272f6bc2786",
       "bodyLength": 5604
     },
@@ -1315,6 +1243,33 @@
       "occurrences": 1,
       "bodyHash": "3325d99acbf6885f",
       "bodyLength": 4559
+    },
+    {
+      "normalizedUrl": "https://qiita.com/maskot1977/items/346aa5309c8221157dad",
+      "normalizedTitle": "ccdv f対策 anthropicの認定試験は全部で5つ associate developer architectの違いを整理する",
+      "firstSeenDate": "2026-12-14",
+      "lastSeenDate": "2026-12-14",
+      "occurrences": 1,
+      "bodyHash": "8e3ac52f15573bef",
+      "bodyLength": 10649
+    },
+    {
+      "normalizedUrl": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "normalizedTitle": "at coderabbit a designer turns ideas into software with codex",
+      "firstSeenDate": "2026-12-14",
+      "lastSeenDate": "2026-12-14",
+      "occurrences": 1,
+      "bodyHash": "cf51f6f163d33438",
+      "bodyLength": 5756
+    },
+    {
+      "normalizedUrl": "https://qiita.com/ps010/items/6b10bc35dd996cbc5039",
+      "normalizedTitle": "ドキュメント駆動でai開発したらトークン消費が怖すぎる話 codexのモデル使い分けと 上限到達時の緊急避難",
+      "firstSeenDate": "2026-12-14",
+      "lastSeenDate": "2026-12-14",
+      "occurrences": 1,
+      "bodyHash": "0582d4b01f53061f",
+      "bodyLength": 4635
     }
   ]
 }
