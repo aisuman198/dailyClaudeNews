@@ -5151,6 +5151,116 @@
       "examples": [
         "再帰的自己改善論文の能力指標名として初出"
       ]
+    },
+    {
+      "term": "GPT-6.3 Astra",
+      "rule": "原文ママで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-15",
+      "lastSeenDate": "2026-12-15",
+      "occurrences": 1,
+      "examples": [
+        "既知 GPT-6.2 Astra の新マイナーバージョン、初出"
+      ]
+    },
+    {
+      "term": "GPT-Live",
+      "rule": "原文ママで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-15",
+      "lastSeenDate": "2026-12-15",
+      "occurrences": 1,
+      "examples": [
+        "既知 GPT-Live-1 と表記が異なる、初出"
+      ]
+    },
+    {
+      "term": "Model Hardware Standard（MHS）",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-15",
+      "lastSeenDate": "2026-12-15",
+      "occurrences": 1,
+      "examples": [
+        "物理機器操作の共通仕様名として��出"
+      ]
+    },
+    {
+      "term": "Skydive",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-15",
+      "lastSeenDate": "2026-12-15",
+      "occurrences": 1,
+      "examples": [
+        "Mac 版 ChatGPT の新機能名として初出"
+      ]
+    },
+    {
+      "term": "mReview",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-15",
+      "lastSeenDate": "2026-12-15",
+      "occurrences": 1,
+      "examples": [
+        "Meesho のコードレビューシステム名、初出"
+      ]
+    },
+    {
+      "term": "Decisions API / CARE 仕様",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-15",
+      "lastSeenDate": "2026-12-15",
+      "occurrences": 1,
+      "examples": [
+        "OpenAI 製品名・Ollive の仕様名として初出"
+      ]
+    },
+    {
+      "term": "OneClickVisa / GTG-23003 / Skala Technologies LLC",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-15",
+      "lastSeenDate": "2026-12-15",
+      "occurrences": 1,
+      "examples": [
+        "ロシア勧誘作戦記事の固有名詞、初出"
+      ]
+    },
+    {
+      "term": "前線組織→フロント組織",
+      "rule": "front organization は「フロント組織」と訳す",
+      "firstSeenDate": "2026-12-15",
+      "lastSeenDate": "2026-12-15",
+      "occurrences": 1,
+      "examples": [
+        "「前線」は誤訳のため修正"
+      ]
+    },
+    {
+      "term": "アンバササダー→アンバサダー",
+      "rule": "「アンバサダー」と表記する",
+      "firstSeenDate": "2026-12-15",
+      "lastSeenDate": "2026-12-15",
+      "occurrences": 1,
+      "examples": [
+        "MIXI 記事内の誤字を修正"
+      ]
+    },
+    {
+      "term": "IVO（独立検証組織）",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-15",
+      "lastSeenDate": "2026-12-15",
+      "occurrences": 1,
+      "examples": [
+        "政策原則記事の新略称として初出"
+      ]
+    },
+    {
+      "term": "gLocalMirror / ShuffleTube",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-15",
+      "lastSeenDate": "2026-12-15",
+      "occurrences": 1,
+      "examples": [
+        "個人開発ツール名として初出"
+      ]
     }
   ]
 }
