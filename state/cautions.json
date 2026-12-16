@@ -5261,6 +5261,56 @@
       "examples": [
         "個人開発ツール名として初出"
       ]
+    },
+    {
+      "term": "FleetAI Console",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-16",
+      "lastSeenDate": "2026-12-16",
+      "occurrences": 1,
+      "examples": [
+        "Qiita 記事の自作リモート操作ツール名として初出"
+      ]
+    },
+    {
+      "term": "Device Connect",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-16",
+      "lastSeenDate": "2026-12-16",
+      "occurrences": 1,
+      "examples": [
+        "Arm 製オープンソースフレームワーク名として初出"
+      ]
+    },
+    {
+      "term": "Senior Principal Engineer / Chief Scientist / Chief Science Officer",
+      "rule": "日本語本文中の英語職位名は日本語に訳す",
+      "firstSeenDate": "2026-12-16",
+      "lastSeenDate": "2026-12-16",
+      "occurrences": 1,
+      "examples": [
+        "「シニアプリンシパルエンジニア」「チーフサイエンティスト」「最高科学責任者」に修正"
+      ]
+    },
+    {
+      "term": "all eight checks pass",
+      "rule": "引用内英文は日本語訳を先出しし英語を括弧内に後置する",
+      "firstSeenDate": "2026-12-16",
+      "lastSeenDate": "2026-12-16",
+      "occurrences": 1,
+      "examples": [
+        "「8 つのチェックすべてに合格（all eight checks pass）」に修正"
+      ]
+    },
+    {
+      "term": "Acceleration In Ai Capabilities",
+      "rule": "原題スラグ由来の「Ai」は「AI」と大文字表記する",
+      "firstSeenDate": "2026-12-16",
+      "lastSeenDate": "2026-12-16",
+      "occurrences": 1,
+      "examples": [
+        "原題を AI に修正"
+      ]
     }
   ]
 }
