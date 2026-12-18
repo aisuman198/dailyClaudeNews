@@ -5411,6 +5411,86 @@
       "examples": [
         "トークン区間の「窓」を修正"
       ]
+    },
+    {
+      "term": "Rattle / AnTT",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-18",
+      "lastSeenDate": "2026-12-18",
+      "occurrences": 1,
+      "examples": [
+        "Anthropic 公開の依存型言語と証明支援系。実在未確認"
+      ]
+    },
+    {
+      "term": "SciNet",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-18",
+      "lastSeenDate": "2026-12-18",
+      "occurrences": 1,
+      "examples": [
+        "研究者利用分析で使う科学分類体系名として初出"
+      ]
+    },
+    {
+      "term": "Qwen3.8-2.4T-A95B",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-18",
+      "lastSeenDate": "2026-12-18",
+      "occurrences": 1,
+      "examples": [
+        "Alibaba のモデル名として初出。実在未確認"
+      ]
+    },
+    {
+      "term": "GLM-5.3",
+      "rule": "原文ママで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-18",
+      "lastSeenDate": "2026-12-18",
+      "occurrences": 1,
+      "examples": [
+        "既知の GLM-5.3-Flash の無印形。初出"
+      ]
+    },
+    {
+      "term": "Mistral Large 4",
+      "rule": "原文ママで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-18",
+      "lastSeenDate": "2026-12-18",
+      "occurrences": 1,
+      "examples": [
+        "Mistral の新モデル名として初出"
+      ]
+    },
+    {
+      "term": "GetAPI",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-18",
+      "lastSeenDate": "2026-12-18",
+      "occurrences": 1,
+      "examples": [
+        "互換ゲートウェイ名として初出。宣伝色の強い記事"
+      ]
+    },
+    {
+      "term": "Progress On Flashprove",
+      "rule": "原題スラグの Flashprove は FlashProve と表記",
+      "firstSeenDate": "2026-12-18",
+      "lastSeenDate": "2026-12-18",
+      "occurrences": 1,
+      "examples": [
+        "ブランド名の大文字を原題でも統一"
+      ]
+    },
+    {
+      "term": "open catalog",
+      "rule": "オープンカタログと表記",
+      "firstSeenDate": "2026-12-18",
+      "lastSeenDate": "2026-12-18",
+      "occurrences": 1,
+      "examples": [
+        "日本語文中の英語句を日本語に統一"
+      ]
     }
   ]
 }
