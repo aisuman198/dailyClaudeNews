@@ -5354,12 +5354,13 @@
     },
     {
       "term": "Claude Code Projects",
-      "rule": "原文ママで保持・要確認フラグ",
+      "rule": "原文ママで保持（既知の要確認）",
       "firstSeenDate": "2026-12-17",
-      "lastSeenDate": "2026-12-17",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-19",
+      "occurrences": 2,
       "examples": [
-        "ベストプラクティス記事に登場する新機能名"
+        "ベストプラクティス記事に登場する新機能名",
+        "Qiita 記事で再登場"
       ]
     },
     {
@@ -5490,6 +5491,66 @@
       "occurrences": 1,
       "examples": [
         "日本語文中の英語句を日本語に統一"
+      ]
+    },
+    {
+      "term": "MITNC-1.0",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-19",
+      "lastSeenDate": "2026-12-19",
+      "occurrences": 1,
+      "examples": [
+        "Anthropic 除外ライセンス名として初出"
+      ]
+    },
+    {
+      "term": "Dump Claude / dumpclaude.com",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-19",
+      "lastSeenDate": "2026-12-19",
+      "occurrences": 1,
+      "examples": [
+        "解約キャンペーンサイト名として初出"
+      ]
+    },
+    {
+      "term": "Responsible Scaling Officer",
+      "rule": "「責任あるスケーリング責任者（Responsible Scaling Officer）」と日本語訳を先出し",
+      "firstSeenDate": "2026-12-19",
+      "lastSeenDate": "2026-12-19",
+      "occurrences": 1,
+      "examples": [
+        "英語職位名が本文で未訳だった"
+      ]
+    },
+    {
+      "term": "Cayde",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-19",
+      "lastSeenDate": "2026-12-19",
+      "occurrences": 1,
+      "examples": [
+        "OpenAI dots の Ryan 用インスタンス名"
+      ]
+    },
+    {
+      "term": "GPT-6.3 Sol",
+      "rule": "原文ママで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-19",
+      "lastSeenDate": "2026-12-19",
+      "occurrences": 1,
+      "examples": [
+        "GPT-6.3 Astra と並ぶ新モデル名として初出"
+      ]
+    },
+    {
+      "term": "Tamarac / Nittany Lion Aquatic Club / The Abundance Experience",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-19",
+      "lastSeenDate": "2026-12-19",
+      "occurrences": 1,
+      "examples": [
+        "OpenAI 顧客事例の固有名詞"
       ]
     }
   ]
