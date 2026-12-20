@@ -5552,6 +5552,56 @@
       "examples": [
         "OpenAI 顧客事例の固有名詞"
       ]
+    },
+    {
+      "term": "gpt-image-2.5-sunburst",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-20",
+      "lastSeenDate": "2026-12-20",
+      "occurrences": 1,
+      "examples": [
+        "OpenAI 画像モデル名として初出・未確認"
+      ]
+    },
+    {
+      "term": "gpt-5.4-cyber",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-20",
+      "lastSeenDate": "2026-12-20",
+      "occurrences": 1,
+      "examples": [
+        "OpenAI モデル名として初出・未確認"
+      ]
+    },
+    {
+      "term": "Vals Index",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-20",
+      "lastSeenDate": "2026-12-20",
+      "occurrences": 1,
+      "examples": [
+        "Vals AI の指標名として本文に初出"
+      ]
+    },
+    {
+      "term": "benchmaxxing",
+      "rule": "「ベンチマーク過剰最適化（benchmaxxing）」と日本語訳を先出し",
+      "firstSeenDate": "2026-12-20",
+      "lastSeenDate": "2026-12-20",
+      "occurrences": 1,
+      "examples": [
+        "「ベンチマーク対策」では意味が逆転するため修正"
+      ]
+    },
+    {
+      "term": "Expanding our safeguards on AI research",
+      "rule": "本文中の英語記事名は日本語訳を先出しし英語を括弧内に後置",
+      "firstSeenDate": "2026-12-20",
+      "lastSeenDate": "2026-12-20",
+      "occurrences": 1,
+      "examples": [
+        "2 カードで英語タイトルが未訳だった"
+      ]
     }
   ]
 }
