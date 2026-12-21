@@ -5602,6 +5602,136 @@
       "examples": [
         "2 カードで英語タイトルが未訳だった"
       ]
+    },
+    {
+      "term": "Claude Sonnet 5.6",
+      "rule": "原文ママで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "examples": [
+        "Sonnet 5.5 既知の新バージョン表記として初出"
+      ]
+    },
+    {
+      "term": "Claude 3D Builds",
+      "rule": "原文ママで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "examples": [
+        "新種アーティファクト名として初出"
+      ]
+    },
+    {
+      "term": "Gemini Helium",
+      "rule": "原文ママで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "examples": [
+        "比較対象モデル名として初出"
+      ]
+    },
+    {
+      "term": "Claude Ultra",
+      "rule": "原文ママで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "examples": [
+        "新プラン名（Pro・Max・Ultra）として初出"
+      ]
+    },
+    {
+      "term": "Terminal-Bench 4.1",
+      "rule": "原文ママで保持（大文字 B で統一）",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "examples": [
+        "既知 4.0 の新バージョン表記"
+      ]
+    },
+    {
+      "term": "AA Intelligence Index v5.1",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "examples": [
+        "Artificial Analysis 指数の新ベンチ名として初出"
+      ]
+    },
+    {
+      "term": "RoboDojo Sim",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "examples": [
+        "新ベンチマーク名として初出"
+      ]
+    },
+    {
+      "term": "HealthBench Professional",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "examples": [
+        "新ベンチマーク名として初出"
+      ]
+    },
+    {
+      "term": "Harvey LAB 2.0 / BenchCAD 2.1 / AutomationBench 1.5",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "examples": [
+        "既知ベンチの新バージョン表記"
+      ]
+    },
+    {
+      "term": "Director of Engineering / Staff Software Engineer / Principal AI Engineer",
+      "rule": "日本語本文中の英語職位名は日本語に訳す",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "examples": [
+        "早期テスター肩書きの未訳を修正"
+      ]
+    },
+    {
+      "term": "corrigibility / AI collaborator",
+      "rule": "引用内英語は日本語訳を先出しし英語を括弧内に後置",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "examples": [
+        "憲法記事の英語用語を訳出"
+      ]
+    },
+    {
+      "term": "raw（HealthBench 注記）",
+      "rule": "日本語本文中の英語は日本語に統一（生スコア）",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "examples": [
+        "ベンチ注記の英語を修正"
+      ]
+    },
+    {
+      "term": "Codexのdot（カードタイトル）",
+      "rule": "英字と日本語の間に半角スペースを入れる",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "examples": [
+        "「Codex の dot で」に修正"
+      ]
     }
   ]
 }
