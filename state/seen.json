@@ -65,24 +65,6 @@
       "bodyLength": 13833
     },
     {
-      "normalizedUrl": "https://anthropic.com/news/claude-haiku-4-5",
-      "normalizedTitle": "claude haiku 4 5",
-      "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-06",
-      "occurrences": 4,
-      "bodyHash": "5a90eb27a91c9a22",
-      "bodyLength": 7529
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/news/claude-opus-4-6",
-      "normalizedTitle": "claude opus 4 6",
-      "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-06",
-      "occurrences": 4,
-      "bodyHash": "0a91eef532427382",
-      "bodyLength": 19912
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/2026-midterms",
       "normalizedTitle": "2026 midterms",
       "firstSeenDate": "2026-12-03",
@@ -122,8 +104,8 @@
       "normalizedUrl": "https://anthropic.com/research/measuring-capabilities-pacing-frontier",
       "normalizedTitle": "measuring capabilities pacing frontier",
       "firstSeenDate": "2026-12-05",
-      "lastSeenDate": "2026-12-20",
-      "occurrences": 12,
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 13,
       "bodyHash": "20d3ee0d15d8b7ed",
       "bodyLength": 20027
     },
@@ -144,76 +126,6 @@
       "occurrences": 6,
       "bodyHash": "95762e98c5a7ca3c",
       "bodyLength": 5339
-    },
-    {
-      "normalizedUrl": "https://oleksgorpynich.com/blog/claude-drone",
-      "normalizedTitle": "i gave claude a 100 drone and some instructions",
-      "firstSeenDate": "2026-12-06",
-      "lastSeenDate": "2026-12-06",
-      "occurrences": 1,
-      "bodyHash": "a5a53319ca06cf13",
-      "bodyLength": 5872
-    },
-    {
-      "normalizedUrl": "https://youtube.com/watch?v=-1AajkwngqM",
-      "normalizedTitle": "stanford lecture dr don knuth claude and the art of computer programming",
-      "firstSeenDate": "2026-12-06",
-      "lastSeenDate": "2026-12-06",
-      "occurrences": 1,
-      "bodyHash": "dcbcde4d39fa62da",
-      "bodyLength": 120
-    },
-    {
-      "normalizedUrl": "https://ghollbeck.github.io/claude-coke-blog",
-      "normalizedTitle": "claude coke would al agents buy cocaine from the dark web",
-      "firstSeenDate": "2026-12-06",
-      "lastSeenDate": "2026-12-06",
-      "occurrences": 1,
-      "bodyHash": "9f462f6492186fb2",
-      "bodyLength": 18903
-    },
-    {
-      "normalizedUrl": "https://wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-      "normalizedTitle": "openai trails internal targets in year end push to increase revenue",
-      "firstSeenDate": "2026-12-06",
-      "lastSeenDate": "2026-12-06",
-      "occurrences": 1
-    },
-    {
-      "normalizedUrl": "https://qiita.com/yasuda_nextscape/items/91c18165b84e44d6266c",
-      "normalizedTitle": "claude認定試験 ccao fとccar pに合格しました 勉強法まとめ",
-      "firstSeenDate": "2026-12-06",
-      "lastSeenDate": "2026-12-06",
-      "occurrences": 1,
-      "bodyHash": "f00661930cf45962",
-      "bodyLength": 3373
-    },
-    {
-      "normalizedUrl": "https://qiita.com/picnic/items/291ad49a92a7613c48e5",
-      "normalizedTitle": "anthropicとopenaiが暗号技術で共同声明 pqc早期移行を支持",
-      "firstSeenDate": "2026-12-06",
-      "lastSeenDate": "2026-12-06",
-      "occurrences": 1,
-      "bodyHash": "61f0d8d98ad24f42",
-      "bodyLength": 4431
-    },
-    {
-      "normalizedUrl": "https://qiita.com/ledsun/items/f0e7e5c23486ff833e43",
-      "normalizedTitle": "ruby wasmアプリケーションのバイナリサイズを縮小するcodexスキル",
-      "firstSeenDate": "2026-12-06",
-      "lastSeenDate": "2026-12-06",
-      "occurrences": 1,
-      "bodyHash": "d70023ace1173f04",
-      "bodyLength": 1374
-    },
-    {
-      "normalizedUrl": "https://qiita.com/oaoage/items/14ca33c0c575c52c2bcf",
-      "normalizedTitle": "claude code の usage credits required for 1m context は残量不足ではなく利用資格のチェック 確かめ方と直し方",
-      "firstSeenDate": "2026-12-06",
-      "lastSeenDate": "2026-12-06",
-      "occurrences": 1,
-      "bodyHash": "e91feb728ccfaea6",
-      "bodyLength": 3129
     },
     {
       "normalizedUrl": "https://twitter.com/game00dev/status/2129709935953076495",
@@ -512,8 +424,8 @@
       "normalizedUrl": "https://anthropic.com/research/acceleration-in-ai-capabilities",
       "normalizedTitle": "acceleration in ai capabilities",
       "firstSeenDate": "2026-12-10",
-      "lastSeenDate": "2026-12-20",
-      "occurrences": 11,
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 12,
       "bodyHash": "24b06ebe83222165",
       "bodyLength": 8675
     },
@@ -593,8 +505,8 @@
       "normalizedUrl": "https://anthropic.com/news/model-hardware-standard-research-preview",
       "normalizedTitle": "model hardware standard research preview",
       "firstSeenDate": "2026-12-11",
-      "lastSeenDate": "2026-12-20",
-      "occurrences": 10,
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 11,
       "bodyHash": "09db5bf48c9e2456",
       "bodyLength": 11635
     },
@@ -602,8 +514,8 @@
       "normalizedUrl": "https://anthropic.com/news/risk-report-updates",
       "normalizedTitle": "risk report updates",
       "firstSeenDate": "2026-12-11",
-      "lastSeenDate": "2026-12-20",
-      "occurrences": 10,
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 11,
       "bodyHash": "090fc272f6bc2786",
       "bodyLength": 5604
     },
@@ -791,8 +703,8 @@
       "normalizedUrl": "https://anthropic.com/news/policy-principles-embedded-evaluators",
       "normalizedTitle": "policy principles embedded evaluators",
       "firstSeenDate": "2026-12-15",
-      "lastSeenDate": "2026-12-20",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 7,
       "bodyHash": "7cbe2e33c23c1f18",
       "bodyLength": 18238
     },
@@ -800,8 +712,8 @@
       "normalizedUrl": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "normalizedTitle": "disrupting deceptive recruitment russia",
       "firstSeenDate": "2026-12-15",
-      "lastSeenDate": "2026-12-20",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 7,
       "bodyHash": "c28045b0fa2c6e45",
       "bodyLength": 20028
     },
@@ -818,8 +730,8 @@
       "normalizedUrl": "https://anthropic.com/research/economic-index-december-2026-report",
       "normalizedTitle": "economic index december 2026 report",
       "firstSeenDate": "2026-12-15",
-      "lastSeenDate": "2026-12-20",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 7,
       "bodyHash": "08c9221176737981",
       "bodyLength": 18277
     },
@@ -827,8 +739,8 @@
       "normalizedUrl": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "normalizedTitle": "how meesho lets ai clear low risk pull requests",
       "firstSeenDate": "2026-12-15",
-      "lastSeenDate": "2026-12-20",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 7,
       "bodyHash": "fad626060befccac",
       "bodyLength": 4073
     },
@@ -908,8 +820,8 @@
       "normalizedUrl": "https://anthropic.com/news/model-hardware-standard-arm",
       "normalizedTitle": "model hardware standard arm",
       "firstSeenDate": "2026-12-16",
-      "lastSeenDate": "2026-12-20",
-      "occurrences": 5,
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 6,
       "bodyHash": "9c7149416f916773",
       "bodyLength": 2935
     },
@@ -962,8 +874,8 @@
       "normalizedUrl": "https://anthropic.com/research/provable-inference",
       "normalizedTitle": "provable inference",
       "firstSeenDate": "2026-12-17",
-      "lastSeenDate": "2026-12-20",
-      "occurrences": 4,
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 5,
       "bodyHash": "120a8a460be35690",
       "bodyLength": 20027
     },
@@ -1061,8 +973,8 @@
       "normalizedUrl": "https://anthropic.com/research/working-papers/2026-05",
       "normalizedTitle": "2026 05",
       "firstSeenDate": "2026-12-18",
-      "lastSeenDate": "2026-12-20",
-      "occurrences": 3,
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 4,
       "bodyHash": "a419cadf3efd918e",
       "bodyLength": 3050
     },
@@ -1070,8 +982,8 @@
       "normalizedUrl": "https://anthropic.com/research/how-researchers-use-claude",
       "normalizedTitle": "how researchers use claude",
       "firstSeenDate": "2026-12-18",
-      "lastSeenDate": "2026-12-20",
-      "occurrences": 3,
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 4,
       "bodyHash": "497f9f94abdf4dd8",
       "bodyLength": 20028
     },
@@ -1079,8 +991,8 @@
       "normalizedUrl": "https://anthropic.com/research/progress-on-flashprove",
       "normalizedTitle": "progress on flashprove",
       "firstSeenDate": "2026-12-18",
-      "lastSeenDate": "2026-12-20",
-      "occurrences": 3,
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 4,
       "bodyHash": "6ec78c0b4743063b",
       "bodyLength": 20027
     },
@@ -1187,8 +1099,8 @@
       "normalizedUrl": "https://anthropic.com/news/expanding-safeguards-ai-research",
       "normalizedTitle": "expanding safeguards ai research",
       "firstSeenDate": "2026-12-19",
-      "lastSeenDate": "2026-12-20",
-      "occurrences": 2,
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 3,
       "bodyHash": "90fe3ab16f4b23af",
       "bodyLength": 10410
     },
@@ -1196,8 +1108,8 @@
       "normalizedUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "normalizedTitle": "how a small wealth firm puts chatgpt codex and dots to work",
       "firstSeenDate": "2026-12-19",
-      "lastSeenDate": "2026-12-20",
-      "occurrences": 2,
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 3,
       "bodyHash": "cdc57d295d689a26",
       "bodyLength": 9340
     },
@@ -1205,10 +1117,10 @@
       "normalizedUrl": "https://github.com/LEXUGE/robotic",
       "normalizedTitle": "block anthropic traffic from your websites",
       "firstSeenDate": "2026-12-20",
-      "lastSeenDate": "2026-12-20",
-      "occurrences": 1,
-      "bodyHash": "95838eab93512249",
-      "bodyLength": 800
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 2,
+      "bodyHash": "50cf546eae588358",
+      "bodyLength": 791
     },
     {
       "normalizedUrl": "https://thenewstack.io/bun-javascript-aot-compiler",
@@ -1234,6 +1146,105 @@
       "occurrences": 1,
       "bodyHash": "202c730a3e84408f",
       "bodyLength": 15785
+    },
+    {
+      "normalizedUrl": "https://verne.sh/goodbye-anthropic",
+      "normalizedTitle": "goodbye anthropic",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "bodyHash": "ee772fc5f287780e",
+      "bodyLength": 1969
+    },
+    {
+      "normalizedUrl": "https://simmsreeve.com/blog/lucky",
+      "normalizedTitle": "i hope anthropic don t bring an end to our luck",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "bodyHash": "9db88a9b84b67634",
+      "bodyLength": 932
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "normalizedTitle": "opus 5 6 and sonnet 5 6",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "bodyHash": "0060e09f14c23401",
+      "bodyLength": 20028
+    },
+    {
+      "normalizedUrl": "https://support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription",
+      "normalizedTitle": "cancel your pro max or ultra subscription",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "bodyHash": "4ae8aa6bcbe68b6e",
+      "bodyLength": 4146
+    },
+    {
+      "normalizedUrl": "https://youtube.com/watch?v=-x8V1sE9WLc",
+      "normalizedTitle": "anthropic just exposed the whole ai shitshow video",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "bodyHash": "8cce27ca08f9edcf",
+      "bodyLength": 146
+    },
+    {
+      "normalizedUrl": "https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "normalizedTitle": "the verge seemingly leaks opus and sonnet 5 6",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "bodyHash": "e255af1bb4cbd784",
+      "bodyLength": 6983
+    },
+    {
+      "normalizedUrl": "https://qiita.com/kai_kou/items/b946bb856eb4266edbc0",
+      "normalizedTitle": "claude code projects の定期実行が2日連続で停止 100回 時の手前で出た日次上限",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "bodyHash": "ca44c03c8205950e",
+      "bodyLength": 9696
+    },
+    {
+      "normalizedUrl": "https://qiita.com/TsuchiyaK/items/b36fee038152ab197e4f",
+      "normalizedTitle": "claude と gpt 6 3 astra に ひとこと でシェーダーを作らせて見比べてみた",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "bodyHash": "332cba82dee697a5",
+      "bodyLength": 4087
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/news/updating-claudes-constitution",
+      "normalizedTitle": "updating claudes constitution",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "bodyHash": "40fce6fe773bdf71",
+      "bodyLength": 14073
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/research/aligning-claude",
+      "normalizedTitle": "aligning claude",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "bodyHash": "506452c1a253b5aa",
+      "bodyLength": 2542
+    },
+    {
+      "normalizedUrl": "https://qiita.com/astrsk_hori/items/2867d07e78e8f4d60a42",
+      "normalizedTitle": "codexのdotで複数プロジェクトの作業と自動レビュー",
+      "firstSeenDate": "2026-12-21",
+      "lastSeenDate": "2026-12-21",
+      "occurrences": 1,
+      "bodyHash": "0a34ca539c6d0970",
+      "bodyLength": 3740
     }
   ]
 }
