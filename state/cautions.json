@@ -5732,6 +5732,56 @@
       "examples": [
         "「Codex の dot で」に修正"
       ]
+    },
+    {
+      "term": "GPT-6.2 Cyber",
+      "rule": "原文ママで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-22",
+      "occurrences": 1,
+      "examples": [
+        "OpenAI のサイバー向けモデル名として初出"
+      ]
+    },
+    {
+      "term": "Daybreak（Trusted Access for Cyber）",
+      "rule": "原文ママで保持・要確認フラグ",
+      "firstSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-22",
+      "occurrences": 1,
+      "examples": [
+        "OpenAI のサイバー向け提供枠名として初出"
+      ]
+    },
+    {
+      "term": "DeepSeek v4.1 Flash 1214",
+      "rule": "原文ママで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-22",
+      "occurrences": 1,
+      "examples": [
+        "DeepSeek のモデル名として初出"
+      ]
+    },
+    {
+      "term": "unrefuse",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-22",
+      "occurrences": 1,
+      "examples": [
+        "拒否時にモデルを切り替えるプラグイン名として初出"
+      ]
+    },
+    {
+      "term": "人名への代名詞",
+      "rule": "性別不明の人物には「彼」を使わず、姓名で書く",
+      "firstSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-22",
+      "occurrences": 1,
+      "examples": [
+        "Ben Safdi の「彼は」を「Safdi は」に修正"
+      ]
     }
   ]
 }
