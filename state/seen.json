@@ -20,42 +20,6 @@
       "bodyLength": 4935
     },
     {
-      "normalizedUrl": "https://anthropic.com/research/wellbeing-ai-use",
-      "normalizedTitle": "wellbeing ai use",
-      "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-08",
-      "occurrences": 6,
-      "bodyHash": "c2db0134736667a2",
-      "bodyLength": 17742
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/research/finding-logic-bugs",
-      "normalizedTitle": "finding logic bugs",
-      "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-08",
-      "occurrences": 6,
-      "bodyHash": "e51f0f3ee04cb4da",
-      "bodyLength": 19852
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/news/redeploying-fable-5",
-      "normalizedTitle": "redeploying fable 5",
-      "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-08",
-      "occurrences": 6,
-      "bodyHash": "81e459d49fcaa29b",
-      "bodyLength": 19245
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/news/fable-safeguards-jailbreak-framework",
-      "normalizedTitle": "fable safeguards jailbreak framework",
-      "firstSeenDate": "2026-12-02",
-      "lastSeenDate": "2026-12-08",
-      "occurrences": 6,
-      "bodyHash": "e145d73f77ab2eec",
-      "bodyLength": 19900
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/2026-midterms",
       "normalizedTitle": "2026 midterms",
       "firstSeenDate": "2026-12-03",
@@ -146,67 +110,6 @@
       "bodyLength": 18420
     },
     {
-      "normalizedUrl": "https://ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-      "normalizedTitle": "senators at jensen huang s hearing got 1 2m in anthropic related donations",
-      "firstSeenDate": "2026-12-08",
-      "lastSeenDate": "2026-12-08",
-      "occurrences": 1,
-      "bodyHash": "722fb827e220ef24",
-      "bodyLength": 6022
-    },
-    {
-      "normalizedUrl": "https://independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-      "normalizedTitle": "anthropic makes first payment in record 1 1b settlement",
-      "firstSeenDate": "2026-12-08",
-      "lastSeenDate": "2026-12-08",
-      "occurrences": 1,
-      "bodyHash": "3a90411b28728698",
-      "bodyLength": 2100
-    },
-    {
-      "normalizedUrl": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-      "normalizedTitle": "updates to our usage policy and cyber safeguards for cryptanalysis",
-      "firstSeenDate": "2026-12-08",
-      "lastSeenDate": "2026-12-08",
-      "occurrences": 1,
-      "bodyHash": "da259d87cf065bc4",
-      "bodyLength": 4224
-    },
-    {
-      "normalizedUrl": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
-      "normalizedTitle": "anthropic bans cryptography research using claude",
-      "firstSeenDate": "2026-12-08",
-      "lastSeenDate": "2026-12-08",
-      "occurrences": 1,
-      "bodyHash": "9cf7627545a08135",
-      "bodyLength": 2221
-    },
-    {
-      "normalizedUrl": "https://cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-      "normalizedTitle": "anthropic restricts claude ai models from being used to break cryptography",
-      "firstSeenDate": "2026-12-08",
-      "lastSeenDate": "2026-12-08",
-      "occurrences": 1
-    },
-    {
-      "normalizedUrl": "https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911",
-      "normalizedTitle": "anthropicが発表した aiエージェント時代の認可仕様 wag とは workload identityと何が違うのか",
-      "firstSeenDate": "2026-12-08",
-      "lastSeenDate": "2026-12-08",
-      "occurrences": 1,
-      "bodyHash": "fce8f8c2ef5b0db8",
-      "bodyLength": 2883
-    },
-    {
-      "normalizedUrl": "https://qiita.com/picnic/items/6207fa7c9c6b561704f2",
-      "normalizedTitle": "claude admin apiキーが複数組織対応に managed agentsのmcp認証も解説",
-      "firstSeenDate": "2026-12-08",
-      "lastSeenDate": "2026-12-08",
-      "occurrences": 1,
-      "bodyHash": "34ef9baf3cfef551",
-      "bodyLength": 5823
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
       "normalizedTitle": "new dwarf planet hidden in public data",
       "firstSeenDate": "2026-12-08",
@@ -223,15 +126,6 @@
       "occurrences": 7,
       "bodyHash": "84f3d309b0cd1c94",
       "bodyLength": 3814
-    },
-    {
-      "normalizedUrl": "https://qiita.com/iddaoffice/items/49d93301e4c70cbf69d0",
-      "normalizedTitle": "mcpでcodexやcursorからword excel powerpointを作る",
-      "firstSeenDate": "2026-12-08",
-      "lastSeenDate": "2026-12-08",
-      "occurrences": 1,
-      "bodyHash": "7a185b9761e09c98",
-      "bodyLength": 7781
     },
     {
       "normalizedUrl": "https://twitter.com/i/trending/2130681329087906197",
@@ -676,8 +570,8 @@
       "normalizedUrl": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "normalizedTitle": "disrupting deceptive recruitment russia",
       "firstSeenDate": "2026-12-15",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 8,
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 9,
       "bodyHash": "c28045b0fa2c6e45",
       "bodyLength": 20028
     },
@@ -838,8 +732,8 @@
       "normalizedUrl": "https://anthropic.com/research/provable-inference",
       "normalizedTitle": "provable inference",
       "firstSeenDate": "2026-12-17",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 7,
       "bodyHash": "120a8a460be35690",
       "bodyLength": 20027
     },
@@ -937,8 +831,8 @@
       "normalizedUrl": "https://anthropic.com/research/working-papers/2026-05",
       "normalizedTitle": "2026 05",
       "firstSeenDate": "2026-12-18",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 5,
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 6,
       "bodyHash": "a419cadf3efd918e",
       "bodyLength": 3050
     },
@@ -946,8 +840,8 @@
       "normalizedUrl": "https://anthropic.com/research/how-researchers-use-claude",
       "normalizedTitle": "how researchers use claude",
       "firstSeenDate": "2026-12-18",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 5,
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 6,
       "bodyHash": "497f9f94abdf4dd8",
       "bodyLength": 20028
     },
@@ -955,8 +849,8 @@
       "normalizedUrl": "https://anthropic.com/research/progress-on-flashprove",
       "normalizedTitle": "progress on flashprove",
       "firstSeenDate": "2026-12-18",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 5,
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 6,
       "bodyHash": "7f801e6ec6a05d84",
       "bodyLength": 20028
     },
@@ -1063,8 +957,8 @@
       "normalizedUrl": "https://anthropic.com/news/expanding-safeguards-ai-research",
       "normalizedTitle": "expanding safeguards ai research",
       "firstSeenDate": "2026-12-19",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 4,
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 5,
       "bodyHash": "90fe3ab16f4b23af",
       "bodyLength": 10410
     },
@@ -1072,8 +966,8 @@
       "normalizedUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "normalizedTitle": "how a small wealth firm puts chatgpt codex and dots to work",
       "firstSeenDate": "2026-12-19",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 4,
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 5,
       "bodyHash": "cdc57d295d689a26",
       "bodyLength": 9340
     },
@@ -1187,8 +1081,8 @@
       "normalizedUrl": "https://anthropic.com/news/updating-claudes-constitution",
       "normalizedTitle": "updating claudes constitution",
       "firstSeenDate": "2026-12-21",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 2,
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 3,
       "bodyHash": "40fce6fe773bdf71",
       "bodyLength": 14073
     },
@@ -1196,8 +1090,8 @@
       "normalizedUrl": "https://anthropic.com/research/aligning-claude",
       "normalizedTitle": "aligning claude",
       "firstSeenDate": "2026-12-21",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 2,
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 3,
       "bodyHash": "506452c1a253b5aa",
       "bodyLength": 2542
     },
@@ -1214,8 +1108,8 @@
       "normalizedUrl": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "normalizedTitle": "i can t give you that tokenizer",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 2,
       "bodyHash": "0c560905669c76f6",
       "bodyLength": 1109
     },
@@ -1223,17 +1117,17 @@
       "normalizedUrl": "https://comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "normalizedTitle": "claude won t finish an xss audit on my own website without defense access",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 1,
-      "bodyHash": "2aabbd24fecd4359",
-      "bodyLength": 1827
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 2,
+      "bodyHash": "945e67b34b3b2b67",
+      "bodyLength": 1825
     },
     {
       "normalizedUrl": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
       "normalizedTitle": "deepseek prices may be causing anthropic to influence government regulations",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 2,
       "bodyHash": "21b345232145e664",
       "bodyLength": 10141
     },
@@ -1277,10 +1171,10 @@
       "normalizedUrl": "https://github.com/anthropics/crypto-notes",
       "normalizedTitle": "anthropic s crypto notes",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 1,
-      "bodyHash": "8e4f78e7fbde2deb",
-      "bodyLength": 1364
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 2,
+      "bodyHash": "cd852a76b216992d",
+      "bodyLength": 1365
     },
     {
       "normalizedUrl": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
@@ -1340,17 +1234,17 @@
       "normalizedUrl": "https://anthropic.com/research/oss-scanner-dec-2026",
       "normalizedTitle": "oss scanner dec 2026",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 1,
-      "bodyHash": "649b6776a2809eb7",
-      "bodyLength": 18629
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 2,
+      "bodyHash": "174c78c7e97302c5",
+      "bodyLength": 18620
     },
     {
       "normalizedUrl": "https://anthropic.com/research/contextual-retrieval",
       "normalizedTitle": "contextual retrieval",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 2,
       "bodyHash": "1cbc372468ead63d",
       "bodyLength": 15202
     },
@@ -1358,8 +1252,8 @@
       "normalizedUrl": "https://anthropic.com/research/multi-agent-research-system",
       "normalizedTitle": "multi agent research system",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 2,
       "bodyHash": "4b0d248b656f72ad",
       "bodyLength": 19196
     },
@@ -1367,8 +1261,8 @@
       "normalizedUrl": "https://anthropic.com/research/will-claude-discover-dark-matter",
       "normalizedTitle": "will claude discover dark matter",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 2,
       "bodyHash": "e583089e36ce3e94",
       "bodyLength": 19902
     },
@@ -1376,8 +1270,8 @@
       "normalizedUrl": "https://anthropic.com/research/ai-changing-ai-research",
       "normalizedTitle": "ai changing ai research",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 2,
       "bodyHash": "477f0d9f2243c248",
       "bodyLength": 20027
     },
@@ -1385,10 +1279,107 @@
       "normalizedUrl": "https://anthropic.com/news/piloting-a-speed-limit",
       "normalizedTitle": "piloting a speed limit",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-22",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 2,
       "bodyHash": "cb7b366e045a9544",
       "bodyLength": 15310
+    },
+    {
+      "normalizedUrl": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+      "normalizedTitle": "independent assessment of anthropic s agent control and monitoring systems",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "bodyHash": "a1a564f52eb2a83b",
+      "bodyLength": 20028
+    },
+    {
+      "normalizedUrl": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+      "normalizedTitle": "making sense of anthropic s crypto dump",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "bodyHash": "e4c061c3e0a22b3e",
+      "bodyLength": 20028
+    },
+    {
+      "normalizedUrl": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+      "normalizedTitle": "anthropic s shadow company of ai agents",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "bodyHash": "5d3bd9ae1d820bfb",
+      "bodyLength": 7829
+    },
+    {
+      "normalizedUrl": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "normalizedTitle": "anthropic removed criticism of the company from claude s pretraining data pdf",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://compilecad.com/claude-3d-builds",
+      "normalizedTitle": "what claude 3d builds produces",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "bodyHash": "68d16a805e9651e1",
+      "bodyLength": 17449
+    },
+    {
+      "normalizedUrl": "https://twitter.com/bgurley/status/2135557879604343046",
+      "normalizedTitle": "bill gurley life science company paying anthropic this should be a red alert",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "bodyHash": "a9311241fc86ebb7",
+      "bodyLength": 324
+    },
+    {
+      "normalizedUrl": "https://qiita.com/seamoooooo/items/87360b8755210d9f238f",
+      "normalizedTitle": "仕様書のない90年代風基幹システムを new relic と codex で自動移行してみた",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "bodyHash": "feacac9be4b55abc",
+      "bodyLength": 8642
+    },
+    {
+      "normalizedUrl": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment",
+      "normalizedTitle": "independent assessment of plausible worst case misalignment in anthropic models",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "bodyHash": "6583728c4b6acf2c",
+      "bodyLength": 20028
+    },
+    {
+      "normalizedUrl": "https://qiita.com/parsetree/items/92cdf3ee2b7fb7f5f45b",
+      "normalizedTitle": "claude code の memory md 25kb の上限はバイトでなく字数だった 日本語49kbは全部読まれた 実測",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "bodyHash": "0b4e13a91c4d4b3a",
+      "bodyLength": 10870
+    },
+    {
+      "normalizedUrl": "https://qiita.com/Pulsar-K/items/ca2bd4cea4709dadfdec",
+      "normalizedTitle": "antigravity の send message に続いて claude code の sendmessage でも テレパシー を試した 届いた 3 通と 設定で断られた 2 通",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "bodyHash": "3c05081cfa889705",
+      "bodyLength": 7340
+    },
+    {
+      "normalizedUrl": "https://anthropic.com/research/tools-for-a-golden-library",
+      "normalizedTitle": "tools for a golden library",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "bodyHash": "923fd090d1ccffd2",
+      "bodyLength": 20027
     }
   ]
 }
