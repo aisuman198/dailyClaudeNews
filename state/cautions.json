@@ -5782,6 +5782,76 @@
       "examples": [
         "Ben Safdi の「彼は」を「Safdi は」に修正"
       ]
+    },
+    {
+      "term": "Defense Access",
+      "rule": "原文ママで保持・要確認フラグ",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "examples": [
+        "Claude の XSS 監査記事に登場する未確認の申請プログラム名"
+      ]
+    },
+    {
+      "term": "Claudish",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "examples": [
+        "影の会社記事で、エージェントのログ言語として登場"
+      ]
+    },
+    {
+      "term": "Sylvanite / ShapeKit / Comentr",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "examples": [
+        "今号初出のライブラリ・ツール・サービス名"
+      ]
+    },
+    {
+      "term": "crossSessionInbound",
+      "rule": "原文ママで保持（設定キー名）",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "examples": [
+        "Claude Code の cross-session messaging 設定キー"
+      ]
+    },
+    {
+      "term": "1.8k スター",
+      "rule": "英語数値略語（k）は 1,800 のように日本語表記に換算する",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "examples": [
+        "暗号ダンプ記事で 1.8k スターと英語略語表記だった"
+      ]
+    },
+    {
+      "term": "end-to-end",
+      "rule": "日本語本文中の英語句は「エンドツーエンド」と日本語に統一する",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "examples": [
+        "METR 制御評価記事の「end-to-end 監視パイプライン」"
+      ]
+    },
+    {
+      "term": "〜を特定し、…を、…を言い当てた",
+      "rule": "目的語を並列する際は述語を揃え、「を」の連鎖を避ける",
+      "firstSeenDate": "2026-12-23",
+      "lastSeenDate": "2026-12-23",
+      "occurrences": 1,
+      "examples": [
+        "Note 000090 の文で「419 件を、82 件のうち…」が破格だった"
+      ]
     }
   ]
 }
