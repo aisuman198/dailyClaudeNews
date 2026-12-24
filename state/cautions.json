@@ -5852,6 +5852,66 @@
       "examples": [
         "Note 000090 の文で「419 件を、82 件のうち…」が破格だった"
       ]
+    },
+    {
+      "term": "Sound（OpenAI Codex プラグイン）",
+      "rule": "原文ママで保持・要確認フラグ",
+      "firstSeenDate": "2026-12-24",
+      "lastSeenDate": "2026-12-24",
+      "occurrences": 1,
+      "examples": [
+        "Codex の音声生成プラグイン名として初出"
+      ]
+    },
+    {
+      "term": "Gemini Notebook（旧 NotebookLM）",
+      "rule": "原文ママで保持・要確認フラグ",
+      "firstSeenDate": "2026-12-24",
+      "lastSeenDate": "2026-12-24",
+      "occurrences": 1,
+      "examples": [
+        "Google 製品名として公式表記未確認"
+      ]
+    },
+    {
+      "term": "Astra-6.3",
+      "rule": "原文ママで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-24",
+      "lastSeenDate": "2026-12-24",
+      "occurrences": 1,
+      "examples": [
+        "GPT-6.3 Astra と表記が異なるモデル名"
+      ]
+    },
+    {
+      "term": "Tips（本文内英語名詞）",
+      "rule": "日本語本文中の一般英語名詞は「コツ」と日本語に統一",
+      "firstSeenDate": "2026-12-24",
+      "lastSeenDate": "2026-12-24",
+      "occurrences": 1,
+      "examples": [
+        "「といった Tips も得た」を修正"
+      ]
+    },
+    {
+      "term": "Owner（本文内英語職位名）",
+      "rule": "日本語本文中の英語の役割名は「オーナー」と日本語に統一",
+      "firstSeenDate": "2026-12-24",
+      "lastSeenDate": "2026-12-24",
+      "occurrences": 1,
+      "examples": [
+        "組織の Owner を「オーナー」に修正"
+      ]
+    },
+    {
+      "term": "dots（ChatGPT 機能名）",
+      "rule": "小文字 dots のまま保持（既知ルール適用）",
+      "firstSeenDate": "2026-12-24",
+      "lastSeenDate": "2026-12-24",
+      "occurrences": 1,
+      "examples": [
+        "「Dots」を「dots」に統一"
+      ]
     }
   ]
 }
