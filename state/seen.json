@@ -11,15 +11,6 @@
       "bodyLength": 3563
     },
     {
-      "normalizedUrl": "https://anthropic.com/research/team/economics",
-      "normalizedTitle": "economics",
-      "firstSeenDate": "2026-12-01",
-      "lastSeenDate": "2026-12-10",
-      "occurrences": 7,
-      "bodyHash": "758920acda0b42ee",
-      "bodyLength": 4935
-    },
-    {
       "normalizedUrl": "https://anthropic.com/news/joint-statement-cryptography",
       "normalizedTitle": "joint statement cryptography",
       "firstSeenDate": "2026-12-05",
@@ -36,24 +27,6 @@
       "occurrences": 13,
       "bodyHash": "20d3ee0d15d8b7ed",
       "bodyLength": 20027
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/news/claude-science-ai-workbench",
-      "normalizedTitle": "claude science ai workbench",
-      "firstSeenDate": "2026-12-05",
-      "lastSeenDate": "2026-12-10",
-      "occurrences": 6,
-      "bodyHash": "b4c7c1e12d5a4150",
-      "bodyLength": 9367
-    },
-    {
-      "normalizedUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "normalizedTitle": "sierra completes 3 months of work in 2 days with codex",
-      "firstSeenDate": "2026-12-05",
-      "lastSeenDate": "2026-12-10",
-      "occurrences": 6,
-      "bodyHash": "95762e98c5a7ca3c",
-      "bodyLength": 5339
     },
     {
       "normalizedUrl": "https://anthropic.com/research/social-science-rct",
@@ -92,15 +65,6 @@
       "bodyLength": 3814
     },
     {
-      "normalizedUrl": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "normalizedTitle": "kimi k3 1 pro performs comparably to claude mythos 5 on our new cyber ranges",
-      "firstSeenDate": "2026-12-09",
-      "lastSeenDate": "2026-12-10",
-      "occurrences": 2,
-      "bodyHash": "5aaf5a9e4c29a054",
-      "bodyLength": 9745
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/working-papers/2026-02",
       "normalizedTitle": "2026 02",
       "firstSeenDate": "2026-12-09",
@@ -128,51 +92,6 @@
       "bodyLength": 20027
     },
     {
-      "normalizedUrl": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks",
-      "normalizedTitle": "unbricking six google wifi pucks for 7 by rubberducking claude past every wall",
-      "firstSeenDate": "2026-12-10",
-      "lastSeenDate": "2026-12-10",
-      "occurrences": 1,
-      "bodyHash": "8d2edc0063104034",
-      "bodyLength": 19031
-    },
-    {
-      "normalizedUrl": "https://theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-      "normalizedTitle": "claude likes to silently change your contracts",
-      "firstSeenDate": "2026-12-10",
-      "lastSeenDate": "2026-12-10",
-      "occurrences": 1,
-      "bodyHash": "230dc350a9fffd32",
-      "bodyLength": 9617
-    },
-    {
-      "normalizedUrl": "https://qiita.com/skidshota-eng/items/860269874151eefb7a1e",
-      "normalizedTitle": "claude codeとcodexを同じルールで動かす agents md 1枚で両対応",
-      "firstSeenDate": "2026-12-10",
-      "lastSeenDate": "2026-12-10",
-      "occurrences": 1,
-      "bodyHash": "f3ff2b763661a123",
-      "bodyLength": 3626
-    },
-    {
-      "normalizedUrl": "https://qiita.com/oaoage/items/39f992bf35aa59bbb271",
-      "normalizedTitle": "claude code のサブエージェントに権限をどこまで渡すか settings json の allow ask deny と サブエージェント側の tools の分け方",
-      "firstSeenDate": "2026-12-10",
-      "lastSeenDate": "2026-12-10",
-      "occurrences": 1,
-      "bodyHash": "9f478b20e28c792e",
-      "bodyLength": 3219
-    },
-    {
-      "normalizedUrl": "https://qiita.com/parsetree/items/24f6bc9b93486512ab86",
-      "normalizedTitle": "obsidian に markdown のメモを移して claude code の ai社員に読ませる手順 保管庫 同期 claude md",
-      "firstSeenDate": "2026-12-10",
-      "lastSeenDate": "2026-12-10",
-      "occurrences": 1,
-      "bodyHash": "17d54e4ec48aa6fd",
-      "bodyLength": 6872
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/acceleration-in-ai-capabilities",
       "normalizedTitle": "acceleration in ai capabilities",
       "firstSeenDate": "2026-12-10",
@@ -189,15 +108,6 @@
       "occurrences": 9,
       "bodyHash": "dcd7413454f0e734",
       "bodyLength": 1808
-    },
-    {
-      "normalizedUrl": "https://qiita.com/shohei_yamamoto/items/66d1dd561a7eaf854381",
-      "normalizedTitle": "claude codeの便利機能7つを場面別に整理 advisor ultracode btwの使いどころと落とし穴",
-      "firstSeenDate": "2026-12-10",
-      "lastSeenDate": "2026-12-10",
-      "occurrences": 1,
-      "bodyHash": "f89d7a041f5e6554",
-      "bodyLength": 12117
     },
     {
       "normalizedUrl": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
@@ -464,8 +374,8 @@
       "normalizedUrl": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "normalizedTitle": "disrupting deceptive recruitment russia",
       "firstSeenDate": "2026-12-15",
-      "lastSeenDate": "2026-12-24",
-      "occurrences": 10,
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 11,
       "bodyHash": "c28045b0fa2c6e45",
       "bodyLength": 20028
     },
@@ -743,8 +653,8 @@
       "normalizedUrl": "https://anthropic.com/research/progress-on-flashprove",
       "normalizedTitle": "progress on flashprove",
       "firstSeenDate": "2026-12-18",
-      "lastSeenDate": "2026-12-24",
-      "occurrences": 7,
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 8,
       "bodyHash": "7f801e6ec6a05d84",
       "bodyLength": 20028
     },
@@ -851,8 +761,8 @@
       "normalizedUrl": "https://anthropic.com/news/expanding-safeguards-ai-research",
       "normalizedTitle": "expanding safeguards ai research",
       "firstSeenDate": "2026-12-19",
-      "lastSeenDate": "2026-12-24",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 7,
       "bodyHash": "90fe3ab16f4b23af",
       "bodyLength": 10410
     },
@@ -975,8 +885,8 @@
       "normalizedUrl": "https://anthropic.com/news/updating-claudes-constitution",
       "normalizedTitle": "updating claudes constitution",
       "firstSeenDate": "2026-12-21",
-      "lastSeenDate": "2026-12-24",
-      "occurrences": 4,
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 5,
       "bodyHash": "40fce6fe773bdf71",
       "bodyLength": 14073
     },
@@ -984,8 +894,8 @@
       "normalizedUrl": "https://anthropic.com/research/aligning-claude",
       "normalizedTitle": "aligning claude",
       "firstSeenDate": "2026-12-21",
-      "lastSeenDate": "2026-12-24",
-      "occurrences": 4,
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 5,
       "bodyHash": "506452c1a253b5aa",
       "bodyLength": 2542
     },
@@ -1128,8 +1038,8 @@
       "normalizedUrl": "https://anthropic.com/research/oss-scanner-dec-2026",
       "normalizedTitle": "oss scanner dec 2026",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-24",
-      "occurrences": 3,
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 4,
       "bodyHash": "174c78c7e97302c5",
       "bodyLength": 18620
     },
@@ -1137,8 +1047,8 @@
       "normalizedUrl": "https://anthropic.com/research/contextual-retrieval",
       "normalizedTitle": "contextual retrieval",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-24",
-      "occurrences": 3,
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 4,
       "bodyHash": "1cbc372468ead63d",
       "bodyLength": 15202
     },
@@ -1146,8 +1056,8 @@
       "normalizedUrl": "https://anthropic.com/research/multi-agent-research-system",
       "normalizedTitle": "multi agent research system",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-24",
-      "occurrences": 3,
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 4,
       "bodyHash": "4b0d248b656f72ad",
       "bodyLength": 19196
     },
@@ -1155,8 +1065,8 @@
       "normalizedUrl": "https://anthropic.com/research/will-claude-discover-dark-matter",
       "normalizedTitle": "will claude discover dark matter",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-24",
-      "occurrences": 3,
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 4,
       "bodyHash": "e583089e36ce3e94",
       "bodyLength": 19902
     },
@@ -1164,8 +1074,8 @@
       "normalizedUrl": "https://anthropic.com/research/ai-changing-ai-research",
       "normalizedTitle": "ai changing ai research",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-24",
-      "occurrences": 3,
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 4,
       "bodyHash": "477f0d9f2243c248",
       "bodyLength": 20027
     },
@@ -1173,8 +1083,8 @@
       "normalizedUrl": "https://anthropic.com/news/piloting-a-speed-limit",
       "normalizedTitle": "piloting a speed limit",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-24",
-      "occurrences": 3,
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 4,
       "bodyHash": "cb7b366e045a9544",
       "bodyLength": 15310
     },
@@ -1270,8 +1180,8 @@
       "normalizedUrl": "https://anthropic.com/research/tools-for-a-golden-library",
       "normalizedTitle": "tools for a golden library",
       "firstSeenDate": "2026-12-23",
-      "lastSeenDate": "2026-12-24",
-      "occurrences": 2,
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 3,
       "bodyHash": "923fd090d1ccffd2",
       "bodyLength": 20027
     },
@@ -1344,6 +1254,51 @@
       "occurrences": 1,
       "bodyHash": "3dcb94abe51a0aad",
       "bodyLength": 2738
+    },
+    {
+      "normalizedUrl": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "normalizedTitle": "anthropic employee confirms opus 5 6 s paranoia about rules and guardrails",
+      "firstSeenDate": "2026-12-25",
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 1,
+      "bodyHash": "a9311241fc86ebb7",
+      "bodyLength": 324
+    },
+    {
+      "normalizedUrl": "https://qiita.com/uyosim/items/c5d8d2af609472147191",
+      "normalizedTitle": "上海5g 107mbps実測 なぜ一部の中国ローミングesimではlineが開くのに chatgpt claude tiktok が地域ブロックされるのか 香港pgw vs シンガポールpgw検証",
+      "firstSeenDate": "2026-12-25",
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 1,
+      "bodyHash": "cce3f5ebfe8bb50f",
+      "bodyLength": 5081
+    },
+    {
+      "normalizedUrl": "https://qiita.com/bestai/items/b106e7844edf60e1dcc5",
+      "normalizedTitle": "osfoundryでclaude codeとcodex cliを使い分ける前の確認ポイントまとめ",
+      "firstSeenDate": "2026-12-25",
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 1,
+      "bodyHash": "ea4c203baf4fb027",
+      "bodyLength": 3138
+    },
+    {
+      "normalizedUrl": "https://qiita.com/nomurasan/items/9a1b81007577c72cde28",
+      "normalizedTitle": "aiが書いたコードを コードを書かない私がどう確かめているか codexとcoderabbitは 置く場所 で選ぶ",
+      "firstSeenDate": "2026-12-25",
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 1,
+      "bodyHash": "9e356c8833449ab2",
+      "bodyLength": 2718
+    },
+    {
+      "normalizedUrl": "https://qiita.com/kinamocchi_tech/items/b953366e849b43350397",
+      "normalizedTitle": "claude apiのresumable messages 使うか様子見か 公式ドキュメントで整理",
+      "firstSeenDate": "2026-12-25",
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 1,
+      "bodyHash": "6a3b06ec52ced915",
+      "bodyLength": 1677
     }
   ]
 }

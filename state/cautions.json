@@ -5912,6 +5912,46 @@
       "examples": [
         "「Dots」を「dots」に統一"
       ]
+    },
+    {
+      "term": "Resumable Messages / resumption-2026-10-08 / BetaAutoResumeMiddleware",
+      "rule": "原文ママで保持・要確認フラグ",
+      "firstSeenDate": "2026-12-25",
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 1,
+      "examples": [
+        "Claude API の新ベータ機能名・ヘッダー・クラス名として初出"
+      ]
+    },
+    {
+      "term": "UYO eSIM",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-25",
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 1,
+      "examples": [
+        "上海 5G 検証記事に登場する eSIM サービス名として初出"
+      ]
+    },
+    {
+      "term": "Supported Countries / Pull Request Reviews / Command-Line Review Tool",
+      "rule": "本文中の英語ページ名は日本語訳を先出しし英語を括弧内に後置",
+      "firstSeenDate": "2026-12-25",
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 1,
+      "examples": [
+        "公式ドキュメント名の英語表記を訳出"
+      ]
+    },
+    {
+      "term": "位置づけた（主語不一致）",
+      "rule": "「きっかけで〜位置づけるようになった」と主語の対応を整える",
+      "firstSeenDate": "2026-12-25",
+      "lastSeenDate": "2026-12-25",
+      "occurrences": 1,
+      "examples": [
+        "AI の責任記事で述語が不自然だったため修正"
+      ]
     }
   ]
 }
