@@ -2,15 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "normalizedUrl": "https://anthropic.com/news/ipo-close",
-      "normalizedTitle": "ipo close",
-      "firstSeenDate": "2026-11-20",
-      "lastSeenDate": "2026-12-12",
-      "occurrences": 14,
-      "bodyHash": "45506cf7d63bc3ba",
-      "bodyLength": 3563
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/measuring-capabilities-pacing-frontier",
       "normalizedTitle": "measuring capabilities pacing frontier",
       "firstSeenDate": "2026-12-05",
@@ -101,24 +92,6 @@
       "bodyLength": 1808
     },
     {
-      "normalizedUrl": "https://twitter.com/jcenters/status/2131159012800626885",
-      "normalizedTitle": "claude suspected i was removing drm from kindle books i own shut itself down",
-      "firstSeenDate": "2026-12-11",
-      "lastSeenDate": "2026-12-12",
-      "occurrences": 2,
-      "bodyHash": "e84b0f5d08be52a5",
-      "bodyLength": 1677
-    },
-    {
-      "normalizedUrl": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "normalizedTitle": "openai s gpt 6 3 astra is 1 point behind claude fable 5 2 at 4x lower cost task",
-      "firstSeenDate": "2026-12-11",
-      "lastSeenDate": "2026-12-12",
-      "occurrences": 2,
-      "bodyHash": "1a92a8fdcd0f9248",
-      "bodyLength": 5432
-    },
-    {
       "normalizedUrl": "https://anthropic.com/news/model-hardware-standard-research-preview",
       "normalizedTitle": "model hardware standard research preview",
       "firstSeenDate": "2026-12-11",
@@ -135,51 +108,6 @@
       "occurrences": 11,
       "bodyHash": "090fc272f6bc2786",
       "bodyLength": 5604
-    },
-    {
-      "normalizedUrl": "https://claude.com/pricing",
-      "normalizedTitle": "claude ultra plan now only 10x pro",
-      "firstSeenDate": "2026-12-12",
-      "lastSeenDate": "2026-12-12",
-      "occurrences": 1,
-      "bodyHash": "2c86e98f7776377d",
-      "bodyLength": 19278
-    },
-    {
-      "normalizedUrl": "https://qiita.com/ruih8gta/items/0f5f807710e26e24f611",
-      "normalizedTitle": "codex と claude code の 2026 年の追加機能まとめ",
-      "firstSeenDate": "2026-12-12",
-      "lastSeenDate": "2026-12-12",
-      "occurrences": 1,
-      "bodyHash": "4c7f4ea67a21a0d8",
-      "bodyLength": 6647
-    },
-    {
-      "normalizedUrl": "https://qiita.com/kamijo-aoto/items/567df908b074c2b2cd4f",
-      "normalizedTitle": "codex cli を windows の powershell 5 1 で動かすと 日本語が黙って化ける 終了コード 0",
-      "firstSeenDate": "2026-12-12",
-      "lastSeenDate": "2026-12-12",
-      "occurrences": 1,
-      "bodyHash": "1bdca4bc993ab302",
-      "bodyLength": 6009
-    },
-    {
-      "normalizedUrl": "https://qiita.com/kinamocchi_tech/items/f57ddd421aa788b97a2c",
-      "normalizedTitle": "ai安全性の通知表 トップのanthropicも実はc 止まり",
-      "firstSeenDate": "2026-12-12",
-      "lastSeenDate": "2026-12-12",
-      "occurrences": 1,
-      "bodyHash": "7f682ffe6a1ea9c4",
-      "bodyLength": 8114
-    },
-    {
-      "normalizedUrl": "https://qiita.com/chyk/items/e2233e59a718b7159bde",
-      "normalizedTitle": "claude code に材料をそろえさせて 人は判断に集中する",
-      "firstSeenDate": "2026-12-12",
-      "lastSeenDate": "2026-12-12",
-      "occurrences": 1,
-      "bodyHash": "5d4ebe6cf64eab89",
-      "bodyLength": 3820
     },
     {
       "normalizedUrl": "https://qiita.com/soulgemanalyst/items/3fa00ccf004af9bf74de",
@@ -599,8 +527,8 @@
       "normalizedUrl": "https://anthropic.com/research/progress-on-flashprove",
       "normalizedTitle": "progress on flashprove",
       "firstSeenDate": "2026-12-18",
-      "lastSeenDate": "2026-12-26",
-      "occurrences": 9,
+      "lastSeenDate": "2026-12-27",
+      "occurrences": 10,
       "bodyHash": "7f801e6ec6a05d84",
       "bodyLength": 20028
     },
@@ -831,8 +759,8 @@
       "normalizedUrl": "https://anthropic.com/news/updating-claudes-constitution",
       "normalizedTitle": "updating claudes constitution",
       "firstSeenDate": "2026-12-21",
-      "lastSeenDate": "2026-12-26",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-27",
+      "occurrences": 7,
       "bodyHash": "40fce6fe773bdf71",
       "bodyLength": 14073
     },
@@ -840,8 +768,8 @@
       "normalizedUrl": "https://anthropic.com/research/aligning-claude",
       "normalizedTitle": "aligning claude",
       "firstSeenDate": "2026-12-21",
-      "lastSeenDate": "2026-12-26",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-27",
+      "occurrences": 7,
       "bodyHash": "506452c1a253b5aa",
       "bodyLength": 2542
     },
@@ -984,8 +912,8 @@
       "normalizedUrl": "https://anthropic.com/research/oss-scanner-dec-2026",
       "normalizedTitle": "oss scanner dec 2026",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-26",
-      "occurrences": 5,
+      "lastSeenDate": "2026-12-27",
+      "occurrences": 6,
       "bodyHash": "174c78c7e97302c5",
       "bodyLength": 18620
     },
@@ -993,8 +921,8 @@
       "normalizedUrl": "https://anthropic.com/research/contextual-retrieval",
       "normalizedTitle": "contextual retrieval",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-26",
-      "occurrences": 5,
+      "lastSeenDate": "2026-12-27",
+      "occurrences": 6,
       "bodyHash": "1cbc372468ead63d",
       "bodyLength": 15202
     },
@@ -1002,8 +930,8 @@
       "normalizedUrl": "https://anthropic.com/research/multi-agent-research-system",
       "normalizedTitle": "multi agent research system",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-26",
-      "occurrences": 5,
+      "lastSeenDate": "2026-12-27",
+      "occurrences": 6,
       "bodyHash": "4b0d248b656f72ad",
       "bodyLength": 19196
     },
@@ -1011,8 +939,8 @@
       "normalizedUrl": "https://anthropic.com/research/will-claude-discover-dark-matter",
       "normalizedTitle": "will claude discover dark matter",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-26",
-      "occurrences": 5,
+      "lastSeenDate": "2026-12-27",
+      "occurrences": 6,
       "bodyHash": "e583089e36ce3e94",
       "bodyLength": 19902
     },
@@ -1020,8 +948,8 @@
       "normalizedUrl": "https://anthropic.com/research/ai-changing-ai-research",
       "normalizedTitle": "ai changing ai research",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-26",
-      "occurrences": 5,
+      "lastSeenDate": "2026-12-27",
+      "occurrences": 6,
       "bodyHash": "477f0d9f2243c248",
       "bodyLength": 20027
     },
@@ -1029,8 +957,8 @@
       "normalizedUrl": "https://anthropic.com/news/piloting-a-speed-limit",
       "normalizedTitle": "piloting a speed limit",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-26",
-      "occurrences": 5,
+      "lastSeenDate": "2026-12-27",
+      "occurrences": 6,
       "bodyHash": "cb7b366e045a9544",
       "bodyLength": 15310
     },
@@ -1126,8 +1054,8 @@
       "normalizedUrl": "https://anthropic.com/research/tools-for-a-golden-library",
       "normalizedTitle": "tools for a golden library",
       "firstSeenDate": "2026-12-23",
-      "lastSeenDate": "2026-12-26",
-      "occurrences": 4,
+      "lastSeenDate": "2026-12-27",
+      "occurrences": 5,
       "bodyHash": "923fd090d1ccffd2",
       "bodyLength": 20027
     },
@@ -1250,8 +1178,8 @@
       "normalizedUrl": "https://reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
       "normalizedTitle": "if using opus 5 6 check your projects and skills with a different provider",
       "firstSeenDate": "2026-12-26",
-      "lastSeenDate": "2026-12-26",
-      "occurrences": 1
+      "lastSeenDate": "2026-12-27",
+      "occurrences": 2
     },
     {
       "normalizedUrl": "https://qiita.com/parsetree/items/31a51fd685df9b70a5ce",
@@ -1266,10 +1194,37 @@
       "normalizedUrl": "https://qiita.com/NaokiIshimura/items/c1e74bd5eb411a327586",
       "normalizedTitle": "動画で分かる 要約 claude code の生みの親 boris cherny さんの12のコツ 大きく任せて 確認する手段を渡す 今の使い方",
       "firstSeenDate": "2026-12-26",
-      "lastSeenDate": "2026-12-26",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-27",
+      "occurrences": 2,
       "bodyHash": "663fdda3eef22309",
       "bodyLength": 5364
+    },
+    {
+      "normalizedUrl": "https://qiita.com/parsetree/items/3e0d2cd6955e4efefda8",
+      "normalizedTitle": "claude codeを更新したらbashの出力が約4倍 でも 同時にモデルも替わっていた",
+      "firstSeenDate": "2026-12-27",
+      "lastSeenDate": "2026-12-27",
+      "occurrences": 1,
+      "bodyHash": "885b6c7b5203c552",
+      "bodyLength": 8835
+    },
+    {
+      "normalizedUrl": "https://qiita.com/ultranuke/items/714837e737ad8dea6bdb",
+      "normalizedTitle": "agents mdの正しい書き方 codexのプロジェクト指示を3層で整理する テンプレート付き",
+      "firstSeenDate": "2026-12-27",
+      "lastSeenDate": "2026-12-27",
+      "occurrences": 1,
+      "bodyHash": "8ec8c82932278b88",
+      "bodyLength": 5627
+    },
+    {
+      "normalizedUrl": "https://qiita.com/ai_lab_0358/items/c15b68ed5281e901611d",
+      "normalizedTitle": "claude code設定ファイルの優先順位 どのファイルに書けば効くかを公式ドキュメントで整理",
+      "firstSeenDate": "2026-12-27",
+      "lastSeenDate": "2026-12-27",
+      "occurrences": 1,
+      "bodyHash": "608248ae9c1d98b3",
+      "bodyLength": 4032
     }
   ]
 }
