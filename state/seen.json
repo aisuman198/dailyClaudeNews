@@ -11,15 +11,6 @@
       "bodyLength": 20027
     },
     {
-      "normalizedUrl": "https://anthropic.com/research/social-science-rct",
-      "normalizedTitle": "social science rct",
-      "firstSeenDate": "2026-12-07",
-      "lastSeenDate": "2026-12-13",
-      "occurrences": 7,
-      "bodyHash": "cb9429263f26bafc",
-      "bodyLength": 19646
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/working-papers/2026-03",
       "normalizedTitle": "2026 03",
       "firstSeenDate": "2026-12-07",
@@ -108,33 +99,6 @@
       "occurrences": 11,
       "bodyHash": "090fc272f6bc2786",
       "bodyLength": 5604
-    },
-    {
-      "normalizedUrl": "https://qiita.com/soulgemanalyst/items/3fa00ccf004af9bf74de",
-      "normalizedTitle": "claude security plugin v0 13 1 の新機能 スキャン中の可視化を試した aws security ハンズオン記事の補足",
-      "firstSeenDate": "2026-12-13",
-      "lastSeenDate": "2026-12-13",
-      "occurrences": 1,
-      "bodyHash": "c060fb4b8902af0d",
-      "bodyLength": 7667
-    },
-    {
-      "normalizedUrl": "https://qiita.com/maskot1977/items/0ba457fd086b889078f7",
-      "normalizedTitle": "ccdv f対策 claude codeを整理する claude md settings jsonと拡張の使い分け",
-      "firstSeenDate": "2026-12-13",
-      "lastSeenDate": "2026-12-13",
-      "occurrences": 1,
-      "bodyHash": "a9a9da36c8070908",
-      "bodyLength": 11270
-    },
-    {
-      "normalizedUrl": "https://qiita.com/dspv/items/f522db393b15622407f7",
-      "normalizedTitle": "claude codeとcodexの利用量を マージ済みprあたりの費用で見てみました",
-      "firstSeenDate": "2026-12-13",
-      "lastSeenDate": "2026-12-13",
-      "occurrences": 1,
-      "bodyHash": "3325d99acbf6885f",
-      "bodyLength": 4559
     },
     {
       "normalizedUrl": "https://qiita.com/maskot1977/items/346aa5309c8221157dad",
@@ -527,8 +491,8 @@
       "normalizedUrl": "https://anthropic.com/research/progress-on-flashprove",
       "normalizedTitle": "progress on flashprove",
       "firstSeenDate": "2026-12-18",
-      "lastSeenDate": "2026-12-27",
-      "occurrences": 10,
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 11,
       "bodyHash": "7f801e6ec6a05d84",
       "bodyLength": 20028
     },
@@ -912,8 +876,8 @@
       "normalizedUrl": "https://anthropic.com/research/oss-scanner-dec-2026",
       "normalizedTitle": "oss scanner dec 2026",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-27",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 7,
       "bodyHash": "174c78c7e97302c5",
       "bodyLength": 18620
     },
@@ -921,8 +885,8 @@
       "normalizedUrl": "https://anthropic.com/research/contextual-retrieval",
       "normalizedTitle": "contextual retrieval",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-27",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 7,
       "bodyHash": "1cbc372468ead63d",
       "bodyLength": 15202
     },
@@ -930,8 +894,8 @@
       "normalizedUrl": "https://anthropic.com/research/multi-agent-research-system",
       "normalizedTitle": "multi agent research system",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-27",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 7,
       "bodyHash": "4b0d248b656f72ad",
       "bodyLength": 19196
     },
@@ -939,8 +903,8 @@
       "normalizedUrl": "https://anthropic.com/research/will-claude-discover-dark-matter",
       "normalizedTitle": "will claude discover dark matter",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-27",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 7,
       "bodyHash": "e583089e36ce3e94",
       "bodyLength": 19902
     },
@@ -948,8 +912,8 @@
       "normalizedUrl": "https://anthropic.com/research/ai-changing-ai-research",
       "normalizedTitle": "ai changing ai research",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-27",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 7,
       "bodyHash": "477f0d9f2243c248",
       "bodyLength": 20027
     },
@@ -957,8 +921,8 @@
       "normalizedUrl": "https://anthropic.com/news/piloting-a-speed-limit",
       "normalizedTitle": "piloting a speed limit",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-27",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 7,
       "bodyHash": "cb7b366e045a9544",
       "bodyLength": 15310
     },
@@ -1054,8 +1018,8 @@
       "normalizedUrl": "https://anthropic.com/research/tools-for-a-golden-library",
       "normalizedTitle": "tools for a golden library",
       "firstSeenDate": "2026-12-23",
-      "lastSeenDate": "2026-12-27",
-      "occurrences": 5,
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 6,
       "bodyHash": "923fd090d1ccffd2",
       "bodyLength": 20027
     },
@@ -1194,8 +1158,8 @@
       "normalizedUrl": "https://qiita.com/NaokiIshimura/items/c1e74bd5eb411a327586",
       "normalizedTitle": "動画で分かる 要約 claude code の生みの親 boris cherny さんの12のコツ 大きく任せて 確認する手段を渡す 今の使い方",
       "firstSeenDate": "2026-12-26",
-      "lastSeenDate": "2026-12-27",
-      "occurrences": 2,
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 3,
       "bodyHash": "663fdda3eef22309",
       "bodyLength": 5364
     },
@@ -1221,10 +1185,105 @@
       "normalizedUrl": "https://qiita.com/ai_lab_0358/items/c15b68ed5281e901611d",
       "normalizedTitle": "claude code設定ファイルの優先順位 どのファイルに書けば効くかを公式ドキュメントで整理",
       "firstSeenDate": "2026-12-27",
-      "lastSeenDate": "2026-12-27",
-      "occurrences": 1,
-      "bodyHash": "608248ae9c1d98b3",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 2,
+      "bodyHash": "d33e15eb86d52760",
       "bodyLength": 4032
+    },
+    {
+      "normalizedUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "normalizedTitle": "anthropic engineer confirms putting a trojan in claude desktop",
+      "firstSeenDate": "2026-12-28",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 1,
+      "bodyHash": "a9311241fc86ebb7",
+      "bodyLength": 324
+    },
+    {
+      "normalizedUrl": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "normalizedTitle": "anthropic is stealing researchers work and banning their accounts",
+      "firstSeenDate": "2026-12-28",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 1,
+      "bodyHash": "a9311241fc86ebb7",
+      "bodyLength": 324
+    },
+    {
+      "normalizedUrl": "https://de-claude.net/",
+      "normalizedTitle": "time to declaude",
+      "firstSeenDate": "2026-12-28",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 1,
+      "bodyHash": "1260bf870a4a50e9",
+      "bodyLength": 20028
+    },
+    {
+      "normalizedUrl": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "normalizedTitle": "anthropic engineer claude should be allowed to kill in some circumstances",
+      "firstSeenDate": "2026-12-28",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 1,
+      "bodyHash": "a9311241fc86ebb7",
+      "bodyLength": 324
+    },
+    {
+      "normalizedUrl": "https://github.com/LayoutXML/Umber-Finch-check",
+      "normalizedTitle": "check if claude s trojan ran on your device",
+      "firstSeenDate": "2026-12-28",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 1,
+      "bodyHash": "ed2a1566e72c91f1",
+      "bodyLength": 7029
+    },
+    {
+      "normalizedUrl": "https://edison-land.github.io/fraude/?lang=en",
+      "normalizedTitle": "fraude anthropic wall of shame",
+      "firstSeenDate": "2026-12-28",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://corlin.io/echo-orbit",
+      "normalizedTitle": "using codex for echolocation on a pixel 8",
+      "firstSeenDate": "2026-12-28",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 1,
+      "bodyHash": "6436a8346cd211bf",
+      "bodyLength": 3561
+    },
+    {
+      "normalizedUrl": "https://neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
+      "normalizedTitle": "claude desktop ran hidden system checks on users pcs",
+      "firstSeenDate": "2026-12-28",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://qiita.com/xeje/items/fce4c6d61350482a1786",
+      "normalizedTitle": "anthropicは研究を盗んだのか 海外で炎上した疑惑の事実検証とエンジニアが今すぐ取るべきデータ保護策",
+      "firstSeenDate": "2026-12-28",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 1,
+      "bodyHash": "d099aacd7141581f",
+      "bodyLength": 10542
+    },
+    {
+      "normalizedUrl": "https://qiita.com/parsetree/items/74398ff59f6c544e5714",
+      "normalizedTitle": "claude codeの自動コンパクトを数えたら 約半分は1時間ほど放っておいた会話だった",
+      "firstSeenDate": "2026-12-28",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 1,
+      "bodyHash": "dede5b9a4f78c6bc",
+      "bodyLength": 7306
+    },
+    {
+      "normalizedUrl": "https://qiita.com/r3dtuxedo/items/c3bf0c365547d65e2bc0",
+      "normalizedTitle": "コーディングハーネス横断の永続モード比較 openai codex opencode 先行事例と公開済み persist mode スキル",
+      "firstSeenDate": "2026-12-28",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 1,
+      "bodyHash": "eafd5e218aa14a78",
+      "bodyLength": 3718
     }
   ]
 }
