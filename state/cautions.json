@@ -5952,6 +5952,56 @@
       "examples": [
         "AI の責任記事で述語が不自然だったため修正"
       ]
+    },
+    {
+      "term": "DeClaude",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-28",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 1,
+      "examples": [
+        "解約呼びかけコミュニティトラッカー名として初出"
+      ]
+    },
+    {
+      "term": "Umber Finch / LiteLoaderCC",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-28",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 1,
+      "examples": [
+        "Claude Desktop の隠しモジュール名・発見者名として初出"
+      ]
+    },
+    {
+      "term": "Agent Duel",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-28",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 1,
+      "examples": [
+        "リーダーボード名として初出、外部未確認"
+      ]
+    },
+    {
+      "term": "Grok Build (formerly Cursor)",
+      "rule": "「Grok Build（旧 Cursor）」と日本語化",
+      "firstSeenDate": "2026-12-28",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 1,
+      "examples": [
+        "本文中の英語 formerly を日本語に統一"
+      ]
+    },
+    {
+      "term": "Echo Orbit",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-28",
+      "lastSeenDate": "2026-12-28",
+      "occurrences": 1,
+      "examples": [
+        "Pixel 向けエコーロケーションアプリ名として初出"
+      ]
     }
   ]
 }
