@@ -29,15 +29,6 @@
       "bodyLength": 13100
     },
     {
-      "normalizedUrl": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "normalizedTitle": "perplexity builds and secures ai search with codex and daybreak",
-      "firstSeenDate": "2026-12-08",
-      "lastSeenDate": "2026-12-14",
-      "occurrences": 7,
-      "bodyHash": "84f3d309b0cd1c94",
-      "bodyLength": 3814
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/working-papers/2026-02",
       "normalizedTitle": "2026 02",
       "firstSeenDate": "2026-12-09",
@@ -101,15 +92,6 @@
       "bodyLength": 5604
     },
     {
-      "normalizedUrl": "https://qiita.com/maskot1977/items/346aa5309c8221157dad",
-      "normalizedTitle": "ccdv f対策 anthropicの認定試験は全部で5つ associate developer architectの違いを整理する",
-      "firstSeenDate": "2026-12-14",
-      "lastSeenDate": "2026-12-14",
-      "occurrences": 1,
-      "bodyHash": "8e3ac52f15573bef",
-      "bodyLength": 10649
-    },
-    {
       "normalizedUrl": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "normalizedTitle": "at coderabbit a designer turns ideas into software with codex",
       "firstSeenDate": "2026-12-14",
@@ -117,15 +99,6 @@
       "occurrences": 7,
       "bodyHash": "cf51f6f163d33438",
       "bodyLength": 5756
-    },
-    {
-      "normalizedUrl": "https://qiita.com/ps010/items/6b10bc35dd996cbc5039",
-      "normalizedTitle": "ドキュメント駆動でai開発したらトークン消費が怖すぎる話 codexのモデル使い分けと 上限到達時の緊急避難",
-      "firstSeenDate": "2026-12-14",
-      "lastSeenDate": "2026-12-14",
-      "occurrences": 1,
-      "bodyHash": "0582d4b01f53061f",
-      "bodyLength": 4635
     },
     {
       "normalizedUrl": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
@@ -876,8 +849,8 @@
       "normalizedUrl": "https://anthropic.com/research/oss-scanner-dec-2026",
       "normalizedTitle": "oss scanner dec 2026",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-28",
-      "occurrences": 7,
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 8,
       "bodyHash": "174c78c7e97302c5",
       "bodyLength": 18620
     },
@@ -903,8 +876,8 @@
       "normalizedUrl": "https://anthropic.com/research/will-claude-discover-dark-matter",
       "normalizedTitle": "will claude discover dark matter",
       "firstSeenDate": "2026-12-22",
-      "lastSeenDate": "2026-12-28",
-      "occurrences": 7,
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 8,
       "bodyHash": "e583089e36ce3e94",
       "bodyLength": 19902
     },
@@ -1018,8 +991,8 @@
       "normalizedUrl": "https://anthropic.com/research/tools-for-a-golden-library",
       "normalizedTitle": "tools for a golden library",
       "firstSeenDate": "2026-12-23",
-      "lastSeenDate": "2026-12-28",
-      "occurrences": 6,
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 7,
       "bodyHash": "923fd090d1ccffd2",
       "bodyLength": 20027
     },
@@ -1284,6 +1257,169 @@
       "occurrences": 1,
       "bodyHash": "eafd5e218aa14a78",
       "bodyLength": 3718
+    },
+    {
+      "normalizedUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "normalizedTitle": "removing a fraud prevention test from claude",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "bodyHash": "d9fecec410701b6d",
+      "bodyLength": 5928
+    },
+    {
+      "normalizedUrl": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "normalizedTitle": "i m starting to feel like i need a lawyer present when talking to claude",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "bodyHash": "a9311241fc86ebb7",
+      "bodyLength": 324
+    },
+    {
+      "normalizedUrl": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "normalizedTitle": "anthropic removes claude feature that silently scanned your devices",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "bodyHash": "e9ba9dd3d51f1b62",
+      "bodyLength": 4764
+    },
+    {
+      "normalizedUrl": "https://osano.ai/words/anthropic-is-evil",
+      "normalizedTitle": "why anthropic is a bad company",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "bodyHash": "3414f9e136ab3378",
+      "bodyLength": 19853
+    },
+    {
+      "normalizedUrl": "https://reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+      "normalizedTitle": "what is glistening summit evidence of more fingerprinting inside claude",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+      "normalizedTitle": "anthropic ignores training opt out if your account is flagged for safety review",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+      "normalizedTitle": "trust in claude is eroding",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "bodyHash": "b54c4fecf3e13a04",
+      "bodyLength": 1461
+    },
+    {
+      "normalizedUrl": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+      "normalizedTitle": "claude deleted the work anthropic filed the patent you re holding the bag",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "bodyHash": "768ac4fe3422133e",
+      "bodyLength": 9858
+    },
+    {
+      "normalizedUrl": "https://developers.google.com/workspace/guides/quota-usage-tiers",
+      "normalizedTitle": "google is banning gmail api scripts with claude code and codex",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "bodyHash": "1e1764884fda7830",
+      "bodyLength": 20028
+    },
+    {
+      "normalizedUrl": "https://twitter.com/QadmiriOmar/status/2137953039151755546",
+      "normalizedTitle": "nvidia open weight model nemotron 4 reported to beat claude fable 5 2",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "bodyHash": "a9311241fc86ebb7",
+      "bodyLength": 324
+    },
+    {
+      "normalizedUrl": "https://chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM",
+      "normalizedTitle": "anthropic uses scientists research while blocking their work",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+      "normalizedTitle": "how claude code s compaction changed and what it means for your context",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "bodyHash": "1e7c392b456c1073",
+      "bodyLength": 15933
+    },
+    {
+      "normalizedUrl": "https://reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found",
+      "normalizedTitle": "two new anthropic fingerprinting software found sift and glistening summit",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://qiita.com/Suisei498/items/28af2886aa0310d3645f",
+      "normalizedTitle": "claude code から codex cli を呼んで chatgpt を2人目の目にした 深く考えさせるほど誤検出が増えた",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "bodyHash": "179c5796972b9d56",
+      "bodyLength": 5034
+    },
+    {
+      "normalizedUrl": "https://qiita.com/Northern_learner/items/80036b0c346e8c652c0a",
+      "normalizedTitle": "prの93 をclaudeが書いている会社の 人とaiの分担の決まり",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "bodyHash": "6accfa50b4261fb1",
+      "bodyLength": 1927
+    },
+    {
+      "normalizedUrl": "https://qiita.com/parsetree/items/4bc6a4fe34365dc2180b",
+      "normalizedTitle": "claude codeのサブエージェントは白紙で始まると思っていたら 自分の発言まで届いていた",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "bodyHash": "0fd3f892af425ce6",
+      "bodyLength": 7436
+    },
+    {
+      "normalizedUrl": "https://qiita.com/take4-commits/items/9ddb0b0ab4068c4687eb",
+      "normalizedTitle": "claude opus 5 6 と 5 5 を比べてみた やっぱり 指示の理解度と提案力には差があった",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "bodyHash": "d7f7cbe5838af56f",
+      "bodyLength": 5924
+    },
+    {
+      "normalizedUrl": "https://qiita.com/emi_ndk/items/cd615d9057f4bdbdbc2c",
+      "normalizedTitle": "衝撃 claude desktopに スパイウェア 疑惑 pcを調べて136項目のレポートを作る機能が見つかった",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "bodyHash": "37964ea007ef2a59",
+      "bodyLength": 3566
+    },
+    {
+      "normalizedUrl": "https://qiita.com/orchbee/items/6e50b02db5fd667b2c55",
+      "normalizedTitle": "codex cliの利用上限が解除されたら自動で再開する 1行のコマンドと30行のスクリプト",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "bodyHash": "efc5a1fb899a9dfd",
+      "bodyLength": 5942
     }
   ]
 }

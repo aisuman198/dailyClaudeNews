@@ -1903,12 +1903,13 @@
     },
     {
       "term": "xHigh",
-      "rule": "Anthropic が新たに導入したエフォートレベル名として初出。原文ママで保持",
+      "rule": "xHigh と表記（既知ルール適用）",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-09-01",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 2,
       "examples": [
-        "Fable 5.1 記事のエフォートレベル一覧に登場"
+        "Fable 5.1 記事のエフォートレベル一覧に登場",
+        "エフォートレベル名の大文字表記"
       ]
     },
     {
@@ -6001,6 +6002,106 @@
       "occurrences": 1,
       "examples": [
         "Pixel 向けエコーロケーションアプリ名として初出"
+      ]
+    },
+    {
+      "term": "Nemotron 4",
+      "rule": "原文ママで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "examples": [
+        "NVIDIA モデル名として今号初出"
+      ]
+    },
+    {
+      "term": "gpt-6.1-terra",
+      "rule": "原文ママで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "examples": [
+        "既知 gpt-5.6-terra の新バージョン表記"
+      ]
+    },
+    {
+      "term": "Claude 4.8",
+      "rule": "原文ママで保持・要注意フラグ",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "examples": [
+        "Osano 記事内のモデル名、公式未確認"
+      ]
+    },
+    {
+      "term": "gwscli",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "examples": [
+        "Google Workspace CLI の略称として初出"
+      ]
+    },
+    {
+      "term": "Workspace AI Tools Addendum",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "examples": [
+        "Google の規約文書名として初出"
+      ]
+    },
+    {
+      "term": "Active Concealment of Information",
+      "rule": "日本語訳を先出しし英語を括弧内に後置",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "examples": [
+        "本文中の英語報告書名を日本語化"
+      ]
+    },
+    {
+      "term": "$264",
+      "rule": "日本語の金額表記（264 ドル）に統一",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "examples": [
+        "英語通貨記号が本文に混在していた"
+      ]
+    },
+    {
+      "term": "agentic な用途",
+      "rule": "「エージェント型の用途」と表記",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "examples": [
+        "英語形容詞が日本語文中に混在"
+      ]
+    },
+    {
+      "term": "experimental",
+      "rule": "日本語文中は「実験的」と表記",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "examples": [
+        "codex app-server の説明内の英語"
+      ]
+    },
+    {
+      "term": "Northerns株式会社",
+      "rule": "英字と日本語の間に半角スペース",
+      "firstSeenDate": "2026-12-29",
+      "lastSeenDate": "2026-12-29",
+      "occurrences": 1,
+      "examples": [
+        "社名と「株式会社」の間にスペース欠落"
       ]
     }
   ]
