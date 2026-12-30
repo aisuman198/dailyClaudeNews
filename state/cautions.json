@@ -6103,6 +6103,76 @@
       "examples": [
         "社名と「株式会社」の間にスペース欠落"
       ]
+    },
+    {
+      "term": "Orchbee",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-30",
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 1,
+      "examples": [
+        "ターミナル用 Claude アプリ名として初出"
+      ]
+    },
+    {
+      "term": "MathArena",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-30",
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 1,
+      "examples": [
+        "数学ベンチマーク名として初出"
+      ]
+    },
+    {
+      "term": "claude-agent-acp",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-30",
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 1,
+      "examples": [
+        "ACP 接続用の標準アダプター名として初出"
+      ]
+    },
+    {
+      "term": "CLAUDE_CODE_ENTRYPOINT",
+      "rule": "原文ママで保持",
+      "firstSeenDate": "2026-12-30",
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 1,
+      "examples": [
+        "起動元を示す環境変数名として初出"
+      ]
+    },
+    {
+      "term": "Run Claude Code programmatically / CLI reference",
+      "rule": "日本語訳を先出しし英語を括弧内に後置",
+      "firstSeenDate": "2026-12-30",
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 1,
+      "examples": [
+        "本文中の英語ドキュメント名を訳した"
+      ]
+    },
+    {
+      "term": "issue（本文内）",
+      "rule": "個別のイシューは「イシュー」と日本語に統一",
+      "firstSeenDate": "2026-12-30",
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 1,
+      "examples": [
+        "英語名詞が本文に混在していた"
+      ]
+    },
+    {
+      "term": "分類器（auto モード）",
+      "rule": "classifier は「クラシファイア」と表記",
+      "firstSeenDate": "2026-12-30",
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 1,
+      "examples": [
+        "権限モード説明内の訳語を統一"
+      ]
     }
   ]
 }

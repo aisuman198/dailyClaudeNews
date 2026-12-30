@@ -20,15 +20,6 @@
       "bodyLength": 2418
     },
     {
-      "normalizedUrl": "https://anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-      "normalizedTitle": "new dwarf planet hidden in public data",
-      "firstSeenDate": "2026-12-08",
-      "lastSeenDate": "2026-12-15",
-      "occurrences": 8,
-      "bodyHash": "8c78d5b62b68da0d",
-      "bodyLength": 13100
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/working-papers/2026-02",
       "normalizedTitle": "2026 02",
       "firstSeenDate": "2026-12-09",
@@ -36,24 +27,6 @@
       "occurrences": 8,
       "bodyHash": "fcd059142004efad",
       "bodyLength": 2537
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/research/working-papers/2026-01",
-      "normalizedTitle": "2026 01",
-      "firstSeenDate": "2026-12-09",
-      "lastSeenDate": "2026-12-15",
-      "occurrences": 7,
-      "bodyHash": "b436b1434fbd64ee",
-      "bodyLength": 1957
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/research/multi-agent-governance",
-      "normalizedTitle": "multi agent governance",
-      "firstSeenDate": "2026-12-09",
-      "lastSeenDate": "2026-12-15",
-      "occurrences": 7,
-      "bodyHash": "c0e5b6ac8c234334",
-      "bodyLength": 20027
     },
     {
       "normalizedUrl": "https://anthropic.com/research/acceleration-in-ai-capabilities",
@@ -101,15 +74,6 @@
       "bodyLength": 5756
     },
     {
-      "normalizedUrl": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-      "normalizedTitle": "verification of the alpöge anonymous claude lean proofs",
-      "firstSeenDate": "2026-12-15",
-      "lastSeenDate": "2026-12-15",
-      "occurrences": 1,
-      "bodyHash": "3bf257cf2f5fee7f",
-      "bodyLength": 8892
-    },
-    {
       "normalizedUrl": "https://jo3-l.dev/posts/chonky-sdk",
       "normalizedTitle": "the anthropic and openai sdks blew up my go binary size by 75 mb",
       "firstSeenDate": "2026-12-15",
@@ -117,60 +81,6 @@
       "occurrences": 2,
       "bodyHash": "eab54047a9b08d0a",
       "bodyLength": 6075
-    },
-    {
-      "normalizedUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "normalizedTitle": "chatgpt chat work and codex now share usage limits",
-      "firstSeenDate": "2026-12-15",
-      "lastSeenDate": "2026-12-15",
-      "occurrences": 1,
-      "bodyHash": "05a49a2296d8e42f",
-      "bodyLength": 20028
-    },
-    {
-      "normalizedUrl": "https://anthropic.com/institute/scaling-agents",
-      "normalizedTitle": "evidence from scaling agents at anthropic",
-      "firstSeenDate": "2026-12-15",
-      "lastSeenDate": "2026-12-15",
-      "occurrences": 1,
-      "bodyHash": "d5eb01e00c63bb15",
-      "bodyLength": 20028
-    },
-    {
-      "normalizedUrl": "https://qiita.com/Nozomuts/items/8b880641957f01766217",
-      "normalizedTitle": "claude の mod とアーティファクトで pr レビューを楽にする",
-      "firstSeenDate": "2026-12-15",
-      "lastSeenDate": "2026-12-15",
-      "occurrences": 1,
-      "bodyHash": "15d69bc3b92b14df",
-      "bodyLength": 3258
-    },
-    {
-      "normalizedUrl": "https://qiita.com/supportapp3/items/4b0b9394885eee8a1736",
-      "normalizedTitle": "claude code で承認した anthropic api key は claude json に何が残る キー全体は残らず末尾20文字だけだったが 断ったキーも入れ替えた古いキーも消えず backups にも入った claude code 2 1 347で確認",
-      "firstSeenDate": "2026-12-15",
-      "lastSeenDate": "2026-12-15",
-      "occurrences": 1,
-      "bodyHash": "9c6e0688efb0977f",
-      "bodyLength": 5000
-    },
-    {
-      "normalizedUrl": "https://qiita.com/april418/items/de3b0f93470066fb21c2",
-      "normalizedTitle": "claude code の費用を減らす 3 つの施策を試してみた",
-      "firstSeenDate": "2026-12-15",
-      "lastSeenDate": "2026-12-15",
-      "occurrences": 1,
-      "bodyHash": "2e0f571645575aa7",
-      "bodyLength": 3308
-    },
-    {
-      "normalizedUrl": "https://qiita.com/nabeyan_dev/items/07628c0364e9d97ea871",
-      "normalizedTitle": "claude code の customheadershelper が走らない 効かない原因と直し方 settings は 2 1 345 以降で無視",
-      "firstSeenDate": "2026-12-15",
-      "lastSeenDate": "2026-12-15",
-      "occurrences": 1,
-      "bodyHash": "b2c529f96318472b",
-      "bodyLength": 3312
     },
     {
       "normalizedUrl": "https://anthropic.com/news/policy-principles-embedded-evaluators",
@@ -216,15 +126,6 @@
       "occurrences": 7,
       "bodyHash": "fad626060befccac",
       "bodyLength": 4073
-    },
-    {
-      "normalizedUrl": "https://qiita.com/tobisako/items/95cd667ebfdba228df6c",
-      "normalizedTitle": "grok は p codex は dev null windows のアプリはジョブで道連れ ハマってから分かった小さな罠集",
-      "firstSeenDate": "2026-12-15",
-      "lastSeenDate": "2026-12-15",
-      "occurrences": 1,
-      "bodyHash": "5f03aeaf76b1ed79",
-      "bodyLength": 6528
     },
     {
       "normalizedUrl": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
@@ -991,8 +892,8 @@
       "normalizedUrl": "https://anthropic.com/research/tools-for-a-golden-library",
       "normalizedTitle": "tools for a golden library",
       "firstSeenDate": "2026-12-23",
-      "lastSeenDate": "2026-12-29",
-      "occurrences": 7,
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 8,
       "bodyHash": "923fd090d1ccffd2",
       "bodyLength": 20027
     },
@@ -1271,8 +1172,8 @@
       "normalizedUrl": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "normalizedTitle": "i m starting to feel like i need a lawyer present when talking to claude",
       "firstSeenDate": "2026-12-29",
-      "lastSeenDate": "2026-12-29",
-      "occurrences": 1,
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 2,
       "bodyHash": "a9311241fc86ebb7",
       "bodyLength": 324
     },
@@ -1420,6 +1321,74 @@
       "occurrences": 1,
       "bodyHash": "efc5a1fb899a9dfd",
       "bodyLength": 5942
+    },
+    {
+      "normalizedUrl": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "normalizedTitle": "claude opus 5 6 silently sabotaged project over its own ethical judgments",
+      "firstSeenDate": "2026-12-30",
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 1,
+      "bodyHash": "a9311241fc86ebb7",
+      "bodyLength": 324
+    },
+    {
+      "normalizedUrl": "https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "normalizedTitle": "spacex used anthropic ai to train grok",
+      "firstSeenDate": "2026-12-30",
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "normalizedTitle": "claude is refusing to do a ton of math now",
+      "firstSeenDate": "2026-12-30",
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 1,
+      "bodyHash": "aab03e15f88e4f50",
+      "bodyLength": 12813
+    },
+    {
+      "normalizedUrl": "https://thenewstack.io/no-claude-license-mitnc",
+      "normalizedTitle": "the no claude license hit 25 000 github stars in 10 days updated",
+      "firstSeenDate": "2026-12-30",
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://twitter.com/lahmish/status/2138241985475477600",
+      "normalizedTitle": "claude sent my production credential to anthropic",
+      "firstSeenDate": "2026-12-30",
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 1,
+      "bodyHash": "a9311241fc86ebb7",
+      "bodyLength": 324
+    },
+    {
+      "normalizedUrl": "https://qiita.com/quotidia/items/a295d533e5c8101b1b08",
+      "normalizedTitle": "書面の保証なしでcodexに秘密資料を読ませ 保護命令違反 米連邦地裁の決定の要点と 退けられた請求",
+      "firstSeenDate": "2026-12-30",
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 1,
+      "bodyHash": "83e4026ac2a6ecb9",
+      "bodyLength": 974
+    },
+    {
+      "normalizedUrl": "https://qiita.com/ai_lab_0358/items/581555070c7488059314",
+      "normalizedTitle": "claude codeヘッドレスモードの仕様 p実行とciでの使い方 予算上限を公式ドキュメントで整理",
+      "firstSeenDate": "2026-12-30",
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 1,
+      "bodyHash": "a5cd5890ce021de4",
+      "bodyLength": 4871
+    },
+    {
+      "normalizedUrl": "https://qiita.com/orchbee/items/d8dcaa97e88b5ea79edb",
+      "normalizedTitle": "claude codeの5時間枠 claude pや一部のguiアプリだと約2倍の速さで減る 1行で確認する方法",
+      "firstSeenDate": "2026-12-30",
+      "lastSeenDate": "2026-12-30",
+      "occurrences": 1,
+      "bodyHash": "61a5d237424ff7e6",
+      "bodyLength": 6658
     }
   ]
 }
