@@ -9,7 +9,7 @@ import { missingHeadings } from './markdownShape.js'
 import { redact } from './redact.js'
 import type { NewsItem, SummarizeResult } from './types.js'
 
-const SYSTEM_PROMPT = `あなたは AI 業界ニュースを日本語で読みやすくまとめるエディターです。
+export const SYSTEM_PROMPT = `あなたは AI 業界ニュースを日本語で読みやすくまとめるエディターです。
 
 【出典の扱い】
 - 入力 JSON の \`bodyText\` フィールドに記事本文が抽出されたテキストとして与えられます。要約は **bodyText に書かれた事実のみ** に基づいて作成してください。

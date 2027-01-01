@@ -138,6 +138,30 @@ main の ruleset により直接 push が禁じられているため、`commitAn
 PR は squash merge され、daily ブランチは自動削除される。次回起動時の
 `git reset --hard origin/main` でローカルは origin/main に同期される。
 
+## Duet で動かす
+
+Mac を開いていない日も公開できるように、Claude Duet の毎日の予定（スケジュールされたタスク）から同じ処理を動かせる。GitHub はコードと公開ページの置き場所としてだけ使う。
+
+Duet の中では `claude -p` を呼べないため、処理を分割し、要約とレビューは実行中の Claude 自身が書く。
+
+| 手順 | 担当 | 内容 |
+|---|---|---|
+| `npm run -s duet -- prepare` | プログラム | 取得・重複排除・本文取得。直接取れない記事は `state/duet/to-read.json` に出す |
+| （読む） | Claude | `to-read.json` の記事をウェブ閲覧で読み、事実を `state/duet/bodies/<id>.txt` に書く |
+| `npm run -s duet -- compose` | プログラム | 要約の指示書 `state/duet/summary-prompt.md` を作る |
+| （書く） | Claude | 指示書どおりに `state/duet/draft.md` を書く |
+| `npm run -s duet -- review` | プログラム | 形式とリンクを検査し、`state/duet/review-prompt.md` を作る |
+| （見直す） | Claude | 指示書どおりに `state/duet/reviewed.md` を書く |
+| `npm run -s duet -- finish` | プログラム | `docs/daily` と `state` を更新する（git には触れない） |
+| `npm run -s duet -- publish` | プログラム | daily ブランチ → PR → squash merge（`--dry-run` で直前まで） |
+| `npm run -s duet -- pages <SHA>` | プログラム | GitHub Pages の組み立て結果を見る |
+
+- **必要なもの**: Node.js 22.18 以上と、実行時の依存だけ（`npm ci --omit=dev --ignore-scripts`）
+- **通信設定**: Duet で `hacker-news.firebaseio.com` / `zenn.dev` / `qiita.com` / `openai.com` / `www.anthropic.com` への接続を許可する
+- **二重公開の防止**: 本日の記事が main にあれば Mac も Duet も何もせず終わる。確認は開始直後と公開の直前に行う
+- **途中で止まったとき**: push 済みなら `npm run -s duet -- resume` が続きから公開する。push 前なら公開ページには何も出ていないので、`prepare` からやり直す
+- **Mac 版との違い**: Hacker News のリンク先は Claude がウェブ閲覧で読むため、画像が付かず、2 回目以降の「継続話題」にもならない。Discord と issue には通知せず、結果は Duet に届く
+
 ## Discord 通知
 
 定期実行の結果を Discord に投稿する。**エラー通知と記事共有は別チャンネル**（別 Webhook URL）。

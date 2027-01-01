@@ -19,8 +19,8 @@ function exec(cmd: string, args: string[], timeoutMs = 30_000): Promise<string> 
   })
 }
 
-const git = (args: string[], timeoutMs = 30_000) => exec('git', args, timeoutMs)
-const gh = (args: string[], timeoutMs = 60_000) => exec('gh', args, timeoutMs)
+export const git = (args: string[], timeoutMs = 30_000) => exec('git', args, timeoutMs)
+export const gh = (args: string[], timeoutMs = 60_000) => exec('gh', args, timeoutMs)
 
 // 想定外のブランチで自動ジョブが走ると、生成物 (docs/daily/*.md) が
 // feature ブランチに乗ったまま push が silent miss する事故が起きうる

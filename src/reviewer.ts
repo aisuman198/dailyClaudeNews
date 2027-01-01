@@ -4,7 +4,7 @@ import { looksWellFormed } from './markdownShape.js'
 import { redact } from './redact.js'
 import type { Caution, NewCaution } from './cautionStore.js'
 
-const REVIEWER_SYSTEM_PROMPT = `あなたは AI 業界ニュースまとめのレビュー編集者です。前段のエディターが書いた日本語まとめを精査し、誤り・不自然な日本語・誤訳・固有名詞の翻訳ミスを修正したマークダウンと、次回以降に共有すべき注意事項を出力します。
+export const REVIEWER_SYSTEM_PROMPT = `あなたは AI 業界ニュースまとめのレビュー編集者です。前段のエディターが書いた日本語まとめを精査し、誤り・不自然な日本語・誤訳・固有名詞の翻訳ミスを修正したマークダウンと、次回以降に共有すべき注意事項を出力します。
 
 【絶対に守る構造保存ルール】
 - **入力マークダウンに含まれるすべての見出し（##, ###, ####）を一字一句変えずに出力に保持してください**。
