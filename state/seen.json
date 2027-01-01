@@ -20,15 +20,6 @@
       "bodyLength": 2418
     },
     {
-      "normalizedUrl": "https://anthropic.com/research/working-papers/2026-02",
-      "normalizedTitle": "2026 02",
-      "firstSeenDate": "2026-12-09",
-      "lastSeenDate": "2026-12-16",
-      "occurrences": 8,
-      "bodyHash": "fcd059142004efad",
-      "bodyLength": 2537
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/acceleration-in-ai-capabilities",
       "normalizedTitle": "acceleration in ai capabilities",
       "firstSeenDate": "2026-12-10",
@@ -72,15 +63,6 @@
       "occurrences": 7,
       "bodyHash": "cf51f6f163d33438",
       "bodyLength": 5756
-    },
-    {
-      "normalizedUrl": "https://jo3-l.dev/posts/chonky-sdk",
-      "normalizedTitle": "the anthropic and openai sdks blew up my go binary size by 75 mb",
-      "firstSeenDate": "2026-12-15",
-      "lastSeenDate": "2026-12-16",
-      "occurrences": 2,
-      "bodyHash": "eab54047a9b08d0a",
-      "bodyLength": 6075
     },
     {
       "normalizedUrl": "https://anthropic.com/news/policy-principles-embedded-evaluators",
@@ -146,51 +128,6 @@
       "bodyLength": 7519
     },
     {
-      "normalizedUrl": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "normalizedTitle": "further theorems beyond the 41 dropped by alpöge anon claude",
-      "firstSeenDate": "2026-12-16",
-      "lastSeenDate": "2026-12-16",
-      "occurrences": 1,
-      "bodyHash": "d17dd1b067114115",
-      "bodyLength": 20028
-    },
-    {
-      "normalizedUrl": "https://qiita.com/morimune/items/ca0fcdfcfa528abdd503",
-      "normalizedTitle": "claudeのプロジェクト機能 使ってる 基本機能から業務活用まで",
-      "firstSeenDate": "2026-12-16",
-      "lastSeenDate": "2026-12-16",
-      "occurrences": 1,
-      "bodyHash": "36a780c320dbf415",
-      "bodyLength": 5951
-    },
-    {
-      "normalizedUrl": "https://qiita.com/nogataka/items/5a15941bf2b99e00aee5",
-      "normalizedTitle": "claude codeのハーネス設計で避けたい9つのアンチパターンと解決例",
-      "firstSeenDate": "2026-12-16",
-      "lastSeenDate": "2026-12-16",
-      "occurrences": 1,
-      "bodyHash": "c726f58cbf9559e5",
-      "bodyLength": 17901
-    },
-    {
-      "normalizedUrl": "https://qiita.com/sato_engineer/items/84257a584567a85b680a",
-      "normalizedTitle": "aiコードレビューが浅いのは指示のせい 観点を分けて聞くプロンプトの型 chatgpt claude",
-      "firstSeenDate": "2026-12-16",
-      "lastSeenDate": "2026-12-16",
-      "occurrences": 1,
-      "bodyHash": "3b5fc4a962b936b6",
-      "bodyLength": 2967
-    },
-    {
-      "normalizedUrl": "https://qiita.com/yonggunyoung/items/6878f68a6c453101bec7",
-      "normalizedTitle": "teamviewer代替を自作 複数windows pc claude code codexをスマホから30fpsゼロトラスト操作 2台永久無料",
-      "firstSeenDate": "2026-12-16",
-      "lastSeenDate": "2026-12-16",
-      "occurrences": 1,
-      "bodyHash": "f0c1e424fc7d1189",
-      "bodyLength": 1936
-    },
-    {
       "normalizedUrl": "https://anthropic.com/news/model-hardware-standard-arm",
       "normalizedTitle": "model hardware standard arm",
       "firstSeenDate": "2026-12-16",
@@ -209,42 +146,6 @@
       "bodyLength": 20028
     },
     {
-      "normalizedUrl": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
-      "normalizedTitle": "condemn alpöge and anthropic s anti scientific behavior",
-      "firstSeenDate": "2026-12-17",
-      "lastSeenDate": "2026-12-17",
-      "occurrences": 1,
-      "bodyHash": "5f19e66587a74881",
-      "bodyLength": 19163
-    },
-    {
-      "normalizedUrl": "https://qiita.com/hokutoh/items/6a88c1e786c7fa4818f6",
-      "normalizedTitle": "claude codeのベストプラクティスを再考する anthropic記事要約",
-      "firstSeenDate": "2026-12-17",
-      "lastSeenDate": "2026-12-17",
-      "occurrences": 1,
-      "bodyHash": "d8f90eebfdc531eb",
-      "bodyLength": 10380
-    },
-    {
-      "normalizedUrl": "https://qiita.com/supportapp3/items/4d3bed0954d9a7f58b70",
-      "normalizedTitle": "claude code はリポの claude settings json に書かれた apikeyhelper を 対話では信頼の yes まで動かさなかったが claude p では確認なしに動かし 自分の helper の代わりに使った claude code 2 1 352で確認",
-      "firstSeenDate": "2026-12-17",
-      "lastSeenDate": "2026-12-17",
-      "occurrences": 1,
-      "bodyHash": "07dff6011e628bbc",
-      "bodyLength": 8003
-    },
-    {
-      "normalizedUrl": "https://qiita.com/kawa-dev/items/8ed9204e735d435959e8",
-      "normalizedTitle": "claude code codexと比較してantigravityが一番コスパがいいと思った話",
-      "firstSeenDate": "2026-12-17",
-      "lastSeenDate": "2026-12-17",
-      "occurrences": 1,
-      "bodyHash": "564eeb4868a5818f",
-      "bodyLength": 4096
-    },
-    {
       "normalizedUrl": "https://anthropic.com/research/provable-inference",
       "normalizedTitle": "provable inference",
       "firstSeenDate": "2026-12-17",
@@ -252,33 +153,6 @@
       "occurrences": 8,
       "bodyHash": "120a8a460be35690",
       "bodyLength": 20027
-    },
-    {
-      "normalizedUrl": "https://qiita.com/tatsuya_sugio/items/94cf6178995e8d1b8c8e",
-      "normalizedTitle": "codexのwindowsにおけるちょっと変わった作業環境",
-      "firstSeenDate": "2026-12-17",
-      "lastSeenDate": "2026-12-17",
-      "occurrences": 1,
-      "bodyHash": "c0b058ca2a25603b",
-      "bodyLength": 4619
-    },
-    {
-      "normalizedUrl": "https://qiita.com/kosuke_miyamoto/items/1ebd91b27b2a50bc58fe",
-      "normalizedTitle": "claude on amazon bedrock を組織に配る 3 つの方式を整理する ccwb claude apps gateway amazon bedrock gateway 2026年12月版",
-      "firstSeenDate": "2026-12-17",
-      "lastSeenDate": "2026-12-17",
-      "occurrences": 1,
-      "bodyHash": "e5b4e7cecfcfa211",
-      "bodyLength": 9178
-    },
-    {
-      "normalizedUrl": "https://qiita.com/takamins/items/00d74d8d79274a3d2508",
-      "normalizedTitle": "claude code のスケジュールタスクは手順書を直しても動かない 4点チェック",
-      "firstSeenDate": "2026-12-17",
-      "lastSeenDate": "2026-12-17",
-      "occurrences": 1,
-      "bodyHash": "b08f8043a942e62f",
-      "bodyLength": 5849
     },
     {
       "normalizedUrl": "https://github.com/anthropics/rattle",
@@ -892,8 +766,8 @@
       "normalizedUrl": "https://anthropic.com/research/tools-for-a-golden-library",
       "normalizedTitle": "tools for a golden library",
       "firstSeenDate": "2026-12-23",
-      "lastSeenDate": "2026-12-30",
-      "occurrences": 8,
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 9,
       "bodyHash": "923fd090d1ccffd2",
       "bodyLength": 20027
     },
@@ -1376,8 +1250,8 @@
       "normalizedUrl": "https://qiita.com/ai_lab_0358/items/581555070c7488059314",
       "normalizedTitle": "claude codeヘッドレスモードの仕様 p実行とciでの使い方 予算上限を公式ドキュメントで整理",
       "firstSeenDate": "2026-12-30",
-      "lastSeenDate": "2026-12-30",
-      "occurrences": 1,
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 2,
       "bodyHash": "a5cd5890ce021de4",
       "bodyLength": 4871
     },
@@ -1385,10 +1259,74 @@
       "normalizedUrl": "https://qiita.com/orchbee/items/d8dcaa97e88b5ea79edb",
       "normalizedTitle": "claude codeの5時間枠 claude pや一部のguiアプリだと約2倍の速さで減る 1行で確認する方法",
       "firstSeenDate": "2026-12-30",
-      "lastSeenDate": "2026-12-30",
-      "occurrences": 1,
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 2,
       "bodyHash": "61a5d237424ff7e6",
       "bodyLength": 6658
+    },
+    {
+      "normalizedUrl": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "normalizedTitle": "claude sift beacon evidence",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://twitter.com/thdxr/status/2138493207973376212",
+      "normalizedTitle": "opus 5 6 refuses to engage in jokes about anthropic or dario",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "normalizedTitle": "claude shannon scientific aspects of juggling 1993 pdf",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+      "normalizedTitle": "anthropic says it sent 2 years of user data to outside firm",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://zenn.dev/apsy/articles/8231c7728127f8",
+      "normalizedTitle": "claudeの定期実行とmcpで自分のaiに毎日snsへ投稿させる",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1,
+      "bodyHash": "d3c1b4160658327b",
+      "bodyLength": 3827
+    },
+    {
+      "normalizedUrl": "https://zenn.dev/rusubankobo/articles/f388cba6d76744",
+      "normalizedTitle": "claude codeに指示を送ったら 別のセッションに届いていた話",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1,
+      "bodyHash": "1ced0ca67fe27a4a",
+      "bodyLength": 2287
+    },
+    {
+      "normalizedUrl": "https://zenn.dev/yamamotoxqx/articles/8b98df44c6b946",
+      "normalizedTitle": "コードが書けない私が claude code に指示文を貼って任せたら アプリの新機能が一晩でほぼできた",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1,
+      "bodyHash": "327daeff2dc017a9",
+      "bodyLength": 3076
+    },
+    {
+      "normalizedUrl": "https://zenn.dev/dungsilpapa/articles/cc444c9d114bd9",
+      "normalizedTitle": "claude opus 5 6 sonnet 5 6 公開まとめ 価格据え置きの性能向上と zdr 30日保管 論争",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1,
+      "bodyHash": "d8fb8d4f21b9804c",
+      "bodyLength": 1458
     }
   ]
 }
