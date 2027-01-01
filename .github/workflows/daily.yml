@@ -1,0 +1,129 @@
+name: 毎日のニュース
+
+# Mac を使わずに毎日の記事を作成・公開する。セットアップは README の
+# 「クラウドで動かす（GitHub Actions）」を参照。
+#
+# 定期実行は、リポジトリ変数 CLOUD_DAILY_ENABLED が 'true' のときだけ動く。
+# このファイルを main に入れただけでは公開は始まらない。
+
+on:
+  schedule:
+    # 時刻は UTC。毎時 0 分は混雑で遅れやすいので避ける。
+    - cron: '43 22 * * *' # 07:43 JST
+    # 1 回目が失敗・欠落したときの予備。公開済みなら何もせず終わる。
+    - cron: '43 23 * * *' # 08:43 JST
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'dry-run: 記事を作るだけで公開しない / publish: 公開まで行う'
+        type: choice
+        options:
+          - dry-run
+          - publish
+        default: dry-run
+
+permissions: {}
+
+concurrency:
+  group: daily-news
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Tokyo
+  MACOS_NOTIFICATION: 'false'
+  CLAUDE_SCRIPTS_DIR: ${{ github.workspace }}/fixtures/claude-scripts
+  GIT_AUTHOR_NAME: github-actions[bot]
+  GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+  GIT_COMMITTER_NAME: github-actions[bot]
+  GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+
+jobs:
+  # 試運転。書き込み権限も Discord の URL も渡さないので、公開や投稿はできない。
+  dry-run:
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'dry-run'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: '.node-version'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Claude Code CLI を入れる
+        run: npm install -g @anthropic-ai/claude-code@2.1.358
+      - name: 記事を作る（公開しない）
+        run: node dist/index.js
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          SKIP_GIT_PUSH: 'true'
+          DISCORD_NOTIFICATION: 'false'
+          ERROR_ISSUE_REPO: ''
+          VERBOSE: 'true'
+      - name: できた記事を実行結果の画面に出す
+        run: cat "docs/daily/$(date +%F).md" >> "$GITHUB_STEP_SUMMARY"
+
+  publish:
+    if: >-
+      (github.event_name == 'schedule' && vars.CLOUD_DAILY_ENABLED == 'true') ||
+      (github.event_name == 'workflow_dispatch' && inputs.mode == 'publish')
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    permissions:
+      contents: write # daily ブランチへの push とマージ
+      pull-requests: write # 記事の PR の作成
+      issues: write # 失敗時の issue
+      pages: write # Pages のビルド依頼
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: '.node-version'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Claude Code CLI を入れる
+        run: npm install -g @anthropic-ai/claude-code@2.1.358
+      - name: 記事を作って公開する
+        run: node dist/index.js
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          DISCORD_NEWS_WEBHOOK_URL: ${{ secrets.DISCORD_NEWS_WEBHOOK_URL }}
+          DISCORD_ERROR_WEBHOOK_URL: ${{ secrets.DISCORD_ERROR_WEBHOOK_URL }}
+          GH_TOKEN: ${{ github.token }}
+          REQUEST_PAGES_BUILD: 'true'
+          VERBOSE: 'true'
+
+  # Mac の 9:00 の振り返り (scripts/retrospect.sh) に当たる処理。2 回目の定期実行の後に 1 日 1 回だけ動く。
+  retrospect:
+    needs: publish
+    if: >-
+      !cancelled() && github.event_name == 'schedule' &&
+      github.event.schedule == '43 23 * * *' && vars.CLOUD_DAILY_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # 調査用ブランチ
+      pull-requests: write # 下書き PR
+      issues: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: '.node-version'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: node dist/retrospect.js
+        env:
+          GH_TOKEN: ${{ github.token }}

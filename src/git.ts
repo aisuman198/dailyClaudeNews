@@ -19,7 +19,7 @@ function exec(cmd: string, args: string[], timeoutMs = 30_000): Promise<string> 
   })
 }
 
-const git = (args: string[], timeoutMs = 30_000) => exec('git', args, timeoutMs)
+export const git = (args: string[], timeoutMs = 30_000) => exec('git', args, timeoutMs)
 const gh = (args: string[], timeoutMs = 60_000) => exec('gh', args, timeoutMs)
 
 // 想定外のブランチで自動ジョブが走ると、生成物 (docs/daily/*.md) が
@@ -151,4 +151,9 @@ export async function commitAndPush(paths: string[], message: string): Promise<v
   } catch (err) {
     console.warn(redact(`merge 後の origin/main 同期に失敗 (後続処理には影響しない): ${(err as Error).message}`))
   }
+}
+
+// GitHub Pages に最新の main からのビルドを依頼する ({owner}/{repo} は gh が origin から解決する)。
+export async function requestPagesBuild(): Promise<void> {
+  await gh(['api', '--method', 'POST', 'repos/{owner}/{repo}/pages/builds'])
 }

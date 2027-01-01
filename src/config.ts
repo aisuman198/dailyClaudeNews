@@ -87,6 +87,11 @@ export const config = {
   discordTimeoutMs: envNum('DISCORD_TIMEOUT_MS', 15_000),
   verbose: env('VERBOSE', 'false').toLowerCase() === 'true',
   skipGitPush: env('SKIP_GIT_PUSH', 'false').toLowerCase() === 'true',
+  // 本日の記事が既に origin/main にあっても作り直して公開する (手動での再生成用)。
+  forceRun: env('FORCE_RUN', 'false').toLowerCase() === 'true',
+  // マージ後に GitHub Pages のビルドを明示的に依頼する。GitHub Actions の GITHUB_TOKEN で
+  // 行ったマージでは Pages のビルドが自動で始まらないため、クラウド実行時だけ true にする。
+  requestPagesBuild: env('REQUEST_PAGES_BUILD', 'false').toLowerCase() === 'true',
   saveDraft: env('SAVE_DRAFT', 'false').toLowerCase() === 'true',
   e2eMaxArticles: envNum('E2E_MAX_ARTICLES', 0),
 

@@ -1,6 +1,6 @@
 # dailyClaudeNews
 
-Mac launchd で毎朝 8:00 JST に起動し、Anthropic / OpenAI（Codex）公式サイト・Hacker News・Zenn・Qiita から AI 業界ニュースを取得して、Claude Code CLI（Max サブスクリプション）で日本語にまとめ、`docs/daily/YYYY-MM-DD.md` として GitHub にコミットする自動化システム。
+Mac launchd（毎朝 8:00 JST）または GitHub Actions で起動し、Anthropic / OpenAI（Codex）公式サイト・Hacker News・Zenn・Qiita から AI 業界ニュースを取得して、Claude Code CLI（Max サブスクリプション）で日本語にまとめ、`docs/daily/YYYY-MM-DD.md` として GitHub にコミットする自動化システム。
 
 ## セットアップ
 
@@ -48,6 +48,8 @@ cp .env.example .env
 | `DISCORD_NEWS_WEBHOOK_URL` | **成功時**に「公開した記事の URL」を投稿する Webhook（エラーとは別チャンネル） |
 | `DISCORD_TIMEOUT_MS` | Webhook 送信のタイムアウト（デフォルト 15_000） |
 | `GIT_AUTHOR_NAME` / `GIT_AUTHOR_EMAIL` | 自動コミット時の Author（`.env.example` のプレースホルダを自分の値に置き換える。省略時は git config のグローバル値） |
+| `FORCE_RUN` | true なら、本日の記事が既に main にあっても作り直して公開する（デフォルト `false` = 公開済みなら何もせず終了） |
+| `REQUEST_PAGES_BUILD` | マージ後に GitHub Pages のビルドを明示的に依頼する。GitHub Actions 専用（デフォルト `false`） |
 | `SKIP_GIT_PUSH` | true なら git commit/push をスキップ（dry-run 用） |
 | `SAVE_DRAFT` | true なら summarize 直後の draft を `state/draft-YYYY-MM-DD.md` に保存（debug 用、git 管理対象外） |
 | `E2E_MAX_ARTICLES` | 1以上なら新規＋継続の合計件数をその数に絞る（E2E 動作確認用） |
@@ -137,6 +139,64 @@ main の ruleset により直接 push が禁じられているため、`commitAn
 
 PR は squash merge され、daily ブランチは自動削除される。次回起動時の
 `git reset --hard origin/main` でローカルは origin/main に同期される。
+
+## クラウドで動かす（GitHub Actions）
+
+Mac を開いていない日も公開できるように、同じプログラムを GitHub のサーバーで毎朝動かす
+（`.github/workflows/daily.yml`）。**main に入れただけでは公開は始まらない。**
+リポジトリ変数 `CLOUD_DAILY_ENABLED` を `true` にした時点で始まる。
+
+| 時刻 (JST) | 動き |
+|-----------|------|
+| 07:43 | 記事を作って公開する |
+| 08:43 | 予備。1 回目が失敗・欠落していたらもう一度試す。公開済みなら何もしない。その後に振り返り（`retrospect`）を行う |
+
+GitHub 側の混雑で開始が遅れることがある。
+
+### 準備
+
+設定はすべてこのリポジトリの **Settings** で行う。
+
+1. Mac のターミナルで `claude setup-token` を実行し、表示されたトークン（有効期間 1 年）をコピーする
+2. **Secrets and variables → Actions → Secrets** に次の値を登録する（値は `.env` からコピーし、コミットしない）
+
+   | 名前 | 内容 | 必須 |
+   |------|------|------|
+   | `CLAUDE_CODE_OAUTH_TOKEN` | 手順 1 のトークン | 必須 |
+   | `DISCORD_NEWS_WEBHOOK_URL` | 記事共有用 | 使う場合のみ |
+   | `DISCORD_ERROR_WEBHOOK_URL` | エラー通知用 | 使う場合のみ |
+
+3. **Actions → General → Workflow permissions** で「Allow GitHub Actions to create and approve pull requests」を有効にする（記事を PR 経由で公開するため）
+4. Mac の `.env` で既定値から変えている項目があれば、`daily.yml` の `env` にも同じ値を書く（`GIT_AUTHOR_*` と `MACOS_NOTIFICATION` は不要）
+
+### 試運転
+
+**Actions → 毎日のニュース → Run workflow** を `dry-run` のまま実行する。
+記事を作るところまで動き、結果は実行画面の Summary に表示される。
+書き込み権限も Discord の URL も渡していないので、公開も投稿もされない。
+
+### 切り替え
+
+1. **Secrets and variables → Actions → Variables** に `CLOUD_DAILY_ENABLED` = `true` を登録する
+2. 数日問題なく公開されたら、Mac 側を `./scripts/uninstall-launchd.sh` で止める（止めなくても二重公開にはならない）
+
+Mac とクラウドの両方が動いていても、先に公開した方だけが有効になる。
+プログラムは開始直後と push の直前に、本日の記事が main に既にあるかを確認し、あれば何もせず正常終了する
+（`src/publishGuard.ts`）。
+
+**Mac に戻すとき**は `CLOUD_DAILY_ENABLED` を削除し、`./scripts/install-launchd.sh` を実行する。
+
+### うまく動かないとき
+
+| 症状 | 確認事項 |
+|------|----------|
+| 認証エラーの issue が立つ | トークンの期限切れ。`claude setup-token` で作り直し、Secrets を更新する |
+| PR を作れない | 準備の手順 3 の設定 |
+| PR はできるがマージされない | **Rules → Rulesets** の main のルールで、追加の承認（unattributed changes）を求める設定を外す |
+| マージ後もページが出ない | **Actions** の「pages build and deployment」の実行状況 |
+| 特定のニュース元だけ 0 件 | **Actions → ニュース元への接続確認** を実行する |
+
+このリポジトリは公開なので、Actions の実行ログも誰でも見られる。
 
 ## Discord 通知
 
