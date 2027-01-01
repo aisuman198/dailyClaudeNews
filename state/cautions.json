@@ -6173,6 +6173,16 @@
       "examples": [
         "権限モード説明内の訳語を統一"
       ]
+    },
+    {
+      "term": "Subprocessor List",
+      "rule": "「再委託先リスト（Subprocessor List）」と表記する",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1,
+      "examples": [
+        "一般語の英語が本文に残っていたため日本語を先出しに修正"
+      ]
     }
   ]
 }
