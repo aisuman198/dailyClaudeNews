@@ -12,6 +12,7 @@
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
     "dev": "tsx src/index.ts",
+    "duet": "NODE_USE_ENV_PROXY=1 TZ=Asia/Tokyo VERBOSE=true CLAUDE_SCRIPTS_DIR=\"$PWD/fixtures/claude-scripts\" node --import ./scripts/duet/register-ts.mjs src/duet.ts",
     "test": "vitest run",
     "test:watch": "vitest",
     "lint": "tsc --noEmit",

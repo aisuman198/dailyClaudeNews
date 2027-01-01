@@ -236,7 +236,10 @@ export async function fetchOpenAiBlog(): Promise<NewsItem[]> {
     .slice(0, config.openaiMaxItems)
 }
 
-export async function fetchAll(): Promise<NewsItem[]> {
+export type FetchAllResult = { items: NewsItem[]; errors: string[] }
+
+// 取得できた記事と、失敗したソースの一覧を返す (1 件も取れないときだけ例外)。
+export async function fetchAllWithErrors(): Promise<FetchAllResult> {
   const results = await Promise.allSettled([
     fetchAnthropicBlog(),
     fetchHackerNews(config.hnKeywords, config.hnMaxItems),
@@ -263,5 +266,9 @@ export async function fetchAll(): Promise<NewsItem[]> {
   if (errors.length > 0 && config.verbose) {
     console.warn(redact(`一部のソース取得に失敗: ${errors.join(' / ')}`))
   }
-  return items
+  return { items, errors }
+}
+
+export async function fetchAll(): Promise<NewsItem[]> {
+  return (await fetchAllWithErrors()).items
 }

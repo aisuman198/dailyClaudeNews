@@ -6,11 +6,12 @@ import { dedupe, normalizeUrl } from './deduper.js'
 import { fetchAll } from './fetcher.js'
 import { buildVerifyUrl, verifyDeployment } from './deploymentVerifier.js'
 import { notifyDiscordSuccess } from './discord.js'
-import { commitAndPush } from './git.js'
+import { commitAndPush, git } from './git.js'
 import { pickHeroImages, pickHeroMatches } from './heroMatcher.js'
 import { dropUnchangedRecurring, loadSeen, persist, split } from './historyFilter.js'
 import { notifyFailure } from './notifier.js'
 import { prioritizeAndPad } from './priorityFilter.js'
+import { isPublishedOnMain, shouldSkipRun } from './publishGuard.js'
 import { redact } from './redact.js'
 import { review } from './reviewer.js'
 import { summarize } from './summarizer.js'
@@ -26,6 +27,13 @@ function log(phase: Phase, message: string): void {
 async function main(): Promise<void> {
   const phase: { current: Phase } = { current: 'init' }
   try {
+    // 二重公開の防止: Mac と Duet のどちらかが本日分を公開済みなら、何もせず正常終了する。
+    const startDate = formatDate(new Date())
+    if (await shouldSkipRun(startDate, git)) {
+      log(phase.current, `${startDate} の記事は公開済みのため終了 (作り直す場合は FORCE_RUN=true)`)
+      return
+    }
+
     // 認証プリフライト: 高コストな fetch/enrich/summarize に入る前に claude が
     // 実際に認証できるか確認する。失効していたら早期に投げ、notifier 経由で
     // 「要再ログイン」issue + macOS 通知を出してパイプラインの空振りを防ぐ。
@@ -170,6 +178,11 @@ async function main(): Promise<void> {
     if (config.skipGitPush) {
       log(phase.current, 'SKIP_GIT_PUSH=true のため git push をスキップ')
     } else {
+      // 生成中に別の実行が公開した場合に備え、push の直前にもう一度確認する。
+      if (!config.forceRun && (await isPublishedOnMain(dateStr, git))) {
+        log(phase.current, `${dateStr} の記事は別の実行が公開済みのため、push と通知をせず終了`)
+        return
+      }
       await commitAndPush(
         [filePath, config.historyStatePath, config.cautionsStatePath],
         `chore(daily): ${dateStr} のまとめ (新規 ${freshEnriched.length} / 継続 ${recurringEnriched.length})`,

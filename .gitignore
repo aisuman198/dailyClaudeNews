@@ -38,3 +38,6 @@ state/raw-summarize-*
 # 念のため repo 内に派生 .plist が落ちた場合も追跡しないようにする。
 launchd/*.plist
 
+
+# Duet: 毎日の実行の作業フォルダ
+state/duet/
