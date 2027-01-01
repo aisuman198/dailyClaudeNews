@@ -29,19 +29,26 @@ const ANTHROPIC_SITEMAP = `<?xml version="1.0" encoding="UTF-8"?>
   </url>
 </urlset>`
 
-const ZENN_ATOM_FEED = `<?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
-  <entry>
-    <title type="html">Claude Code 入門</title>
-    <link href="https://zenn.dev/user/articles/abc123" rel="alternate" type="text/html"/>
-    <published>2026-06-10T00:00:00Z</published>
-  </entry>
-  <entry>
-    <title type="html">Anthropic の新モデル解説</title>
-    <link href="https://zenn.dev/user/articles/def456" rel="alternate" type="text/html"/>
-    <published>2026-06-09T00:00:00Z</published>
-  </entry>
-</feed>`
+// 実際の https://zenn.dev/topics/<topic>/feed と同じ RSS 2.0 の形
+const ZENN_RSS_FEED = `<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title><![CDATA[Zennの「Claude」のフィード]]></title>
+    <link>https://zenn.dev/topics/claude</link>
+    <item>
+      <title><![CDATA[Anthropic の新モデル解説]]></title>
+      <link>https://zenn.dev/user/articles/def456</link>
+      <guid isPermaLink="true">https://zenn.dev/user/articles/def456</guid>
+      <pubDate>Tue, 09 Jun 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Claude Code 入門]]></title>
+      <link>https://zenn.dev/user/articles/abc123</link>
+      <guid isPermaLink="true">https://zenn.dev/user/articles/abc123</guid>
+      <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>`
 
 const QIITA_RESPONSE = [
   { title: 'Claude API 完全ガイド', url: 'https://qiita.com/user/items/aaa', created_at: '2026-06-10T00:00:00+09:00', likes_count: 120 },
@@ -96,7 +103,7 @@ describe('fetchZenn', () => {
   beforeEach(() => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue({
       ok: true,
-      text: async () => ZENN_ATOM_FEED,
+      text: async () => ZENN_RSS_FEED,
     }))
   })
   afterEach(() => { vi.unstubAllGlobals() })
@@ -111,6 +118,7 @@ describe('fetchZenn', () => {
     const items = await fetchZenn()
     expect(items[0]!.title).toBe('Claude Code 入門')
     expect(items[0]!.url).toBe('https://zenn.dev/user/articles/abc123')
+    expect(items[0]!.publishedAt.toISOString()).toBe('2026-06-10T00:00:00.000Z')
   })
 
   it('sorts by publishedAt descending', async () => {

@@ -140,29 +140,23 @@ export function pickRoundRobin(lists: NewsItem[][], maxItems: number): NewsItem[
 const byDateDesc = (a: NewsItem, b: NewsItem): number => b.publishedAt.getTime() - a.publishedAt.getTime()
 const byScoreDesc = (a: NewsItem, b: NewsItem): number => (b.score ?? 0) - (a.score ?? 0)
 
+// Zenn のトピックフィードは RSS 2.0 (rss > channel > item) で配信される。
 async function fetchZennTopic(topic: string): Promise<NewsItem[]> {
   const allItems: NewsItem[] = []
   const url = `https://zenn.dev/topics/${topic}/feed`
   const res = await fetchWithTimeout(url, FETCH_TIMEOUT_MS)
   if (!res.ok) throw new Error(`Zenn RSS HTTP ${res.status} (topic=${topic})`)
   const xml = await res.text()
-  const parsed = RSS_PARSER.parse(xml) as { feed?: { entry?: unknown } }
-  const rawEntries = parsed.feed?.entry
-  const entries = Array.isArray(rawEntries) ? rawEntries : rawEntries ? [rawEntries] : []
+  const parsed = RSS_PARSER.parse(xml) as { rss?: { channel?: { item?: unknown } } }
+  const rawItems = parsed.rss?.channel?.item
+  const entries = Array.isArray(rawItems) ? rawItems : rawItems ? [rawItems] : []
   for (const e of entries) {
-    const entry = e as { title?: unknown; link?: unknown; published?: string; updated?: string }
-    const titleRaw = entry.title
-    const title = typeof titleRaw === 'object' && titleRaw !== null
-      ? String((titleRaw as Record<string, unknown>)['#text'] ?? '')
-      : String(titleRaw ?? '').trim()
-    const linkRaw = entry.link
-    const link = typeof linkRaw === 'object' && linkRaw !== null
-      ? String((linkRaw as Record<string, unknown>)['href'] ?? '')
-      : String(linkRaw ?? '').trim()
+    const entry = e as RssItem
+    const title = rssText(entry.title)
+    const link = rssText(entry.link)
     if (!title || !link) continue
-    const dateStr = entry.published ?? entry.updated ?? ''
-    const publishedAt = dateStr ? new Date(dateStr) : new Date()
-    allItems.push({ source: 'zenn', title, url: link, publishedAt })
+    const pubDate = rssText(entry.pubDate)
+    allItems.push({ source: 'zenn', title, url: link, publishedAt: pubDate ? new Date(pubDate) : new Date() })
   }
   return allItems.sort(byDateDesc)
 }
