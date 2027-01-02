@@ -767,7 +767,7 @@
       "normalizedTitle": "tools for a golden library",
       "firstSeenDate": "2026-12-23",
       "lastSeenDate": "2027-01-01",
-      "occurrences": 9,
+      "occurrences": 10,
       "bodyHash": "923fd090d1ccffd2",
       "bodyLength": 20027
     },
@@ -1269,7 +1269,7 @@
       "normalizedTitle": "claude sift beacon evidence",
       "firstSeenDate": "2027-01-01",
       "lastSeenDate": "2027-01-01",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "normalizedUrl": "https://twitter.com/thdxr/status/2138493207973376212",
@@ -1327,6 +1327,99 @@
       "occurrences": 1,
       "bodyHash": "d8fb8d4f21b9804c",
       "bodyLength": 1458
+    },
+    {
+      "normalizedUrl": "https://lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "normalizedTitle": "newer claude seems more willing to implement user tracking",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "normalizedTitle": "anthropic says it unintentionally sent chat and location data to a third party",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://twitter.com/digitalnoah/status/2139037363905220667",
+      "normalizedTitle": "grok 5 has more horrendous terms than anthropic",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1
+    },
+    {
+      "normalizedUrl": "https://qiita.com/murzim/items/d66908ce459058c8df6c",
+      "normalizedTitle": "進撃のサンドボックス claude codeの operation not permitted は だいたい壁のせい",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1,
+      "bodyHash": "ecb1d8587e89ce10",
+      "bodyLength": 12072
+    },
+    {
+      "normalizedUrl": "https://qiita.com/picnic/items/4252f4e422c11c4775c2",
+      "normalizedTitle": "claude opus 5 6 黙って妨害 投稿は未検証 エージェント確認術",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1,
+      "bodyHash": "b9fe66fcbc5f01d0",
+      "bodyLength": 2790
+    },
+    {
+      "normalizedUrl": "https://qiita.com/kevin_trace/items/f69ea13434cee758e063",
+      "normalizedTitle": "個人開発 codex cli claude code のapiコストを最大80 抑える従量課金ゲートウェイ relaybay を作っ た話",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1,
+      "bodyHash": "ea701a8103041eda",
+      "bodyLength": 1223
+    },
+    {
+      "normalizedUrl": "https://qiita.com/ai_lab_0358/items/26f71cc7f7237e86c9cb",
+      "normalizedTitle": "claude codeのサンドボックス仕様 書き込み 通信の制限と承認の仕組みを公式ドキュメントで整理",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1,
+      "bodyHash": "e1e48353991bf525",
+      "bodyLength": 3851
+    },
+    {
+      "normalizedUrl": "https://qiita.com/kei013144/items/244006c8c1d14b0ae5b3",
+      "normalizedTitle": "anthropicの新言語rattleでzip解凍ツールを作ってみた",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1,
+      "bodyHash": "203ff2ebb880d44b",
+      "bodyLength": 5963
+    },
+    {
+      "normalizedUrl": "https://zenn.dev/bytekiln/articles/e1ee74c1923306",
+      "normalizedTitle": "claude code の作業を途中から再開する tasks md と2つの hook",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1,
+      "bodyHash": "f847c737867a0c8b",
+      "bodyLength": 4481
+    },
+    {
+      "normalizedUrl": "https://zenn.dev/ai_lab_0358/articles/agent-teams-intro",
+      "normalizedTitle": "claude code agent teams入門 複数セッションの連携とサブエージェントとの違いを公式ドキュメントで整理",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1,
+      "bodyHash": "55b4fe9c36d89a32",
+      "bodyLength": 3454
+    },
+    {
+      "normalizedUrl": "https://zenn.dev/nami_unveil/articles/claude-md-agents-md-check",
+      "normalizedTitle": "claude md と agents md の更新漏れを python で見つける",
+      "firstSeenDate": "2027-01-01",
+      "lastSeenDate": "2027-01-01",
+      "occurrences": 1,
+      "bodyHash": "0a269104f97b0a30",
+      "bodyLength": 2434
     }
   ]
 }
